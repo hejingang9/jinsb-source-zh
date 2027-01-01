@@ -1434,9 +1434,9 @@
   {
    "id": "com.abox.wechatadblocker",
    "name": "WeChat Ad Blocker · 微信去广告",
-   "version": "1.1.8-zh1",
+   "version": "1.1.8-zh2",
    "author": "abox.plus、cz2028",
-   "description": "微信公众号、朋友圈、视频号与开屏广告拦截。",
+   "description": "微信公众号、朋友圈、视频号与开屏广告拦截。 新增公众号广告占位折叠（实验，默认关闭）。",
    "section": "应用",
    "app": "com.tencent.xin",
    "file": "packages/com.abox.wechatadblocker.json"
