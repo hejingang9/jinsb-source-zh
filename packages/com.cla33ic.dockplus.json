@@ -1,7 +1,7 @@
 {
  "id": "com.cla33ic.dockplus",
  "name": "DockPlus",
- "version": "1.0.1",
+ "version": "1.0.1-zh1",
  "author": "cla33ic",
  "description": "隐藏 Dock 背景并容纳最多八个图标，图标会自动缩小腾位。不适用于 iPad 和 iPhone Duo。",
  "section": "Dock",
