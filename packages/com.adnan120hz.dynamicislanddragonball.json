@@ -3,7 +3,7 @@
  "name": "DI Dragon Ball · 灵动岛 龙珠",
  "version": "1.0.0",
  "author": "Adnan (adnan120hz)",
- "description": "Dragon Ball photo inside the Dynamic Island, always on. Respring before Inject.",
+ "description": "灵动岛内常驻显示龙珠图片。注入前先 Respring。",
  "section": "灵动岛",
  "prefs": [
   {

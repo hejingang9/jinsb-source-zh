@@ -1,6 +1,6 @@
 {
  "author": "Adnan (adnan120hz)",
- "description": "Dark translucent Control Center tiles after Solarium is disabled: fades the plain full-frame background views inside round buttons, module containers and sliders so the real blurred backdrop shows through. Glyphs untouched.",
+ "description": "关闭 Solarium 后深色半透明的控制中心磁贴：淡化圆形按钮、模块容器和滑杆内的纯色背景，让真实的模糊背景透出来。图标不受影响。",
  "id": "com.adnan120hz.ccblurrestore",
  "name": "CC Blur Restore",
  "prefs": [

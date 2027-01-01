@@ -3,7 +3,7 @@
  "name": "DI Detective Conan · 灵动岛 柯南",
  "version": "1.0.0",
  "author": "Adnan (adnan120hz)",
- "description": "Detective Conan photo inside the Dynamic Island, always on. Respring before Inject.",
+ "description": "灵动岛内常驻显示名侦探柯南图片。注入前先 Respring。",
  "section": "灵动岛",
  "prefs": [
   {

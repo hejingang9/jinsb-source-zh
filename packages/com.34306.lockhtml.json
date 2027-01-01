@@ -3,7 +3,7 @@
  "name": "LockHTML Reborn",
  "version": "1.3",
  "author": "jxyytf",
- "description": "A live web page or animated HTML behind your lock screen. Use the built-in animation, or point it at any URL (your own hosted page, a shader, a CodePen). Renders above the wallpaper, below the clock and notifications.",
+ "description": "锁屏背后放一个实时网页或动画 HTML。用内置动画，或指向任意网址（自托管页面、着色器、CodePen）。渲染在壁纸之上、时钟和通知之下。",
  "section": "锁屏",
  "prefs": [
   {

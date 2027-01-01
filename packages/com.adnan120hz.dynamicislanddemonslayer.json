@@ -3,7 +3,7 @@
  "name": "DI Demon Slayer · 灵动岛 鬼灭之刃",
  "version": "1.0.0",
  "author": "Adnan (adnan120hz)",
- "description": "Demon Slayer photo inside the Dynamic Island, always on. Respring before Inject.",
+ "description": "灵动岛内常驻显示鬼灭之刃图片。注入前先 Respring。",
  "section": "灵动岛",
  "prefs": [
   {
