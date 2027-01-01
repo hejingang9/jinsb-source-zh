@@ -1,7 +1,7 @@
 {
  "id": "cn.nodim.jinsb",
  "name": "No Lock Dim · 取消锁屏压暗",
- "version": "1.4",
+ "version": "1.4-zh1",
  "author": "alexis",
  "description": "去掉或调弱 iOS 26 起锁屏出现通知时壁纸自动压暗变黑的效果，可拖动滑块调整压暗程度。",
  "section": "锁屏",

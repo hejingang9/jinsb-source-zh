@@ -1,7 +1,7 @@
 {
  "id": "com.adnan120hz.notificationfrosted",
  "name": "Notification Blur · 通知毛玻璃",
- "version": "1.0.2",
+ "version": "1.0.2-zh1",
  "author": "Adnan (adnan120hz)",
  "description": "关闭 Solarium 后锁屏通知的毛玻璃模糊。xFestival 参与测试。注入前先 Respring。",
  "section": "通知",

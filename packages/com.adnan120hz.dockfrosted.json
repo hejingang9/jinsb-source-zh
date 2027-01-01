@@ -1,7 +1,7 @@
 {
  "id": "com.adnan120hz.dockfrosted",
  "name": "Dock Frosted Blur",
- "version": "1.0.8",
+ "version": "1.0.8-zh1",
  "author": "Adnan (adnan120hz)",
  "description": "关闭 Solarium 后，Dock 和搜索按钮变为深色半透明毛玻璃，而不是纯白。不影响图标。",
  "section": "Dock",

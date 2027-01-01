@@ -1,7 +1,7 @@
 {
  "id": "cn.glasser.jinsb",
  "name": "Liquid Glass · 调节（Glasser",
- "version": "1.0",
+ "version": "1.0-zh1",
  "author": "Mr-P0tat00",
  "description": "⚠️实验性 · 调节 iOS 26/27 的 Liquid Glass 材质：Dock、控制中心、文件夹、App 资源库、搜索框的模糊/透明度/调暗，以及隐藏 Dock 背景。移植自 Mr-P0tat00/Glasser 的材质调节部分。",
  "section": "界面",

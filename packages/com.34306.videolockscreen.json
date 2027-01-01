@@ -1,7 +1,7 @@
 {
  "id": "com.34306.videolockscreen",
  "name": "VideoLockscreen",
- "version": "1.8",
+ "version": "1.8-zh1",
  "author": "jxyytf",
  "description": "锁屏背后循环播放视频。把视频命名为 lockscreen.mov 或 lockscreen.mp4 放进「文件」里的 jinsb 文件夹。",
  "section": "锁屏",

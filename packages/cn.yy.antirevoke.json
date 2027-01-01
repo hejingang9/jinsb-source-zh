@@ -1,7 +1,7 @@
 {
  "id": "cn.yy.antirevoke",
  "name": "WeChat Anti-Recall+ · 防撤回提示",
- "version": "3.1",
+ "version": "3.1-zh1",
  "author": "YY",
  "description": "对方撤回保留并提示「对方撤回了一条消息」，只在本机显示。自己撤回不提示、正常撤回可重新编辑。2.9 修重新编辑需退聊天问题，基于2.7。（同类「微信防撤回」4 选 1，勿同时启用）",
  "section": "应用",

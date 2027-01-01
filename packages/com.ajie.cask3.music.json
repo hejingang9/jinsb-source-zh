@@ -1,7 +1,7 @@
 {
  "id": "com.ajie.cask3.music",
  "name": "Cask 3 (Music) · 滚动效果",
- "version": "1.0.6",
+ "version": "1.0.6-zh1",
  "author": "Ryan Nair、kyuuriq197",
  "description": "⚠️实验性 · 音乐列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
  "section": "Cask 3",

@@ -1,7 +1,7 @@
 {
  "id": "com.adnan120hz.dynamicislandpokemon",
  "name": "DI Pokemon · 灵动岛 宝可梦",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "Adnan (adnan120hz)",
  "description": "灵动岛内常驻显示宝可梦图片。注入前先 Respring。",
  "section": "灵动岛",
