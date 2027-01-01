@@ -1,7 +1,7 @@
 {
  "id": "fr.yv5b0.hidebar",
  "name": "HideBar",
- "version": "1.0.5",
+ "version": "1.0.5-zh1",
  "author": "Alaaaya ; version FR : YV5B0",
  "description": "隐藏锁定屏幕底部的横条，并可选择在主屏幕和应用中隐藏。滑动手势仍可使用。",
  "section": "锁屏",

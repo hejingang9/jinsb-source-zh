@@ -1,7 +1,7 @@
 {
  "id": "fr.yv5b0.barrebatterie",
  "name": "BatteryBar",
- "version": "1.1.6",
+ "version": "1.1.6-zh1",
  "author": "YV5B0",
  "description": "底部横条在各处始终显示，并随电量填充：主屏幕、应用和锁定屏幕。",
  "section": "底部横条",

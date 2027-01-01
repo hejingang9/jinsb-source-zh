@@ -1,7 +1,7 @@
 {
  "id": "fr.yv5b0.toutfermer",
- "name": "CloseMultitâche",
- "version": "1.2.2",
+ "name": "CloseMultitâche · 一键关闭后台",
+ "version": "1.2.2-zh1",
  "author": "YV5B0",
  "description": "App 切换器中的一个 Liquid Glass 按钮，可一键关闭所有应用。支持 17 种语言。",
  "section": "多任务",

@@ -1,7 +1,7 @@
 {
  "id": "fr.perso.heuredate",
  "name": "Heure et Date",
- "version": "1.1.4",
+ "version": "1.1.4-zh1",
  "author": "YV5B0",
  "description": "状态栏中时间下方的日期，在各应用中大小一致。替代 2nd 和 2nd Clock Fix。支持 17 种语言。",
  "section": "状态栏",

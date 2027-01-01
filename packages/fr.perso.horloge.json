@@ -1,7 +1,7 @@
 {
  "id": "fr.perso.horloge",
  "name": "Horloge",
- "version": "1.2.4",
+ "version": "1.2.4-zh1",
  "author": "YV5B0",
  "description": "锁屏上的日期、时间和电量。灵感来自 Lunajin (Skylo)。支持 17 种语言。",
  "section": "锁屏",

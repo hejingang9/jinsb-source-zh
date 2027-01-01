@@ -1,7 +1,7 @@
 {
  "id": "io.github.elixss.cameraclick",
  "name": "CameraClick",
- "version": "1.0",
+ "version": "1.0-zh1",
  "author": "elixss",
  "description": "相机控制键单击、双击、三击执行你选的动作：操作按钮的动作（如快捷指令）、手电筒、相机或静音模式。锁屏和息屏时也可用。",
  "section": "按钮",

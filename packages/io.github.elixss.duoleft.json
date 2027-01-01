@@ -1,7 +1,7 @@
 {
  "id": "io.github.elixss.duoleft",
  "name": "DuoLeft",
- "version": "1.4",
+ "version": "1.4-zh1",
  "author": "elixss",
  "description": "为左手优化的闭合版 iPhone Duo：Dock、时钟、状态图标、灵动岛和应用控件都移到左侧。双击侧边切换。手机打开时无变化。",
  "section": "iPhone Duo",
