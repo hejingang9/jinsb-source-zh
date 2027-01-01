@@ -3,7 +3,7 @@
  "name": "DI Jujutsu Kaisen · 灵动岛 咒术回战",
  "version": "1.0.0",
  "author": "Adnan (adnan120hz)",
- "description": "Jujutsu Kaisen photo inside the Dynamic Island, always on. Respring before Inject.",
+ "description": "灵动岛内常驻显示咒术回战图片。注入前先 Respring。",
  "section": "灵动岛",
  "prefs": [
   {

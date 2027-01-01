@@ -3,7 +3,7 @@
  "name": "Notification Blur · 通知毛玻璃",
  "version": "1.0.2",
  "author": "Adnan (adnan120hz)",
- "description": "Frosted blur for lock-screen notifications after Solarium off. Beta tested by xFestival. Respring before Inject.",
+ "description": "关闭 Solarium 后锁屏通知的毛玻璃模糊。xFestival 参与测试。注入前先 Respring。",
  "section": "通知",
  "prefs": [
   {

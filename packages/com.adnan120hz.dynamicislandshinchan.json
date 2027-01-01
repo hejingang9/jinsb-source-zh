@@ -3,7 +3,7 @@
  "name": "DI Shinchan · 灵动岛 蜡笔小新",
  "version": "1.0.0",
  "author": "Adnan (adnan120hz)",
- "description": "Shinchan photo inside the Dynamic Island, always on. Respring before Inject.",
+ "description": "灵动岛内常驻显示蜡笔小新图片。注入前先 Respring。",
  "section": "灵动岛",
  "prefs": [
   {
