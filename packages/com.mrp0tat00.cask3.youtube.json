@@ -25,6 +25,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：Slide = 滑动；Slide Left = 向左滑动；Fade = 淡出；Bounce = 弹跳；Scale = 缩放；Flip = 翻转；Rotate = 旋转；Stretch = 拉伸；Drop = 掉落"
+  },
+  {
    "key": "duration",
    "title": "动画时长（毫秒）",
    "kind": "slider",

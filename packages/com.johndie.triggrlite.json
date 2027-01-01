@@ -58,6 +58,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：None = 无；Do Nothing = 不执行任何操作；Home Screen = 主屏幕；App Switcher = App 切换器；Last App = 上一个应用；Quit Current App = 退出当前应用；Close Background Apps = 关闭后台应用；Control Center = 控制中心；Notification Center = 通知中心；Reachability = 便捷访问；Screenshot = 截图；Lock = 锁定；Camera = 相机；Camera Control = 相机控制；Power Off Slider = 关机滑块；Flashlight = 手电筒；Silent Mode = 静音模式；Rotation Lock = 旋转锁定；Toggle Wi-Fi = 切换 Wi-Fi；Toggle Bluetooth = 切换蓝牙；Toggle Airplane Mode = 切换飞行模式；Toggle Do Not Disturb = 切换勿扰模式；Toggle Low Power Mode = 切换低电量模式；Toggle Dark Mode = 切换深色模式；Toggle Keep Screen Awake = 切换保持屏幕常亮；Volume Up = 音量加；Volume Down = 音量减；Brightness Up = 提高亮度；Brightness Down = 降低亮度；Play or Pause = 播放或暂停；Next Track = 下一曲；Previous Track = 上一曲；Now Playing App = 正在播放的 App；AirPlay Picker = AirPlay 选择器；Answer Call = 接听电话；End or Decline Call = 结束或拒绝通话；Open App = 打开 App；Open App 2 = 打开 App 2；Open App 3 = 打开 App 3；Open URL = 打开 URL"
+  },
+  {
    "key": "actionDouble",
    "title": "Action 按钮，双击",
    "kind": "choice",
@@ -109,6 +113,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：None = 无；Do Nothing = 不执行任何操作；Home Screen = 主屏幕；App Switcher = App 切换器；Last App = 上一个应用；Quit Current App = 退出当前应用；Close Background Apps = 关闭后台应用；Control Center = 控制中心；Notification Center = 通知中心；Reachability = 便捷访问；Screenshot = 截图；Lock = 锁定；Camera = 相机；Camera Control = 相机控制；Power Off Slider = 关机滑块；Flashlight = 手电筒；Silent Mode = 静音模式；Rotation Lock = 旋转锁定；Toggle Wi-Fi = 切换 Wi-Fi；Toggle Bluetooth = 切换蓝牙；Toggle Airplane Mode = 切换飞行模式；Toggle Do Not Disturb = 切换勿扰模式；Toggle Low Power Mode = 切换低电量模式；Toggle Dark Mode = 切换深色模式；Toggle Keep Screen Awake = 切换保持屏幕常亮；Volume Up = 音量加；Volume Down = 音量减；Brightness Up = 提高亮度；Brightness Down = 降低亮度；Play or Pause = 播放或暂停；Next Track = 下一曲；Previous Track = 上一曲；Now Playing App = 正在播放的 App；AirPlay Picker = AirPlay 选择器；Answer Call = 接听电话；End or Decline Call = 结束或拒绝通话；Open App = 打开 App；Open App 2 = 打开 App 2；Open App 3 = 打开 App 3；Open URL = 打开 URL"
+  },
+  {
    "key": "actionHold",
    "title": "Action 按钮，长按",
    "kind": "choice",
@@ -158,6 +166,10 @@
     "Open App 3",
     "Open URL"
    ]
+  },
+  {
+   "kind": "note",
+   "title": "选项对照：None = 无；Do Nothing = 不执行任何操作；Home Screen = 主屏幕；App Switcher = App 切换器；Last App = 上一个应用；Quit Current App = 退出当前应用；Close Background Apps = 关闭后台应用；Control Center = 控制中心；Notification Center = 通知中心；Reachability = 便捷访问；Screenshot = 截图；Lock = 锁定；Camera = 相机；Camera Control = 相机控制；Power Off Slider = 关机滑块；Flashlight = 手电筒；Silent Mode = 静音模式；Rotation Lock = 旋转锁定；Toggle Wi-Fi = 切换 Wi-Fi；Toggle Bluetooth = 切换蓝牙；Toggle Airplane Mode = 切换飞行模式；Toggle Do Not Disturb = 切换勿扰模式；Toggle Low Power Mode = 切换低电量模式；Toggle Dark Mode = 切换深色模式；Toggle Keep Screen Awake = 切换保持屏幕常亮；Volume Up = 音量加；Volume Down = 音量减；Brightness Up = 提高亮度；Brightness Down = 降低亮度；Play or Pause = 播放或暂停；Next Track = 下一曲；Previous Track = 上一曲；Now Playing App = 正在播放的 App；AirPlay Picker = AirPlay 选择器；Answer Call = 接听电话；End or Decline Call = 结束或拒绝通话；Open App = 打开 App；Open App 2 = 打开 App 2；Open App 3 = 打开 App 3；Open URL = 打开 URL"
   },
   {
    "kind": "note",
@@ -215,6 +227,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：None = 无；Do Nothing = 不执行任何操作；Home Screen = 主屏幕；App Switcher = App 切换器；Last App = 上一个应用；Quit Current App = 退出当前应用；Close Background Apps = 关闭后台应用；Control Center = 控制中心；Notification Center = 通知中心；Reachability = 便捷访问；Screenshot = 截图；Lock = 锁定；Camera = 相机；Camera Control = 相机控制；Power Off Slider = 关机滑块；Flashlight = 手电筒；Silent Mode = 静音模式；Rotation Lock = 旋转锁定；Toggle Wi-Fi = 切换 Wi-Fi；Toggle Bluetooth = 切换蓝牙；Toggle Airplane Mode = 切换飞行模式；Toggle Do Not Disturb = 切换勿扰模式；Toggle Low Power Mode = 切换低电量模式；Toggle Dark Mode = 切换深色模式；Toggle Keep Screen Awake = 切换保持屏幕常亮；Volume Up = 音量加；Volume Down = 音量减；Brightness Up = 提高亮度；Brightness Down = 降低亮度；Play or Pause = 播放或暂停；Next Track = 下一曲；Previous Track = 上一曲；Now Playing App = 正在播放的 App；AirPlay Picker = AirPlay 选择器；Answer Call = 接听电话；End or Decline Call = 结束或拒绝通话；Open App = 打开 App；Open App 2 = 打开 App 2；Open App 3 = 打开 App 3；Open URL = 打开 URL"
+  },
+  {
    "key": "lockDouble",
    "title": "锁屏键，双击",
    "kind": "choice",
@@ -264,6 +280,10 @@
     "Open App 3",
     "Open URL"
    ]
+  },
+  {
+   "kind": "note",
+   "title": "选项对照：None = 无；Do Nothing = 不执行任何操作；Home Screen = 主屏幕；App Switcher = App 切换器；Last App = 上一个应用；Quit Current App = 退出当前应用；Close Background Apps = 关闭后台应用；Control Center = 控制中心；Notification Center = 通知中心；Reachability = 便捷访问；Screenshot = 截图；Lock = 锁定；Camera = 相机；Camera Control = 相机控制；Power Off Slider = 关机滑块；Flashlight = 手电筒；Silent Mode = 静音模式；Rotation Lock = 旋转锁定；Toggle Wi-Fi = 切换 Wi-Fi；Toggle Bluetooth = 切换蓝牙；Toggle Airplane Mode = 切换飞行模式；Toggle Do Not Disturb = 切换勿扰模式；Toggle Low Power Mode = 切换低电量模式；Toggle Dark Mode = 切换深色模式；Toggle Keep Screen Awake = 切换保持屏幕常亮；Volume Up = 音量加；Volume Down = 音量减；Brightness Up = 提高亮度；Brightness Down = 降低亮度；Play or Pause = 播放或暂停；Next Track = 下一曲；Previous Track = 上一曲；Now Playing App = 正在播放的 App；AirPlay Picker = AirPlay 选择器；Answer Call = 接听电话；End or Decline Call = 结束或拒绝通话；Open App = 打开 App；Open App 2 = 打开 App 2；Open App 3 = 打开 App 3；Open URL = 打开 URL"
   },
   {
    "key": "lockTriple",
@@ -317,6 +337,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：None = 无；Do Nothing = 不执行任何操作；Home Screen = 主屏幕；App Switcher = App 切换器；Last App = 上一个应用；Quit Current App = 退出当前应用；Close Background Apps = 关闭后台应用；Control Center = 控制中心；Notification Center = 通知中心；Reachability = 便捷访问；Screenshot = 截图；Lock = 锁定；Camera = 相机；Camera Control = 相机控制；Power Off Slider = 关机滑块；Flashlight = 手电筒；Silent Mode = 静音模式；Rotation Lock = 旋转锁定；Toggle Wi-Fi = 切换 Wi-Fi；Toggle Bluetooth = 切换蓝牙；Toggle Airplane Mode = 切换飞行模式；Toggle Do Not Disturb = 切换勿扰模式；Toggle Low Power Mode = 切换低电量模式；Toggle Dark Mode = 切换深色模式；Toggle Keep Screen Awake = 切换保持屏幕常亮；Volume Up = 音量加；Volume Down = 音量减；Brightness Up = 提高亮度；Brightness Down = 降低亮度；Play or Pause = 播放或暂停；Next Track = 下一曲；Previous Track = 上一曲；Now Playing App = 正在播放的 App；AirPlay Picker = AirPlay 选择器；Answer Call = 接听电话；End or Decline Call = 结束或拒绝通话；Open App = 打开 App；Open App 2 = 打开 App 2；Open App 3 = 打开 App 3；Open URL = 打开 URL"
+  },
+  {
    "key": "lockHold",
    "title": "锁屏键，长按",
    "kind": "choice",
@@ -366,6 +390,10 @@
     "Open App 3",
     "Open URL"
    ]
+  },
+  {
+   "kind": "note",
+   "title": "选项对照：None = 无；Do Nothing = 不执行任何操作；Home Screen = 主屏幕；App Switcher = App 切换器；Last App = 上一个应用；Quit Current App = 退出当前应用；Close Background Apps = 关闭后台应用；Control Center = 控制中心；Notification Center = 通知中心；Reachability = 便捷访问；Screenshot = 截图；Lock = 锁定；Camera = 相机；Camera Control = 相机控制；Power Off Slider = 关机滑块；Flashlight = 手电筒；Silent Mode = 静音模式；Rotation Lock = 旋转锁定；Toggle Wi-Fi = 切换 Wi-Fi；Toggle Bluetooth = 切换蓝牙；Toggle Airplane Mode = 切换飞行模式；Toggle Do Not Disturb = 切换勿扰模式；Toggle Low Power Mode = 切换低电量模式；Toggle Dark Mode = 切换深色模式；Toggle Keep Screen Awake = 切换保持屏幕常亮；Volume Up = 音量加；Volume Down = 音量减；Brightness Up = 提高亮度；Brightness Down = 降低亮度；Play or Pause = 播放或暂停；Next Track = 下一曲；Previous Track = 上一曲；Now Playing App = 正在播放的 App；AirPlay Picker = AirPlay 选择器；Answer Call = 接听电话；End or Decline Call = 结束或拒绝通话；Open App = 打开 App；Open App 2 = 打开 App 2；Open App 3 = 打开 App 3；Open URL = 打开 URL"
   },
   {
    "kind": "note",
@@ -423,6 +451,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：None = 无；Do Nothing = 不执行任何操作；Home Screen = 主屏幕；App Switcher = App 切换器；Last App = 上一个应用；Quit Current App = 退出当前应用；Close Background Apps = 关闭后台应用；Control Center = 控制中心；Notification Center = 通知中心；Reachability = 便捷访问；Screenshot = 截图；Lock = 锁定；Camera = 相机；Camera Control = 相机控制；Power Off Slider = 关机滑块；Flashlight = 手电筒；Silent Mode = 静音模式；Rotation Lock = 旋转锁定；Toggle Wi-Fi = 切换 Wi-Fi；Toggle Bluetooth = 切换蓝牙；Toggle Airplane Mode = 切换飞行模式；Toggle Do Not Disturb = 切换勿扰模式；Toggle Low Power Mode = 切换低电量模式；Toggle Dark Mode = 切换深色模式；Toggle Keep Screen Awake = 切换保持屏幕常亮；Volume Up = 音量加；Volume Down = 音量减；Brightness Up = 提高亮度；Brightness Down = 降低亮度；Play or Pause = 播放或暂停；Next Track = 下一曲；Previous Track = 上一曲；Now Playing App = 正在播放的 App；AirPlay Picker = AirPlay 选择器；Answer Call = 接听电话；End or Decline Call = 结束或拒绝通话；Open App = 打开 App；Open App 2 = 打开 App 2；Open App 3 = 打开 App 3；Open URL = 打开 URL"
+  },
+  {
    "key": "lockVolumeDown",
    "title": "锁屏键 + 音量−",
    "kind": "choice",
@@ -472,6 +504,10 @@
     "Open App 3",
     "Open URL"
    ]
+  },
+  {
+   "kind": "note",
+   "title": "选项对照：None = 无；Do Nothing = 不执行任何操作；Home Screen = 主屏幕；App Switcher = App 切换器；Last App = 上一个应用；Quit Current App = 退出当前应用；Close Background Apps = 关闭后台应用；Control Center = 控制中心；Notification Center = 通知中心；Reachability = 便捷访问；Screenshot = 截图；Lock = 锁定；Camera = 相机；Camera Control = 相机控制；Power Off Slider = 关机滑块；Flashlight = 手电筒；Silent Mode = 静音模式；Rotation Lock = 旋转锁定；Toggle Wi-Fi = 切换 Wi-Fi；Toggle Bluetooth = 切换蓝牙；Toggle Airplane Mode = 切换飞行模式；Toggle Do Not Disturb = 切换勿扰模式；Toggle Low Power Mode = 切换低电量模式；Toggle Dark Mode = 切换深色模式；Toggle Keep Screen Awake = 切换保持屏幕常亮；Volume Up = 音量加；Volume Down = 音量减；Brightness Up = 提高亮度；Brightness Down = 降低亮度；Play or Pause = 播放或暂停；Next Track = 下一曲；Previous Track = 上一曲；Now Playing App = 正在播放的 App；AirPlay Picker = AirPlay 选择器；Answer Call = 接听电话；End or Decline Call = 结束或拒绝通话；Open App = 打开 App；Open App 2 = 打开 App 2；Open App 3 = 打开 App 3；Open URL = 打开 URL"
   },
   {
    "kind": "note",
@@ -529,6 +565,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：None = 无；Do Nothing = 不执行任何操作；Home Screen = 主屏幕；App Switcher = App 切换器；Last App = 上一个应用；Quit Current App = 退出当前应用；Close Background Apps = 关闭后台应用；Control Center = 控制中心；Notification Center = 通知中心；Reachability = 便捷访问；Screenshot = 截图；Lock = 锁定；Camera = 相机；Camera Control = 相机控制；Power Off Slider = 关机滑块；Flashlight = 手电筒；Silent Mode = 静音模式；Rotation Lock = 旋转锁定；Toggle Wi-Fi = 切换 Wi-Fi；Toggle Bluetooth = 切换蓝牙；Toggle Airplane Mode = 切换飞行模式；Toggle Do Not Disturb = 切换勿扰模式；Toggle Low Power Mode = 切换低电量模式；Toggle Dark Mode = 切换深色模式；Toggle Keep Screen Awake = 切换保持屏幕常亮；Volume Up = 音量加；Volume Down = 音量减；Brightness Up = 提高亮度；Brightness Down = 降低亮度；Play or Pause = 播放或暂停；Next Track = 下一曲；Previous Track = 上一曲；Now Playing App = 正在播放的 App；AirPlay Picker = AirPlay 选择器；Answer Call = 接听电话；End or Decline Call = 结束或拒绝通话；Open App = 打开 App；Open App 2 = 打开 App 2；Open App 3 = 打开 App 3；Open URL = 打开 URL"
+  },
+  {
    "key": "volumeUpHold",
    "title": "音量+，长按",
    "kind": "choice",
@@ -578,6 +618,10 @@
     "Open App 3",
     "Open URL"
    ]
+  },
+  {
+   "kind": "note",
+   "title": "选项对照：None = 无；Do Nothing = 不执行任何操作；Home Screen = 主屏幕；App Switcher = App 切换器；Last App = 上一个应用；Quit Current App = 退出当前应用；Close Background Apps = 关闭后台应用；Control Center = 控制中心；Notification Center = 通知中心；Reachability = 便捷访问；Screenshot = 截图；Lock = 锁定；Camera = 相机；Camera Control = 相机控制；Power Off Slider = 关机滑块；Flashlight = 手电筒；Silent Mode = 静音模式；Rotation Lock = 旋转锁定；Toggle Wi-Fi = 切换 Wi-Fi；Toggle Bluetooth = 切换蓝牙；Toggle Airplane Mode = 切换飞行模式；Toggle Do Not Disturb = 切换勿扰模式；Toggle Low Power Mode = 切换低电量模式；Toggle Dark Mode = 切换深色模式；Toggle Keep Screen Awake = 切换保持屏幕常亮；Volume Up = 音量加；Volume Down = 音量减；Brightness Up = 提高亮度；Brightness Down = 降低亮度；Play or Pause = 播放或暂停；Next Track = 下一曲；Previous Track = 上一曲；Now Playing App = 正在播放的 App；AirPlay Picker = AirPlay 选择器；Answer Call = 接听电话；End or Decline Call = 结束或拒绝通话；Open App = 打开 App；Open App 2 = 打开 App 2；Open App 3 = 打开 App 3；Open URL = 打开 URL"
   },
   {
    "key": "volumeDown",
@@ -631,6 +675,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：None = 无；Do Nothing = 不执行任何操作；Home Screen = 主屏幕；App Switcher = App 切换器；Last App = 上一个应用；Quit Current App = 退出当前应用；Close Background Apps = 关闭后台应用；Control Center = 控制中心；Notification Center = 通知中心；Reachability = 便捷访问；Screenshot = 截图；Lock = 锁定；Camera = 相机；Camera Control = 相机控制；Power Off Slider = 关机滑块；Flashlight = 手电筒；Silent Mode = 静音模式；Rotation Lock = 旋转锁定；Toggle Wi-Fi = 切换 Wi-Fi；Toggle Bluetooth = 切换蓝牙；Toggle Airplane Mode = 切换飞行模式；Toggle Do Not Disturb = 切换勿扰模式；Toggle Low Power Mode = 切换低电量模式；Toggle Dark Mode = 切换深色模式；Toggle Keep Screen Awake = 切换保持屏幕常亮；Volume Up = 音量加；Volume Down = 音量减；Brightness Up = 提高亮度；Brightness Down = 降低亮度；Play or Pause = 播放或暂停；Next Track = 下一曲；Previous Track = 上一曲；Now Playing App = 正在播放的 App；AirPlay Picker = AirPlay 选择器；Answer Call = 接听电话；End or Decline Call = 结束或拒绝通话；Open App = 打开 App；Open App 2 = 打开 App 2；Open App 3 = 打开 App 3；Open URL = 打开 URL"
+  },
+  {
    "key": "volumeDownHold",
    "title": "音量−，长按",
    "kind": "choice",
@@ -680,6 +728,10 @@
     "Open App 3",
     "Open URL"
    ]
+  },
+  {
+   "kind": "note",
+   "title": "选项对照：None = 无；Do Nothing = 不执行任何操作；Home Screen = 主屏幕；App Switcher = App 切换器；Last App = 上一个应用；Quit Current App = 退出当前应用；Close Background Apps = 关闭后台应用；Control Center = 控制中心；Notification Center = 通知中心；Reachability = 便捷访问；Screenshot = 截图；Lock = 锁定；Camera = 相机；Camera Control = 相机控制；Power Off Slider = 关机滑块；Flashlight = 手电筒；Silent Mode = 静音模式；Rotation Lock = 旋转锁定；Toggle Wi-Fi = 切换 Wi-Fi；Toggle Bluetooth = 切换蓝牙；Toggle Airplane Mode = 切换飞行模式；Toggle Do Not Disturb = 切换勿扰模式；Toggle Low Power Mode = 切换低电量模式；Toggle Dark Mode = 切换深色模式；Toggle Keep Screen Awake = 切换保持屏幕常亮；Volume Up = 音量加；Volume Down = 音量减；Brightness Up = 提高亮度；Brightness Down = 降低亮度；Play or Pause = 播放或暂停；Next Track = 下一曲；Previous Track = 上一曲；Now Playing App = 正在播放的 App；AirPlay Picker = AirPlay 选择器；Answer Call = 接听电话；End or Decline Call = 结束或拒绝通话；Open App = 打开 App；Open App 2 = 打开 App 2；Open App 3 = 打开 App 3；Open URL = 打开 URL"
   },
   {
    "key": "volumeUpDown",
@@ -733,6 +785,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：None = 无；Do Nothing = 不执行任何操作；Home Screen = 主屏幕；App Switcher = App 切换器；Last App = 上一个应用；Quit Current App = 退出当前应用；Close Background Apps = 关闭后台应用；Control Center = 控制中心；Notification Center = 通知中心；Reachability = 便捷访问；Screenshot = 截图；Lock = 锁定；Camera = 相机；Camera Control = 相机控制；Power Off Slider = 关机滑块；Flashlight = 手电筒；Silent Mode = 静音模式；Rotation Lock = 旋转锁定；Toggle Wi-Fi = 切换 Wi-Fi；Toggle Bluetooth = 切换蓝牙；Toggle Airplane Mode = 切换飞行模式；Toggle Do Not Disturb = 切换勿扰模式；Toggle Low Power Mode = 切换低电量模式；Toggle Dark Mode = 切换深色模式；Toggle Keep Screen Awake = 切换保持屏幕常亮；Volume Up = 音量加；Volume Down = 音量减；Brightness Up = 提高亮度；Brightness Down = 降低亮度；Play or Pause = 播放或暂停；Next Track = 下一曲；Previous Track = 上一曲；Now Playing App = 正在播放的 App；AirPlay Picker = AirPlay 选择器；Answer Call = 接听电话；End or Decline Call = 结束或拒绝通话；Open App = 打开 App；Open App 2 = 打开 App 2；Open App 3 = 打开 App 3；Open URL = 打开 URL"
+  },
+  {
    "key": "volumeDownUp",
    "title": "先音量− 后音量+",
    "kind": "choice",
@@ -782,6 +838,10 @@
     "Open App 3",
     "Open URL"
    ]
+  },
+  {
+   "kind": "note",
+   "title": "选项对照：None = 无；Do Nothing = 不执行任何操作；Home Screen = 主屏幕；App Switcher = App 切换器；Last App = 上一个应用；Quit Current App = 退出当前应用；Close Background Apps = 关闭后台应用；Control Center = 控制中心；Notification Center = 通知中心；Reachability = 便捷访问；Screenshot = 截图；Lock = 锁定；Camera = 相机；Camera Control = 相机控制；Power Off Slider = 关机滑块；Flashlight = 手电筒；Silent Mode = 静音模式；Rotation Lock = 旋转锁定；Toggle Wi-Fi = 切换 Wi-Fi；Toggle Bluetooth = 切换蓝牙；Toggle Airplane Mode = 切换飞行模式；Toggle Do Not Disturb = 切换勿扰模式；Toggle Low Power Mode = 切换低电量模式；Toggle Dark Mode = 切换深色模式；Toggle Keep Screen Awake = 切换保持屏幕常亮；Volume Up = 音量加；Volume Down = 音量减；Brightness Up = 提高亮度；Brightness Down = 降低亮度；Play or Pause = 播放或暂停；Next Track = 下一曲；Previous Track = 上一曲；Now Playing App = 正在播放的 App；AirPlay Picker = AirPlay 选择器；Answer Call = 接听电话；End or Decline Call = 结束或拒绝通话；Open App = 打开 App；Open App 2 = 打开 App 2；Open App 3 = 打开 App 3；Open URL = 打开 URL"
   },
   {
    "kind": "note",

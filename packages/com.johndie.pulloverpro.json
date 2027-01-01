@@ -18,6 +18,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：Recent apps = 最近使用的应用；Favorites = 收藏"
+  },
+  {
    "key": "recentApps",
    "title": "最近应用数",
    "kind": "slider",

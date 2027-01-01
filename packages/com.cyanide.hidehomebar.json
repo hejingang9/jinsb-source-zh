@@ -1,14 +1,14 @@
 {
  "id": "com.cyanide.hidehomebar",
- "name": "Hide Home Bar",
- "version": "1.0.0",
- "author": "Cyanide (ported to jinsb)",
- "description": "隐藏锁定屏幕和应用内的 home bar。",
- "section": "SpringBoard",
+ "name": "Hide Home Bar · 隐藏小白条",
+ "version": "1.0.0-zh1",
+ "author": "Cyanide · 007over汉化",
+ "description": "隐藏锁屏和 App 内的底部小白条（手势条）。（同类「小白条/手势条」7 选 1，勿同时启用）",
+ "section": "系统",
  "prefs": [
   {
    "key": "enabled",
-   "title": "隐藏 Home 条",
+   "title": "隐藏 Home 指示条",
    "kind": "switch",
    "default": true
   }

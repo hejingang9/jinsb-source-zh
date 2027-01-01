@@ -55,6 +55,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：Default = 默认；White = 白色；Black = 黑色；Gold = 金色；Red = 红色；Cyan = 青色；Green = 绿色"
+  },
+  {
    "key": "hideCarrier",
    "title": "隐藏运营商名称",
    "kind": "switch",

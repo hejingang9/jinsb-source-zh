@@ -24,6 +24,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：Circle = 圆形；Squircle = 圆角方形；4-Sided Cookie = 四边饼干形；7-Sided Cookie = 七边饼干形；Teardrop = 水滴形；Arch = 拱形；Octagon = 八边形"
+  },
+  {
    "key": "edge",
    "title": "去除玻璃边框",
    "kind": "switch",

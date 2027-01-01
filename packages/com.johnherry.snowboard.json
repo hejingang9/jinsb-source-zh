@@ -1,32 +1,32 @@
 {
  "id": "com.johnherry.snowboard",
- "name": "SnowBoard",
- "version": "1.0",
- "author": "Spark & Dennis D. Bednarz (bản port cho jinsb)",
- "description": "SnowBoard 图标主题引擎：读取 SnowBoard/Anemone/WinterBoard 主题（IconBundles/<bundle id>.png），在 SpringBoard 中把图标覆盖到应用上。",
+ "name": "SnowBoard · 图标主题引擎",
+ "version": "1.0-zh1",
+ "author": "Spark、Dennis D. Bednarz、John Herry · 007over汉化",
+ "description": "SnowBoard 图标主题引擎：读取 SnowBoard/Anemone/WinterBoard 主题（IconBundles/<包标识>.png），把主题图标覆盖到主屏幕应用上。需自备主题文件。",
  "section": "主屏幕",
  "prefs": [
   {
    "key": "enabled",
-   "title": "启用 SnowBoard",
+   "title": "启用滑雪板",
    "kind": "switch",
    "default": true
   },
   {
    "key": "themePath",
-   "title": "主题路径（包含 IconBundles）",
+   "title": "主题路径（包含 IconBundles 的文件夹）",
    "kind": "text",
    "default": "/var/mobile/Documents/Themes"
   },
   {
    "key": "maskIcons",
-   "title": "按 mask 给图标圆角",
+   "title": "图标以遮罩裁切圆角",
    "kind": "switch",
    "default": true
   },
   {
    "key": "themeHint",
-   "title": "SnowBoard/Anemone/WinterBoard 主题：把含 IconBundles/<bundle id>.png 的主题文件夹放好，路径填到上方。",
+   "title": "设置包含 IconBundles/<bundleidentifier>.png 的主题文件夹，并填入上方路径。",
    "kind": "note"
   }
  ],

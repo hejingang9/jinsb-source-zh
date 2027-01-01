@@ -79,6 +79,10 @@
    "default": "Cross-fade"
   },
   {
+   "kind": "note",
+   "title": "选项对照：Cross-fade = 交叉淡化；Frosted Glass = 磨砂玻璃；Depth = 深度"
+  },
+  {
    "key": "fill",
    "title": "图片铺满屏幕（Fill）",
    "kind": "switch",

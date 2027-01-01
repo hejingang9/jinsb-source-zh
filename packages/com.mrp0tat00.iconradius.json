@@ -44,6 +44,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：White = 白色；Black = 黑色；Accent Blue = 强调蓝；Gold = 金色；Red = 红色"
+  },
+  {
    "key": "applyFolders",
    "title": "应用于文件夹图标",
    "kind": "switch",
