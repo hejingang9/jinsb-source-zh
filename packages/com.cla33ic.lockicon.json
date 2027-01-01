@@ -3,7 +3,7 @@
  "name": "LockIcon",
  "version": "1.3",
  "author": "cla33ic",
- "description": "Moves, resizes, recolors, or hides the Face ID lock icon on the lock screen, or restyles it inside the Dynamic Island. Comes with eleven animated designs from the LatchKey tweak.",
+ "description": "移动、缩放、改色或隐藏锁屏的 Face ID 锁图标，或在灵动岛内换样式。附带 LatchKey 的十一种动画设计。",
  "section": "锁屏",
  "prefs": [
   {
