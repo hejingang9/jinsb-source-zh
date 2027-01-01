@@ -3,7 +3,7 @@
  "name": "NotifyPop",
  "version": "1.0.0",
  "author": "nexium",
- "description": "Notification list cells spring into view with a quick scale and rotation. Works for notifications in Notification Center and on the Lock Screen.",
+ "description": "通知列表卡片以快速缩放和旋转弹入。通知中心和锁屏的通知都生效。",
  "section": "通知",
  "prefs": [
   {

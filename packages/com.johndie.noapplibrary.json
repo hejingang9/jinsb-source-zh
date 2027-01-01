@@ -3,7 +3,7 @@
  "name": "No App Library",
  "version": "1.0.0",
  "author": "Jond_ie",
- "description": "No more App Library after your last Home Screen page.",
+ "description": "主屏幕最后一页之后不再有 App 资源库。",
  "section": "主屏幕",
  "prefs": [],
  "script": "// No App Library for jinsb, iOS 27: the Home Screen ends with its last page.\nconst VERSION = \"1.0.0\";\nconst none = always(\"SBRootFolderView\", \"trailingCustomPageCount\", 0);\nconst root = () => cls(\"SBIconController\").sharedInstance().iconManager().rootFolderController();\nfunction refresh() {\n  const controller = root(), view = controller.rootFolderView();\n  const last = Number(view.iconListViewCount()) + Number(view.leadingCustomPageCount()) - 1;\n  if (Number(view.currentPageIndex()) > last) controller.call(\"setCurrentPageIndex:animated:\", last, false);\n  view.call(\"_updatePageControlNumberOfPages\");\n  view.setNeedsLayout();\n  view.layoutIfNeeded();\n}\nonSwitch(on => { none(!!on); refresh(); });\nafter(0.5, () => { refresh(); log(\"No App Library\", VERSION, \"ready\"); });\n"

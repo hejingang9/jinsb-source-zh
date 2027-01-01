@@ -3,7 +3,7 @@
  "name": "SuckClose",
  "version": "1.0.3",
  "author": "nexium",
- "description": "Changes only the App Switcher close animation. When an app card is swiped up and closed, it spins, tilts and gets sucked to the side instead of flying straight up. Opening apps is untouched.",
+ "description": "只改 App 切换器的关闭动画。应用卡片上滑关闭时旋转、倾斜并被吸到一侧，而不是直直飞走。打开应用不受影响。",
  "section": "App 切换器",
  "prefs": [
   {

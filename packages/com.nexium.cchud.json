@@ -3,7 +3,7 @@
  "name": "ControlCenterHUD",
  "version": "1.3.0",
  "author": "nexium",
- "description": "Adds two movable buttons to Control Center: a sparkle HUD button and a respring button. Sound and image are chosen from a settings panel inside the HUD. The HUD supports audio/video sound, images, blur, rotation, colours and auto-hide.",
+ "description": "给控制中心加两个可移动按钮：闪光 HUD 按钮和 Respring 按钮。声音和图片在 HUD 内的设置面板选择。HUD 支持音视频、图片、模糊、旋转、颜色和自动隐藏。",
  "section": "控制中心",
  "prefs": [
   {

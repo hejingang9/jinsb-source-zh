@@ -4,7 +4,7 @@
  "version": "1.0.0",
  "author": "Cyanide (ported to jinsb)",
  "description": "移除背光渐隐，并在开启/关闭屏幕时加快唤醒动画。",
- "section": "SpringBoard",
+ "section": "主屏幕",
  "prefs": [
   {
    "key": "backlightFade",

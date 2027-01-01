@@ -3,7 +3,7 @@
  "name": "BannerDrop",
  "version": "1.0.0",
  "author": "nexium",
- "description": "Incoming banners drop in from above with a small bounce, tilt and fade, then settle into the normal position.",
+ "description": "来通知横幅从上方掉入，带小幅弹跳、倾斜和淡入，再落到正常位置。",
  "section": "通知",
  "prefs": [
   {

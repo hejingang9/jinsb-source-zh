@@ -3,7 +3,7 @@
  "name": "AppData",
  "version": "1.1.1",
  "author": "Jond_ie",
- "description": "Hold an app icon or swipe up on it to see its version, folders and bundle ID. You can also change the badge, clear caches or jump to its settings. Idea from AppData by Fouad Raheb.",
+ "description": "长按或上滑应用图标，查看版本、文件夹和包名。还能改角标、清缓存或跳到该应用设置。灵感来自 Fouad Raheb 的 AppData。",
  "section": "主屏幕",
  "prefs": [
   {

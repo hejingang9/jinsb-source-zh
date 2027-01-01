@@ -3,7 +3,7 @@
  "name": "HomeBar",
  "version": "1.1.1",
  "author": "nexium",
- "description": "A permanently visible, custom-coloured home indicator. A transparent high-level SpringBoard window draws a rounded pill at the bottom of the screen over apps, so the bar stays visible instead of fading out.",
+ "description": "常驻可见、可自定义颜色的 Home 指示条。用透明的高层级 SpringBoard 窗口在屏幕底部应用之上绘制圆角胶囊，让指示条一直显示、不再淡出。",
  "section": "主屏幕",
  "prefs": [
   {
