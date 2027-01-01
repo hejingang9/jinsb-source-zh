@@ -3,6 +3,16 @@
  "description": "第三方 JinsB 插件源汉化合并：Mr-P0tat00、Lober26、Alaa、Hvrizxn、ZYN、SpringBoard Accents、Island Source、John Herry、rAze-ux 聚合源（26 个仓库）等。介绍、分类、设置项与选项深度汉化；脚本按原文匹配的选项保留原值并附中文对照。",
  "packages": [
   {
+   "id": "com.tweakhay.chatheads",
+   "name": "悬浮聊天",
+   "version": "1.8.19-zh1",
+   "author": "Trần Hữu Long",
+   "description": "通过悬浮球搜索并打开应用，支持收藏、最近使用、贴边和窗口缩放。简体中文。",
+   "section": "多任务",
+   "file": "packages/com.tweakhay.chatheads.json",
+   "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.tweakhay.chatheads.png"
+  },
+  {
    "id": "com.hejingang9.wechatlite",
    "name": "微信助手 · 微信净化（测试）",
    "version": "0.9",
