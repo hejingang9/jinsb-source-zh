@@ -34,6 +34,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：Adaptive = 自适应；White = 白色；Black = 黑色"
+  },
+  {
    "key": "offsetX",
    "title": "水平偏移",
    "kind": "slider",
