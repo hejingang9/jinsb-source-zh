@@ -3,7 +3,7 @@
  "name": "FlexClock",
  "version": "0.3",
  "author": "Lumid, after tr3tol",
- "description": "Lock screen clock made of pictures: Anime, Pixel, CRT and Sakura digits, animated or still, with size, spacing and tint. For iOS 27. Port of FlexClock (GPL-3.0).",
+ "description": "图片拼成的锁屏时钟：动漫、像素、CRT、樱花数字，可动可静，大小/间距/色调可调。适用于 iOS 27。移植自 FlexClock（GPL-3.0）。",
  "section": "锁屏",
  "prefs": [
   {
