@@ -1,7 +1,7 @@
 {
  "id": "com.nexium.notifypop",
  "name": "NotifyPop",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "nexium",
  "description": "通知列表卡片以快速缩放和旋转弹入。通知中心和锁屏的通知都生效。",
  "section": "通知",

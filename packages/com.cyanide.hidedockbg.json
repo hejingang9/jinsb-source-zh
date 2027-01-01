@@ -1,7 +1,7 @@
 {
  "id": "com.cyanide.hidedockbg",
  "name": "Hide Dock Background",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "Cyanide (ported to jinsb)",
  "description": "移除 Dock 后面的模糊/玻璃背景而不隐藏图标。支持普通和浮动 Dock。",
  "section": "Dock",

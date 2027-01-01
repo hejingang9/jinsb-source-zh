@@ -1,7 +1,7 @@
 {
  "id": "com.jaxson.wx.antirecall",
  "name": "WeChat Anti-Recall · 微信防撤回",
- "version": "1.1.0",
+ "version": "1.1.0-zh1",
  "author": "Jaxson",
  "description": "对方撤回消息时保留原消息，并在聊天流中插入灰色系统提示，可在设置中开关提示（同类「微信防撤回」4 选 1，勿同时启用）",
  "section": "应用",

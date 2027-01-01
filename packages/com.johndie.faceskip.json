@@ -1,7 +1,7 @@
 {
  "id": "com.johndie.faceskip",
  "name": "FaceSkip",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "Jond_ie",
  "description": "Face ID 解锁后无需向上滑动。也可加快解锁动画。",
  "section": "锁屏",

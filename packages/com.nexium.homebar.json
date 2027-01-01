@@ -1,7 +1,7 @@
 {
  "id": "com.nexium.homebar",
  "name": "HomeBar",
- "version": "1.1.1",
+ "version": "1.1.1-zh1",
  "author": "nexium",
  "description": "常驻可见、可自定义颜色的 Home 指示条。用透明的高层级 SpringBoard 窗口在屏幕底部应用之上绘制圆角胶囊，让指示条一直显示、不再淡出。",
  "section": "主屏幕",

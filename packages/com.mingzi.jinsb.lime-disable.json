@@ -1,7 +1,7 @@
 {
  "id": "com.mingzi.jinsb.lime-disable",
  "name": "Real Dynamic Island · 真灵动岛",
- "version": "1.0",
+ "version": "1.0-zh1",
  "author": "mingzi88066",
  "description": "把系统状态胶囊从灵动岛上隐藏：录屏、定位、热点、蓝牙、面容、麦克风、充电、AirPods。移植自 ZhenLingDongDao 的 LimeDisableEvents（通知上岛部分需要运行时新建类与手势回调，超出 jinsb 能力，未包含）。",
  "section": "状态栏",

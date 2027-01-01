@@ -1,7 +1,7 @@
 {
  "id": "com.johnherry.cameracontrol",
  "name": "Camera Control · 相机键菜单",
- "version": "1.2",
+ "version": "1.2-zh1",
  "author": "John Herry",
  "description": "轻触相机控制键打开菜单，滑动浏览，轻触两次打开所选应用。可自定义列表、位置、灵敏度、自动关闭、方向、循环等。",
  "section": "相机控制",

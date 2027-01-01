@@ -1,7 +1,7 @@
 {
  "id": "com.cyanide.dockiconcount",
  "name": "Dock Icon Count",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "Cyanide (ported to jinsb)",
  "description": "设置 Dock 中的最大图标数（竖屏和横屏）。",
  "section": "Dock",

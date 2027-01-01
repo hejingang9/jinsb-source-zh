@@ -1,7 +1,7 @@
 {
  "id": "com.mrp0tat00.latchkey",
  "name": "LatchKey",
- "version": "1.0",
+ "version": "1.0-zh1",
  "author": "Mr-P0tat00 (after MDausch)",
  "description": "自定义锁定屏幕 Face ID 锁头图标：X/Y 位置、缩放、颜色、隐藏锁头或隐藏运营商名称。",
  "section": "锁屏",

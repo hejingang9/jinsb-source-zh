@@ -1,7 +1,7 @@
 {
  "id": "com.mingzi.jinsb.drive",
  "name": "JXEDT No Ads · 驾校一点通去广告",
- "version": "1.0",
+ "version": "1.0-zh1",
  "author": "mingzi88066",
  "description": "去除驾校一点通的开屏广告（含启动期、热启动与回前台）。合并了 DriveADBlock 与 NoSplashAd 中针对该 App 的规则。（目标应用：com.jiaxiao.driveAPP）",
  "section": "应用",

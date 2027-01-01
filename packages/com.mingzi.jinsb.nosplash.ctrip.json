@@ -1,7 +1,7 @@
 {
  "id": "com.mingzi.jinsb.nosplash.ctrip",
  "name": "Ctrip Travel · 开屏去广告",
- "version": "1.0",
+ "version": "1.0-zh1",
  "author": "mingzi88066",
  "description": "携程旅行开屏广告拦截（NoSplashAd 拆分）。（目标应用：ctrip.com）",
  "section": "应用",

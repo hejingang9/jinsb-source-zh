@@ -1,7 +1,7 @@
 {
  "id": "com.johndie.noapplibrary",
  "name": "No App Library",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "Jond_ie",
  "description": "主屏幕最后一页之后不再有 App 资源库。",
  "section": "主屏幕",

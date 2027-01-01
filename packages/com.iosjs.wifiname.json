@@ -1,7 +1,7 @@
 {
  "id": "com.iosjs.wifiname",
  "name": "Wi-Fi · 名字",
- "version": "3.1",
+ "version": "3.1-zh1",
  "author": "iosjs",
  "description": "把状态栏 Wi-Fi 图标换成你自己写的文字或符号，支持纯文字、emoji+文字、纯符号、带括号等格式。",
  "section": "状态栏",

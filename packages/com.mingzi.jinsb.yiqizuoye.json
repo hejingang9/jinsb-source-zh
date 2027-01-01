@@ -1,7 +1,7 @@
 {
  "id": "com.mingzi.jinsb.yiqizuoye",
  "name": "Yiqi Zuoye No Ads · 一起作业去广告",
- "version": "1.0",
+ "version": "1.0-zh1",
  "author": "mingzi88066",
  "description": "去除一起作业的开屏与首页广告。合并了 yiqizuoye-noads 与 NoSplashAd 中针对该 App 的规则。（目标应用：com.17zuoye.homework）",
  "section": "应用",

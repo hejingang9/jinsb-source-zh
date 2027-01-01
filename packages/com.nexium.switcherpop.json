@@ -1,7 +1,7 @@
 {
  "id": "com.nexium.switcherpop",
  "name": "SwitcherPop",
- "version": "1.0.2",
+ "version": "1.0.2-zh1",
  "author": "nexium",
  "description": "App 切换器卡片以弹性缩放加轻微旋转弹出，每次切换器出现或新增卡片时触发。",
  "section": "App 切换器",

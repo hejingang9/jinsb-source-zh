@@ -1,7 +1,7 @@
 {
  "id": "com.johndie.nohomebar",
  "name": "No Home Bar",
- "version": "1.1.0",
+ "version": "1.1.0-zh1",
  "author": "Jond_ie",
  "description": "隐藏屏幕底部的横条，含锁屏。仍可上滑返回主屏幕。",
  "section": "主屏幕",

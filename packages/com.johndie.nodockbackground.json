@@ -1,7 +1,7 @@
 {
  "id": "com.johndie.nodockbackground",
  "name": "No Dock Background",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "Jond_ie",
  "description": "Dock 图标去掉背后的玻璃底。可与 Floating Dock 配合使用。",
  "section": "主屏幕",

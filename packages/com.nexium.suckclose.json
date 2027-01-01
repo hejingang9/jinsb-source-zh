@@ -1,7 +1,7 @@
 {
  "id": "com.nexium.suckclose",
  "name": "SuckClose",
- "version": "1.0.3",
+ "version": "1.0.3-zh1",
  "author": "nexium",
  "description": "只改 App 切换器的关闭动画。应用卡片上滑关闭时旋转、倾斜并被吸到一侧，而不是直直飞走。打开应用不受影响。",
  "section": "App 切换器",

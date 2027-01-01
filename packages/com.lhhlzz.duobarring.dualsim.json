@@ -1,7 +1,7 @@
 {
  "id": "com.lhhlzz.duobarring.dualsim",
  "name": "DuoBar Ring · 双卡版",
- "version": "1.1.2",
+ "version": "1.1.2-zh1",
  "author": "lhhlzz",
  "description": "安装会自动启用。已撤下的另一款双卡版 1.0.0 曾有注入后重启的反馈。本版尚未真机验证。",
  "section": "状态栏",

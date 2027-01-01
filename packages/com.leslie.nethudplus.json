@@ -1,7 +1,7 @@
 {
  "id": "com.leslie.nethudplus",
  "name": "NetHUD+ · 样式",
- "version": "1.1",
+ "version": "1.1-zh1",
  "author": "Leslie & Muse",
  "description": "给内置 NetHUD 网速加上下行单独颜色、左右/上下位置、字号、粗细、透明度和背景。需先开启内置 NetHUD。（同类「网速 NetHUD」4 选 1，勿同时启用）",
  "section": "状态栏",

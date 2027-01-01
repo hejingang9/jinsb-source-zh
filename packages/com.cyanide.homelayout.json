@@ -1,7 +1,7 @@
 {
  "id": "com.cyanide.homelayout",
  "name": "Home Layout Extras",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "Cyanide (ported to jinsb)",
  "description": "使用 SpringBoard 布局配置缩放主屏幕和 Dock 图标，并增加额外的垂直边距。",
  "section": "主屏幕",

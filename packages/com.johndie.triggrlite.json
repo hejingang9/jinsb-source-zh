@@ -1,7 +1,7 @@
 {
  "id": "com.johndie.triggrlite",
  "name": "Triggr Lite",
- "version": "1.0.6",
+ "version": "1.0.6-zh1",
  "author": "Jond_ie",
  "description": "为 Action 按钮、电源键和音量键选择功能。支持单按、双按和长按。",
  "section": "系统",

@@ -1,7 +1,7 @@
 {
  "id": "com.nightvibes33.appdata",
  "name": "AppData",
- "version": "1.2.7",
+ "version": "1.2.7-zh1",
  "author": "ZYN",
  "description": "Fouad Raheb 的 AppData 的 iOS 27 Liquid Glass 版：悬浮玻璃面板，含管理操作（更新角标、清除应用数据、重置权限、卸载保留数据）、更多信息（版本、URL Schemes、Entitlements）、容器与 App Groups。警告：清除数据可能丢登录状态，勿随意对微信操作。",
  "section": "工具",

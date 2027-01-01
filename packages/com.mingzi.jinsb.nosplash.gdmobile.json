@@ -1,7 +1,7 @@
 {
  "id": "com.mingzi.jinsb.nosplash.gdmobile",
  "name": "China Mobile GD · 开屏去广告",
- "version": "1.0",
+ "version": "1.0-zh1",
  "author": "mingzi88066",
  "description": "中国移动广东 App 开屏广告拦截（NoSplashAd 拆分）。（目标应用：com.gdmobile.gmcchh）",
  "section": "应用",

@@ -1,7 +1,7 @@
 {
  "id": "com.ephs.xhsnoads",
  "name": "Xiaohongshu No Ads · 小红书去广告",
- "version": "1.0.2",
+ "version": "1.0.2-zh1",
  "author": "EPHS",
  "description": "屏蔽小红书开屏广告、首页/发现信息流广告、视频流与中插广告、搜索结果广告及评论区广告，各项支持独立开关。",
  "section": "应用",

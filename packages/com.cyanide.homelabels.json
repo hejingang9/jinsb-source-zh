@@ -1,7 +1,7 @@
 {
  "id": "com.cyanide.homelabels",
  "name": "Home Labels",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "Cyanide (ported to jinsb)",
  "description": "在主屏幕、文件夹和 Dock 上分别显示或隐藏应用标签。",
  "section": "主屏幕",

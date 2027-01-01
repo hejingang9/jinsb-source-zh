@@ -1,7 +1,7 @@
 {
  "id": "com.cyanide.disableapplibrary",
  "name": "Disable App Library",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "Cyanide (ported to jinsb)",
  "description": "从主屏幕移除末尾的 App Library 页面及其圆点。",
  "section": "主屏幕",

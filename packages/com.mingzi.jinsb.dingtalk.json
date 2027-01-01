@@ -1,7 +1,7 @@
 {
  "id": "com.mingzi.jinsb.dingtalk",
  "name": "DingTalk: No Ads · 钉钉助手",
- "version": "1.0",
+ "version": "1.0-zh1",
  "author": "mingzi88066",
  "description": "合并 NoSplashAd 的钉钉开屏拦截与 DingTalkPadSpoof 的 iPad 识别伪装。",
  "section": "应用",

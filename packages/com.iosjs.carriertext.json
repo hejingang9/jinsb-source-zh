@@ -1,7 +1,7 @@
 {
  "id": "com.iosjs.carriertext",
  "name": "Carrier Text · 运营商文字",
- "version": "1.2",
+ "version": "1.2-zh1",
  "author": "iosjs",
  "description": "把状态栏运营商文字换成你自己写的字，设置里随时改。（同类「运营商文字」3 选 1，勿同时启用）",
  "section": "状态栏",

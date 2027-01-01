@@ -1,7 +1,7 @@
 {
  "id": "com.nightvibes33.cranelite",
  "name": "CraneLite",
- "version": "1.0.13",
+ "version": "1.0.13-zh1",
  "author": "ZYN",
  "description": "每个应用多份本地数据容器——长按任意应用图标 → 容器，可新建、切换、重置或删除槽位。适用于本地存档/账号的应用和游戏；依赖 iOS 钥匙串、iCloud 或设备登录的应用无法隔离账号。",
  "section": "工具",

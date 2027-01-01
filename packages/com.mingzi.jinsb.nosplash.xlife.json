@@ -1,7 +1,7 @@
 {
  "id": "com.mingzi.jinsb.nosplash.xlife",
  "name": "Xlife · 开屏去广告",
- "version": "1.0",
+ "version": "1.0-zh1",
  "author": "mingzi88066",
  "description": "Xlife 开屏广告页出现后自动点“跳过”（NoSplashAd 拆分）。（目标应用：com.BlackBee.Xlife）",
  "section": "应用",

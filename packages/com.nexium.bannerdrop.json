@@ -1,7 +1,7 @@
 {
  "id": "com.nexium.bannerdrop",
  "name": "BannerDrop",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "nexium",
  "description": "来通知横幅从上方掉入，带小幅弹跳、倾斜和淡入，再落到正常位置。",
  "section": "通知",

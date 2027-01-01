@@ -1,7 +1,7 @@
 {
  "id": "com.cyanide.carrieralias",
  "name": "Carrier Alias",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "Cyanide (ported to jinsb)",
  "description": "使用 SpringBoard 自己的 StatusBarImages 表更改状态栏运营商名称。支持双 SIM / eSIM。",
  "section": "状态栏",

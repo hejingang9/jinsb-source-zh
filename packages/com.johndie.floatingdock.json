@@ -1,7 +1,7 @@
 {
  "id": "com.johndie.floatingdock",
  "name": "Floating Dock",
- "version": "1.1.0",
+ "version": "1.1.0-zh1",
  "author": "Jond_ie",
  "description": "Dock 中最多六个应用，旁边有最近应用和 App Library，类似 iPad。仅主屏幕。",
  "section": "主屏幕",

@@ -1,7 +1,7 @@
 {
  "id": "com.johndie.cleanlock",
  "name": "CleanLock",
- "version": "1.1.1",
+ "version": "1.1.1-zh1",
  "author": "Jond_ie",
  "description": "在锁定屏幕上隐藏手电筒和相机按钮、时间、日期或状态栏。每项都有独立开关。",
  "section": "锁屏",

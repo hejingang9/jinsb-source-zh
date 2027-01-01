@@ -1,7 +1,7 @@
 {
  "id": "com.cyanide.disableiconflyin",
  "name": "Disable Icon Fly-In",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "Cyanide (ported to jinsb)",
  "description": "从锁定屏幕解锁后跳过主屏幕图标飞入弹跳动画。",
  "section": "主屏幕",

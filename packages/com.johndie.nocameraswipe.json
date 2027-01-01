@@ -1,7 +1,7 @@
 {
  "id": "com.johndie.nocameraswipe",
  "name": "No Camera Swipe",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "Jond_ie",
  "description": "阻止锁定屏幕滑动打开相机。相机按钮仍然有效。",
  "section": "锁屏",

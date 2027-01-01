@@ -1,7 +1,7 @@
 {
  "id": "com.lhhlzz.clockformat",
  "name": "Clock Format · 自定义时钟格式",
- "version": "1.0.1",
+ "version": "1.0.1-zh1",
  "author": "lhhlzz",
  "description": "⚠️注意 · 自定义状态栏单行时钟。默认显示时、分、秒，可加入日期、星期或上下午，支持中文和全角标点。请勿与 2nd 等时钟插件同时使用。尚未真机验证。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
  "section": "状态栏",

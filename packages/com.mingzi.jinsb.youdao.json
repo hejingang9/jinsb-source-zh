@@ -1,7 +1,7 @@
 {
  "id": "com.mingzi.jinsb.youdao",
  "name": "Youdao No Ads · 有道翻译官去广告",
- "version": "1.0",
+ "version": "1.0-zh1",
  "author": "mingzi88066",
  "description": "去除有道翻译官开屏广告（启动期与首屏广告判断）。移植自 com.mingzi88066.youdaonoads。（目标应用：youdao.trans）",
  "section": "应用",

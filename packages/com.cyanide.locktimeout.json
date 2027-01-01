@@ -1,7 +1,7 @@
 {
  "id": "com.cyanide.locktimeout",
  "name": "Lock Screen Timeout",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "Cyanide (ported to jinsb)",
  "description": "延长锁定屏幕在变暗或关闭前的最短空闲时间。需 respring 生效。",
  "section": "锁屏",

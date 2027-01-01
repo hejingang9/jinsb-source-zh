@@ -1,7 +1,7 @@
 {
  "id": "com.mingzi.jinsb.fliggy",
  "name": "Fliggy No Ads · 飞猪旅游去广告",
- "version": "1.0",
+ "version": "1.0-zh1",
  "author": "mingzi88066",
  "description": "拦截飞猪旅游的启动开屏广告、启动弹窗和首页广告弹层，不影响正常预订功能。移植自 com.apelin.fliggynostartupads。（目标应用：com.taobao.travel）",
  "section": "应用",

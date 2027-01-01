@@ -1,7 +1,7 @@
 {
  "id": "com.mingzi.jinsb.dada",
  "name": "JD Delivery No Ads · 秒送去广告",
- "version": "1.0",
+ "version": "1.0-zh1",
  "author": "mingzi88066",
  "description": "去除京东秒送骑士的开屏广告与 iMax 推送弹窗广告。移植自 roothide 版 com.apelin.dadastaffnoads。（目标应用：com.dada.staff）",
  "section": "应用",
