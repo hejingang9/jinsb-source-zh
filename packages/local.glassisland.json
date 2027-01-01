@@ -1,7 +1,7 @@
 {
  "id": "local.glassisland",
  "name": "Glass Island",
- "version": "0.8",
+ "version": "0.8-zh1",
  "author": "Lumid",
  "description": "灵动岛变成清透的液态玻璃，小尺寸和展开状态都是。源自 khanhduytran0 的 LiquidGlassDynamicIsland（MIT）。适用于 iOS 27。",
  "section": "主屏幕",

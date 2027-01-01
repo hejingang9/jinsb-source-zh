@@ -1,7 +1,7 @@
 {
  "id": "my.source.wechathelper",
  "name": "WeChat Helper · 微信助手",
- "version": "3.0",
+ "version": "3.0-zh1",
  "author": "QQ127",
  "description": "微信（com.tencent.xin）的 jinsb 注入插件：液态玻璃、语音自动转文字、快速搜索网络表情、快捷发送图片/表情。滑动返回已拆为独立插件「左滑返回」。",
  "section": "应用",

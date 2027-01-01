@@ -1,7 +1,7 @@
 {
  "id": "springboardaccents.lowbatteryclock",
  "name": "Low Battery Clock",
- "version": "0.1.1",
+ "version": "0.1.1-zh1",
  "description": "低电量时状态栏时钟变琥珀色，充电后恢复。",
  "section": "状态栏",
  "prefs": [

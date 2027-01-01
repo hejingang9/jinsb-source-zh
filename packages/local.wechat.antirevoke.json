@@ -1,7 +1,7 @@
 {
  "id": "local.wechat.antirevoke",
  "name": "Anti-Recall (core) · 防撤回核心",
- "version": "1.1",
+ "version": "1.1-zh1",
  "author": "after chunqing-ios anti-revoke hooks (MIT)",
  "description": "对方撤回后原消息保留。v1.1 排查版：默认只挂主入口 MessageRevokeMgr，备用入口 CMessageMgr 默认关且不安装，主入口无效再开。自己撤回在本地也会被拦，没有自制提示和高亮。微信关闭后需重新 Inject。（同类「微信防撤回」4 选 1，勿同时启用）",
  "section": "应用",

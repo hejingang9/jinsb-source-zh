@@ -1,7 +1,7 @@
 {
  "id": "vn.thinh.0xclip",
  "name": "0xClip",
- "version": "1.2",
+ "version": "1.2-zh1",
  "author": "Thinh Dao",
  "description": "iOS 27 剪贴板历史：保存文字、链接、图片，按类型筛选，置顶、收藏、逐条或全部删除；长按查看全文、编辑或 PiP 悬浮到其他 App；从键盘上滑打开，点按粘贴，点外部关闭；自动应答「允许粘贴」弹窗。要求 jinsb 2.4.0+。",
  "section": "系统",

@@ -1,7 +1,7 @@
 {
  "id": "local.snowrain",
  "name": "Snow & Rain",
- "version": "0.2",
+ "version": "0.2-zh1",
  "author": "Lumid",
  "description": "锁屏和主屏幕飘落雪、雨或两者，在时钟和图标背后。数量、速度、大小、风力可调。适用于 iOS 27。",
  "section": "娱乐",

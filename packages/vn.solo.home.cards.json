@@ -1,8 +1,8 @@
 {
  "id": "vn.solo.home.cards",
- "name": "Solo Việt • Duo",
- "version": "0.3.10",
- "author": "Solo Việt • Bản cộng đồng",
+ "name": "Solo Việt • Duo · 双卡主页卡片",
+ "version": "0.3.10-zh1",
+ "author": "Solo Việt • 社区版",
  "section": "主屏幕",
  "description": "优先 iOS 动画，切换应用时延迟网格对齐。保留纵向 Dock 与 DuoBar。",
  "prefs": [

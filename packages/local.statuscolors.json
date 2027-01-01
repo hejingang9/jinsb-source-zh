@@ -1,7 +1,7 @@
 {
  "id": "local.statuscolors",
  "name": "Status Colors",
- "version": "0.1",
+ "version": "0.1-zh1",
  "author": "Lumid",
  "description": "状态栏的时钟、信号、移动网络、Wi-Fi、电池、专注和静音图标任意配色，各自独立。适用于 iOS 27。",
  "section": "主屏幕",

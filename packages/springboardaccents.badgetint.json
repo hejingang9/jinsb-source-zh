@@ -1,7 +1,7 @@
 {
  "id": "springboardaccents.badgetint",
  "name": "Badge Tint",
- "version": "0.2.1",
+ "version": "0.2.1-zh1",
  "description": "更改主屏幕通知角标的背景颜色。",
  "section": "主屏幕",
  "prefs": [

@@ -1,7 +1,7 @@
 {
  "id": "my.source.momentsoriginal",
  "name": "Original Moments · 朋友圈原图",
- "version": "2.2",
+ "version": "2.2-zh1",
  "author": "QQ127",
  "description": "独立插件：朋友圈发图菜单“从相册选择（原图）”、相册“原图”勾选框；图片跳过客户端压缩。视频由微信服务器压缩，不支持。",
  "section": "应用",

@@ -1,7 +1,7 @@
 {
  "id": "my.source.wechatmsgtime",
  "name": "Message Time · 消息时间",
- "version": "1.2.2",
+ "version": "1.2.2-zh1",
  "author": "QQ127",
  "description": "在微信聊天中每条消息的头像下方或上方显示发送时间，格式为 HH:MM:SS（时:分:秒）。",
  "section": "06 应用增强 · 微信",

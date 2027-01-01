@@ -1,7 +1,7 @@
 {
  "id": "my.source.wechatvoiceforward",
  "name": "Voice Forward · 语音转发",
- "version": "2.0",
+ "version": "2.0-zh1",
  "author": "QQ127",
  "description": "独立插件：长按语音消息出现“转发”，发给好友/群后对方收到可播放的语音。jinsb 2.4 的驻留脚本模式下会自动退回 jinsb 引擎运行（因此需要 jinsb 保持打开）。",
  "section": "应用",

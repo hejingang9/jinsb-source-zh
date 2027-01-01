@@ -1,7 +1,7 @@
 {
  "id": "pink.rin.batterygif",
  "name": "BatteryGIF",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "SimplyRin",
  "description": "电池图标上的动态 GIF，随电池在 Dynamic Island 旁移动。可从列表、网址或自己的文件选择。AGPL-3.0。",
  "section": "状态栏",

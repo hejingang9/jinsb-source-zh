@@ -1,7 +1,7 @@
 {
  "id": "local.ipaddock",
  "name": "iPad Dock",
- "version": "0.3",
+ "version": "0.3-zh1",
  "author": "Lumid",
  "description": "SpringBoard 自带的悬浮 iPad Dock，带最近应用和 App 资源库。需要 jinsb 2.0 或更新。适用于 iOS 27。",
  "section": "主屏幕",

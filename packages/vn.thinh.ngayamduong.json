@@ -1,7 +1,7 @@
 {
  "id": "vn.thinh.ngayamduong",
  "name": "0xLunar",
- "version": "1.2.3",
+ "version": "1.2.3-zh1",
  "author": "Thinh Dao, YV5B0",
  "description": "状态栏农历，显示在时钟正下方。5 种格式可选，可调时间/日期大小与位置，字体跟随系统，离线计算含闰月。与 2nd、2nd Clock Fix 冲突（启用前先关）。基于 YV5B0 的 Heure et Date FR（GPLv3）。1.2.2 修复应用内 DuoBar 电量/Wi-Fi/信号消失。",
  "section": "状态栏",

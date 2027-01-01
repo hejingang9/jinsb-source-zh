@@ -1,7 +1,7 @@
 {
  "id": "local.gravity",
  "name": "Gravity",
- "version": "0.2",
+ "version": "0.2-zh1",
  "author": "Lumid",
  "description": "在主屏幕摇一摇手机，图标掉落、弹跳并跟随倾斜。再摇一次飞回原位。适用于 iOS 27。",
  "section": "主屏幕",

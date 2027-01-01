@@ -1,7 +1,7 @@
 {
  "id": "springboardaccents.quietbar",
  "name": "Quiet Bar",
- "version": "0.1.1",
+ "version": "0.1.1-zh1",
  "description": "降低状态栏 Wi-Fi 与蜂窝信号图标亮度。",
  "section": "状态栏",
  "prefs": [

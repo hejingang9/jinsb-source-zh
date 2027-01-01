@@ -1,7 +1,7 @@
 {
  "id": "vn.thinh.huyhieumau",
  "name": "0xBadge",
- "version": "1.1.1",
+ "version": "1.1.1-zh1",
  "author": "Thinh Dao, YV5B0, Jond_ie",
  "description": "通知角标按各 App 颜色着色，保留数字只换背景色。内置 300+ App 配色，其余从图标取色，可手动填 hex，文件夹按内部 App 颜色。与 dotto+ 等角标插件冲突（启用前先关）。基于 Badges Couleur FR 与 dotto+（GPLv3）。",
  "section": "主屏幕",
