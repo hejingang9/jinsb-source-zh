@@ -44,6 +44,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：bar = 条形；pill = 胶囊形；arc = 弧形；fan = 扇形；shelf = 层架；radial = 放射状"
+  },
+  {
    "key": "arcDeg",
    "title": "弧度（度）",
    "kind": "slider",
@@ -92,6 +96,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：system · عادي = 系统；circle · دائري = 圆形；rounded · مربع مستدير = 圆角方形；square · مربع = 方形"
+  },
+  {
    "key": "iconFade",
    "title": "图标淡化（不透明度）",
    "kind": "slider",
@@ -112,6 +120,10 @@
     "gradient",
     "image"
    ]
+  },
+  {
+   "kind": "note",
+   "title": "选项对照：clear = 透明；color = 颜色；gradient = 渐变；image = 图片"
   },
   {
    "key": "bgColor",
@@ -169,6 +181,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：arc = 弧形；slide = 滑动；bounce = 弹跳；parallax = 视差；off = 关"
+  },
+  {
    "key": "duration",
    "title": "时长（秒）",
    "kind": "slider",
@@ -214,6 +230,10 @@
     "frost · ثلج",
     "cracked · زجاج مكسور"
    ]
+  },
+  {
+   "kind": "note",
+   "title": "选项对照：off · إيقاف = 关；frost · ثلج = 霜面；cracked · زجاج مكسور = 碎裂"
   },
   {
    "key": "fxGravity",

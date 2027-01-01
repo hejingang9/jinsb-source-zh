@@ -30,6 +30,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：mochi · موتشي = mochi；pack · حزمة مخصصة = 套装；all · الكل = 全部；cat · قطة = 猫；dog · كلب = 狗；rabbit · أرنب = 兔子；snake · ثعبان = 蛇；ninja · نينجا = 忍者；plumber · سبّاك = 水管工"
+  },
+  {
    "key": "count",
    "title": "角色数量上限",
    "kind": "slider",

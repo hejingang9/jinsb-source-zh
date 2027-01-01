@@ -37,6 +37,10 @@
   },
   {
    "kind": "note",
+   "title": "选项对照：liquid · زجاج سائل = 液态；clear · زجاج شفاف = 透明；dark · زجاج داكن = 深色；macos · ماك = macOS；neon · نيون = 霓虹；minimal · بسيط = 极简；pastel · باستيل = 粉彩；solid · صلب = 实心；custom · مخصص = 自定义；stage · ستيج مانجر = 台前调度；island · الجزيرة = 岛屿；polaroid · بولارويد = 宝丽来；win11 · ويندوز ١١ = win11；cyber · سايبر = 赛博；sticker · ستيكر = 贴纸"
+  },
+  {
+   "kind": "note",
    "title": "每个主题都是完整设计（材质、圆角、阴影、边框、标题栏、按钮、强调色、动画、不透明度），共 15 套。下方单独设置仅在主题为 Custom 时生效。"
   },
   {
@@ -52,6 +56,10 @@
     "light · ضبابي فاتح",
     "off · إيقاف"
    ]
+  },
+  {
+   "kind": "note",
+   "title": "选项对照：liquid · زجاج سائل = 液态；clear · زجاج شفاف = 透明；ultraThin · ضبابي خفيف = 超薄；dark · ضبابي داكن = 深色；light · ضبابي فاتح = 浅色；off · إيقاف = 关"
   },
   {
    "key": "cornerRadius",
@@ -95,6 +103,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：pill · كبسولة زجاجية = 胶囊形；minimal · بسيط = 极简；hidden · مخفي = 隐藏"
+  },
+  {
    "key": "accentColor",
    "title": "强调色（十六进制 RRGGBBAA）",
    "kind": "text",
@@ -110,6 +122,10 @@
     "fade · تلاشي",
     "none · بدون"
    ]
+  },
+  {
+   "kind": "note",
+   "title": "选项对照：spring · زنبرك ناعم = 弹性；fade · تلاشي = 淡出；none · بدون = 无"
   },
   {
    "key": "windowOpacity",
