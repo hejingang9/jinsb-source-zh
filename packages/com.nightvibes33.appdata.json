@@ -4,7 +4,7 @@
  "version": "1.2.7",
  "author": "ZYN",
  "description": "Fouad Raheb 的 AppData 的 iOS 27 Liquid Glass 版：悬浮玻璃面板，含管理操作（更新角标、清除应用数据、重置权限、卸载保留数据）、更多信息（版本、URL Schemes、Entitlements）、容器与 App Groups。警告：清除数据可能丢登录状态，勿随意对微信操作。",
- "section": "实用工具",
+ "section": "工具",
  "prefs": [
   {
    "key": "theme",
@@ -16,6 +16,10 @@
     "Clear Glass"
    ],
    "default": "Liquid Glass (Dark)"
+  },
+  {
+   "kind": "note",
+   "title": "选项对照：Liquid Glass (Dark) = Liquid Glass（深色）；Liquid Glass (Light) = Liquid Glass（浅色）；Clear Glass = 透明玻璃"
   },
   {
    "key": "filza",

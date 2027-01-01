@@ -46,6 +46,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：Glass = 玻璃；Dark = 深色；Light = 浅色；None = 无"
+  },
+  {
    "key": "animate",
    "title": "解锁时播放动画",
    "kind": "switch",

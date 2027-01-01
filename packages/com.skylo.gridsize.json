@@ -21,6 +21,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：Default = 默认"
+  },
+  {
    "key": "rows",
    "title": "行数",
    "kind": "choice",
@@ -35,6 +39,10 @@
     "8",
     "9"
    ]
+  },
+  {
+   "kind": "note",
+   "title": "选项对照：Default = 默认"
   },
   {
    "key": "size",
