@@ -1,0 +1,92 @@
+{
+ "id": "local.gravity",
+ "name": "Gravity",
+ "version": "0.2",
+ "author": "Lumid",
+ "description": "Shake the phone on the home screen and the icons fall, bounce and follow the tilt. Shake again and they fly back. For iOS 27.",
+ "section": "SpringBoard",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "已启用",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "start",
+   "title": "开始",
+   "kind": "choice",
+   "options": [
+    "By shaking",
+    "By itself"
+   ],
+   "default": "By shaking"
+  },
+  {
+   "kind": "note",
+   "title": "选项对照：By shaking = 通过摇动；By itself = 单独"
+  },
+  {
+   "key": "tilt",
+   "title": "跟随倾斜",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "dock",
+   "title": "也包括 Dock 图标",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "key": "jolt",
+   "title": "所需的摇晃强度",
+   "kind": "slider",
+   "min": 0.3,
+   "max": 2,
+   "step": 0.1,
+   "default": 0.8
+  },
+  {
+   "key": "force",
+   "title": "重力",
+   "kind": "slider",
+   "min": 0.1,
+   "max": 3,
+   "step": 0.1,
+   "default": 1
+  },
+  {
+   "key": "bounce",
+   "title": "弹跳",
+   "kind": "slider",
+   "min": 0,
+   "max": 1,
+   "step": 0.1,
+   "default": 0.4
+  },
+  {
+   "key": "friction",
+   "title": "摩擦力",
+   "kind": "slider",
+   "min": 0,
+   "max": 1,
+   "step": 0.1,
+   "default": 0.2
+  },
+  {
+   "key": "burst",
+   "title": "在开头推送",
+   "kind": "slider",
+   "min": 0,
+   "max": 1,
+   "step": 0.1,
+   "default": 0.3
+  },
+  {
+   "kind": "note",
+   "title": "打开应用或锁屏会让图标复位。小组件保持原位。"
+  }
+ ],
+ "script": "// Gravity for jinsb (iOS 27), after Gravity of Larp (AGPL-3.0; idea: Julio Verne, Cyanide's Gravity Lite). Shake the phone on the home\n// screen: the icons of the page fall, bounce and follow the tilt. Shake again and they fly back. The icons stay where they belong in\n// iOS's view tree - UIKit's physics only moves them - and an opened app or the lock screen puts everything back by itself.\nconst LIST = \"SBIconListView\", ICON = \"SBIconView\", SAME = [1, 0, 0, 1, 0, 0];\nconst say = (...a) => log(\"Gravity:\", ...a);\nconst attempt = (what, fn, otherwise) => { try { return fn(); } catch (e) { say(what, \"failed:\", String(e)); return otherwise; } };\nconst num = (key, lo, hi, d) => { const v = pref(key); return Math.min(hi, Math.max(lo, typeof v === \"number\" && isFinite(v) ? v : d)); };\nconst flag = (key, d) => { const v = pref(key); return v === null || v === undefined ? d : !!v; };\nconst can = (o, sel) => !!o && !!o.respondsToSelector_(sel);\nlet set = {}, active = true, booted = false, worlds = [], motion = null, sensing = false, last = [0, 1], ticks = 0;\nlet mean = [0, -1, 0], turns = [], side = null, quiet = 0, since = 0, heard = false, strongest = 0, told = 0, arrived = 0, done = false;\nfunction readSettings() { set = { on: flag(\"enabled\", true), dock: flag(\"dock\", false), tilt: flag(\"tilt\", true), force: num(\"force\", 0.1, 3, 1), bounce: num(\"bounce\", 0, 1, 0.35), friction: num(\"friction\", 0, 1, 0.2), burst: num(\"burst\", 0, 1, 0.3), jolt: num(\"jolt\", 0.3, 2, 0.8), auto: String(pref(\"start\") || \"\") === \"By itself\" }; }\n\n// ---- physics ----\nfunction fall(list) {\n  const name = String(list.class()), dock = name.indexOf(\"Dock\") >= 0; if (dock && !set.dock) return 0;\n  const b = list.bounds(), screen = cls(\"UIScreen\").mainScreen().bounds(), window = list.window(); if (!window) return 0; const at = list.call(\"convertRect:toView:\", b, window);\n  if (list.isHidden() || b[2] < 50 || b[3] < 50 || at[0] < -20 || at[0] + at[2] > screen[2] + 20 || at[1] >= screen[3]) return 0;      // not the page in view\n  const icons = [], walls = [];\n  for (const v of list.subviews()) { if (!v.isKindOfClass_(cls(ICON))) continue; const r = v.bounds(); if (v.isHidden() || r[2] < 16) continue;\n    if (r[2] > 110 || r[3] > 110) walls.push(v.frame()); else icons.push({ view: v, center: v.center(), turn: v.transform() }); }            // widgets stay and are in the way\n  if (!icons.length) return 0; const items = icons.map(i => i.view), mk = (c, sel, x) => cls(c).alloc().call(sel, x);\n  const world = { animator: mk(\"UIDynamicAnimator\", \"initWithReferenceView:\", list), gravity: mk(\"UIGravityBehavior\", \"initWithItems:\", items), icons };\n  const hit = mk(\"UICollisionBehavior\", \"initWithItems:\", items), body = mk(\"UIDynamicItemBehavior\", \"initWithItems:\", items); worlds.push(world);\n  hit.call(\"setTranslatesReferenceBoundsIntoBoundary:\", true); walls.forEach((r, n) => hit.call(\"addBoundaryWithIdentifier:forPath:\", \"wall\" + n, cls(\"UIBezierPath\").call(\"bezierPathWithRect:\", r)));\n  body.call(\"setElasticity:\", set.bounce); body.call(\"setFriction:\", set.friction); body.call(\"setAllowsRotation:\", true); world.gravity.call(\"setGravityDirection:\", last); world.gravity.call(\"setMagnitude:\", set.force);\n  for (const x of [hit, body, world.gravity]) world.animator.call(\"addBehavior:\", x);\n  if (set.burst > 0) for (const v of items) { body.call(\"addLinearVelocity:forItem:\", [(Math.random() - 0.5) * 1600 * set.burst, -Math.random() * 1500 * set.burst], v); body.call(\"addAngularVelocity:forItem:\", (Math.random() - 0.5) * 10 * set.burst, v); }\n  return items.length;\n}\nfunction start(why) {\n  let n = 0; last = [0, 1]; const lists = views(LIST); for (const l of lists) n += attempt(\"page\", () => fall(l), 0); say(why, \"- falling:\", n, \"of\", lists.length, \"pages\");\n  if (!n) for (const l of lists.slice(0, 6)) attempt(\"look\", () => { const w = l.window(), b = l.bounds(); say(\"  page\", String(l.class()), b.map(Math.round).join(\",\"), w ? \"at \" + l.call(\"convertRect:toView:\", b, w).map(Math.round).join(\",\") + \" in \" + String(w.class()) : \"no window\", \"views\", l.subviews().slice(0, 3).map(v => String(v.class())).join(\" \")); });\n}\nfunction settle(icon, animated) {\n  const v = icon.view, c = v.center(), t = v.transform(); v.call(\"setTransform:\", icon.turn); v.call(\"setCenter:\", icon.center); if (!animated) return;\n  const layer = v.layer(), go = (path, from) => { const a = cls(\"CASpringAnimation\").call(\"animationWithKeyPath:\", path); a.call(\"setAdditive:\", true); a.call(\"setFromValue:\", from); a.call(\"setToValue:\", 0); a.call(\"setDamping:\", 16); a.call(\"setStiffness:\", 140); a.call(\"setDuration:\", 0.9); layer.call(\"addAnimation:forKey:\", a, \"gravity.\" + path); };\n  go(\"position.x\", c[0] - icon.center[0]); go(\"position.y\", c[1] - icon.center[1]); go(\"transform.rotation.z\", Math.atan2(t[1], t[0]));\n}\nfunction stopAll(animated) { const old = worlds; worlds = []; for (const w of old) { attempt(\"stop\", () => w.animator.removeAllBehaviors()); for (const i of w.icons) attempt(\"icon\", () => settle(i, animated)); } if (old.length) say(\"back in place\"); }\n\n// ---- when ----\nfunction sensor() {\n  if (motion) return motion; let c = cls(\"CMMotionManager\");\n  if (!c) { const b = cls(\"NSBundle\").call(\"bundleWithPath:\", \"/System/Library/Frameworks/CoreMotion.framework\"); if (b) b.load(); c = cls(\"CMMotionManager\"); }\n  if (!c) throw new Error(\"no CMMotionManager\"); motion = c.alloc().init(); if (!motion) throw new Error(\"no motion manager\"); say(\"accelerometer\", motion.isAccelerometerAvailable() ? \"available\" : \"NOT available\"); motion.call(\"setAccelerometerUpdateInterval:\", 0.02); whenGone(motion, \"stopAccelerometerUpdates\", 0); return motion;\n}\nfunction sense(on) { if (on === sensing) return; sensing = on; turns = []; side = null; since = Date.now(); heard = false; if (on) sensor().startAccelerometerUpdates(); else if (motion) motion.stopAccelerometerUpdates(); }\nfunction atHome() {\n  const app = cls(\"UIApplication\").sharedApplication(); if (can(app, \"_accessibilityFrontMostApplication\") && app.call(\"_accessibilityFrontMostApplication\")) return false;\n  const m = cls(\"SBLockScreenManager\"), lock = m && can(m, \"sharedInstance\") ? m.sharedInstance() : null; return !(can(lock, \"isUILocked\") && lock.isUILocked());\n}\n// A shake is a few quick turns back and forth: each pull against the slow mean that points the other way than the one before counts.\nfunction shaken(a, now) {\n  const j = a.map((x, i) => x - mean[i]), g = Math.hypot(j[0], j[1], j[2]); mean = mean.map((x, i) => x + 0.1 * j[i]); if (g > strongest) strongest = g;\n  if (g <= set.jolt || now < quiet || (side && j[0] * side[0] + j[1] * side[1] + j[2] * side[2] >= 0)) return false;\n  side = j; turns = turns.filter(t => now - t < 1200); turns.push(now); if (turns.length < 4) return false; turns = []; side = null; quiet = now + 1500; return true;\n}\nfunction tick() {\n  if (!booted) return; const now = Date.now();\n  if (ticks++ % 20 === 0) {                                       // once a second: still on the home screen? (the sensor runs only there)\n    const home = active && set.on && atHome(); if (!home) { if (worlds.length) stopAll(false); arrived = 0; done = false; } else if (!arrived) arrived = now; sense(home);\n    if (strongest > 0.4 && told < 8) { told++; say(\"strongest pull\", strongest.toFixed(1), \"g, a shake needs\", set.jolt); } strongest = 0;\n    if (home && set.auto && !done && now - arrived > 900) { done = true; if (!worlds.length) start(\"home screen\"); }\n  }\n  if (!sensing) return; const d = motion.accelerometerData();\n  if (!d) { if (!heard && since && now - since > 4000) { since = 0; say(\"the accelerometer sends nothing\"); } return; }\n  const a = d.acceleration(); if (!heard) { heard = true; mean = a.slice(0, 3); say(\"accelerometer works:\", a.map(x => x.toFixed(2)).join(\" \")); }\n  if (shaken(a, now)) { done = true; if (worlds.length) stopAll(true); else start(\"shaken\"); return; }\n  if (worlds.length && set.tilt && Math.abs(Math.hypot(a[0], a[1], a[2]) - 1) < 0.4) { const to = [a[0], -a[1]]; if (Math.hypot(to[0] - last[0], to[1] - last[1]) > 0.12) { last = to; for (const w of worlds) w.gravity.call(\"setGravityDirection:\", to); } }\n}\nfunction boot() { if (!cls(\"UIApplication\") || !cls(LIST) || !cls(ICON)) return false; readSettings(); booted = true; say(\"ready,\", device.model, device.system); return true; }\nconst tryBoot = () => attempt(\"start\", boot, false);\nif (!tryBoot()) { say(\"waiting for SpringBoard\"); const stop = every(3, () => { if (tryBoot()) stop(); }); }\nlet broken = 0; const stopTicks = every(0.05, () => { try { tick(); } catch (e) { say(\"tick failed:\", String(e)); if (++broken > 5) stopTicks(); } });\nonPrefs(() => attempt(\"settings\", () => { if (!booted) return; readSettings(); stopAll(true); ticks = 0; arrived = 0; done = false; }));\nonSwitch(on => attempt(\"switch\", () => { active = on; if (booted && !on) { stopAll(true); sense(false); } ticks = 0; }));\n"
+}

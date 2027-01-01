@@ -19,6 +19,10 @@
    ]
   },
   {
+   "kind": "note",
+   "title": "选项对照：Squircle 1 = 圆角方形 1；Web address = 网址；My file = 我的文件"
+  },
+  {
    "key": "url",
    "title": "网址",
    "kind": "text",
