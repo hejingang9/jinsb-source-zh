@@ -3,7 +3,7 @@
  "name": "DockPlus",
  "version": "1.0.1",
  "author": "cla33ic",
- "description": "Hides the dock's background and fits up to eight icons, which shrink to make room. Not for iPad or iPhone Duo.",
+ "description": "隐藏 Dock 背景并容纳最多八个图标，图标会自动缩小腾位。不适用于 iPad 和 iPhone Duo。",
  "section": "Dock",
  "only": "bar",
  "prefs": [
