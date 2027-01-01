@@ -3,6 +3,16 @@
  "description": "第三方 JinsB 插件源汉化合并：Mr-P0tat00、Lober26、Alaa、Hvrizxn、ZYN、SpringBoard Accents、Island Source、John Herry、rAze-ux 聚合源（26 个仓库）等。介绍、分类、设置项与选项深度汉化；脚本按原文匹配的选项保留原值并附中文对照。",
  "packages": [
   {
+   "id": "com.hejingang9.wechatlite",
+   "name": "微信助手 · 微信净化（测试）",
+   "version": "0.9",
+   "author": "MilkyWay Plus",
+   "description": "微信广告过滤与界面精简：朋友圈、视频号硬广告、小程序、公众号、搜索推荐及发现页入口。所有开关默认关闭。",
+   "section": "Apps",
+   "app": "com.tencent.xin",
+   "file": "packages/com.hejingang9.wechatlite.json"
+  },
+  {
    "id": "com.mrp0tat00.cask3.discord",
    "name": "Cask 3 (Discord)",
    "version": "1.3-zh1",
