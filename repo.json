@@ -1,6 +1,6 @@
 {
  "name": "JinsB 插件源合集（简体中文）",
- "description": "8 个第三方 JinsB 插件源汉化合并：Mr-P0tat00、Lober26、Alaa、Hvrizxn、ZYN、SpringBoard Accents、Island Source（Skylo 原源 404 未收录）。插件文件仍从各原源下载。",
+ "description": "第三方 JinsB 插件源汉化合并：Mr-P0tat00、Lober26、Alaa、Hvrizxn、ZYN、SpringBoard Accents、Island Source、John Herry、rAze-ux 聚合源（26 个仓库）等。介绍、分类、设置项与选项深度汉化；脚本按原文匹配的选项保留原值并附中文对照。",
  "packages": [
   {
    "id": "com.mrp0tat00.cask3.discord",
@@ -521,7 +521,7 @@
    "version": "1.2.7",
    "author": "ZYN",
    "description": "Fouad Raheb 的 AppData 的 iOS 27 Liquid Glass 版：悬浮玻璃面板，含管理操作（更新角标、清除应用数据、重置权限、卸载保留数据）、更多信息（版本、URL Schemes、Entitlements）、容器与 App Groups。警告：清除数据可能丢登录状态，勿随意对微信操作。",
-   "section": "实用工具",
+   "section": "工具",
    "icon": "icons/com.nightvibes33.appdata-1.2.7.png",
    "iconData": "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",
    "file": "packages/com.nightvibes33.appdata.json"
@@ -580,9 +580,9 @@
   {
    "id": "com.adnan120hz.ccblurrestore",
    "name": "CC Blur Restore",
-   "version": "1.3.2",
+   "version": "1.6.5",
    "author": "Adnan (adnan120hz)",
-   "description": "关闭 Solarium 后，Control Center 模块变为深色半透明：淡化圆钮、模块容器和滑块中的全幅背景，露出真正的模糊背景。不影响字形。",
+   "description": "Dark translucent Control Center tiles after Solarium is disabled: fades the plain full-frame background views inside round buttons, module containers and sliders so the real blurred backdrop shows through. Glyphs untouched.",
    "section": "控制中心",
    "file": "packages/com.adnan120hz.ccblurrestore.json"
   },
@@ -660,19 +660,19 @@
   },
   {
    "id": "com.cyanide.hidehomebar",
-   "name": "Hide Home Bar",
-   "version": "1.0.0",
-   "author": "Cyanide (ported to jinsb)",
-   "description": "隐藏锁定屏幕和应用内的 home bar。",
-   "section": "SpringBoard",
+   "name": "Hide Home Bar · 隐藏小白条",
+   "version": "1.0.0-zh1",
+   "author": "Cyanide · 007over汉化",
+   "description": "隐藏锁屏和 App 内的底部小白条（手势条）。（同类「小白条/手势条」7 选 1，勿同时启用）",
+   "section": "系统",
    "file": "packages/com.cyanide.hidehomebar.json"
   },
   {
    "id": "com.cyanide.hidenewappdots",
-   "name": "Hide New App Dots",
-   "version": "1.0.0",
-   "author": "Cyanide (ported to jinsb)",
-   "description": "隐藏新安装或最近更新应用旁的蓝点。",
+   "name": "Hide New App Dots · 隐藏新应用蓝点",
+   "version": "1.0.0-zh1",
+   "author": "Cyanide · 007over汉化",
+   "description": "⚠️注意 · 隐藏新安装或刚更新应用旁边的蓝色圆点。",
    "section": "主屏幕",
    "file": "packages/com.cyanide.hidenewappdots.json"
   },
@@ -814,11 +814,11 @@
   },
   {
    "id": "com.johnherry.cameraclick",
-   "name": "CameraClick",
-   "version": "1.3",
-   "author": "John Herry",
-   "description": "按下 Camera Control 按钮 1、2、3 次分别执行动作：Action Button、手电筒、静音模式、Camera Control 或按 bundle 打开应用。",
-   "section": "相机控制键",
+   "name": "CameraClick · 相机键连按动作",
+   "version": "1.3-zh1",
+   "author": "John Herry · 007over汉化",
+   "description": "相机控制键按一下、两下、三下分别执行不同动作：操作按钮、手电筒、静音模式、相机控制或按包名打开应用。（同类「相机键动作」5 选 1，勿同时启用）",
+   "section": "手势",
    "file": "packages/com.johnherry.cameraclick.json"
   },
   {
@@ -832,10 +832,10 @@
   },
   {
    "id": "com.johnherry.snowboard",
-   "name": "SnowBoard",
-   "version": "1.0",
-   "author": "Spark & Dennis D. Bednarz (bản port cho jinsb)",
-   "description": "SnowBoard 图标主题引擎：读取 SnowBoard/Anemone/WinterBoard 主题（IconBundles/<bundle id>.png），在 SpringBoard 中把图标覆盖到应用上。",
+   "name": "SnowBoard · 图标主题引擎",
+   "version": "1.0-zh1",
+   "author": "Spark、Dennis D. Bednarz、John Herry · 007over汉化",
+   "description": "SnowBoard 图标主题引擎：读取 SnowBoard/Anemone/WinterBoard 主题（IconBundles/<包标识>.png），把主题图标覆盖到主屏幕应用上。需自备主题文件。",
    "section": "主屏幕",
    "file": "packages/com.johnherry.snowboard.json"
   },
@@ -920,6 +920,3367 @@
    "section": "状态栏",
    "only": "bar",
    "file": "packages/pink.rin.batterygif.json"
+  },
+  {
+   "id": "com.jinsb.perf120app",
+   "name": "JinsbPerf 120 · 应用120帧",
+   "version": "1.0-zh1",
+   "author": "jinsb、ZDJDZDA · 007over汉化",
+   "description": "在应用内锁定 120 fps、开启 ProMotion 并将温度状态报告为正常，关闭应用后失效。（目标应用：com.yhhy.neon）（同类「120Hz 高刷」7 选 1，勿同时启用）",
+   "section": "应用",
+   "app": "com.yhhy.neon",
+   "file": "packages/com.jinsb.perf120app.json"
+  },
+  {
+   "id": "com.xiaom.baidunetdisk.adloc",
+   "name": "Baidu Netdisk: No Ads · 百度网盘",
+   "version": "1.13",
+   "author": "小m",
+   "description": "百度网盘去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.baidu.netdisk）",
+   "section": "应用",
+   "app": "com.baidu.netdisk",
+   "file": "packages/com.xiaom.baidunetdisk.adloc.json"
+  },
+  {
+   "id": "com.xiaom.bluedx.adloc",
+   "name": "Blued X · 去广告+虚拟定位",
+   "version": "3.10",
+   "author": "小m",
+   "description": "Blued X 去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.danlan.xiaolan）",
+   "section": "应用",
+   "app": "com.danlan.xiaolan",
+   "file": "packages/com.xiaom.bluedx.adloc.json"
+  },
+  {
+   "id": "com.34306.dyyy-lite-mini",
+   "name": "DYYY Lite · 精简版",
+   "version": "2.6",
+   "author": "DYYY Lite 精简版（移植自 huami1314/DYYY 3.0.0）",
+   "description": "抖音增强精简版（jinsb JS 版）：只保留去水印、最高画质、去广告三个最轻的功能。2.6 修双击：2.5 的双击钩子被方法存在性检查误判跳过了（方法名、类名没错，继承来的方法查不到），2.6 改成直接注册；想下载哪条就双击那条，无水印原始地址复制到剪贴板，画面上还会弹一行“无水印地址已复制”提示，2 秒消失，打开浏览器粘贴地址就能下载没水印的原片。注意：按钮在 jinsb JS 里接不上点按回调，所以用双击代替；双击完照常点赞，想下…",
+   "section": "应用",
+   "app": "com.ss.iphone.ugc.Aweme",
+   "file": "packages/com.34306.dyyy-lite-mini.json"
+  },
+  {
+   "id": "com.mingzi.jinsb.nosplash.gdmobile",
+   "name": "China Mobile GD · 开屏去广告",
+   "version": "1.0",
+   "author": "mingzi88066",
+   "description": "中国移动广东 App 开屏广告拦截（NoSplashAd 拆分）。（目标应用：com.gdmobile.gmcchh）",
+   "section": "应用",
+   "app": "com.gdmobile.gmcchh",
+   "file": "packages/com.mingzi.jinsb.nosplash.gdmobile.json"
+  },
+  {
+   "id": "com.mingzi.jinsb.nosplash.ctrip",
+   "name": "Ctrip Travel · 开屏去广告",
+   "version": "1.0",
+   "author": "mingzi88066",
+   "description": "携程旅行开屏广告拦截（NoSplashAd 拆分）。（目标应用：ctrip.com）",
+   "section": "应用",
+   "app": "ctrip.com",
+   "file": "packages/com.mingzi.jinsb.nosplash.ctrip.json"
+  },
+  {
+   "id": "com.mingzi.jinsb.fliggy",
+   "name": "Fliggy No Ads · 飞猪旅游去广告",
+   "version": "1.0",
+   "author": "mingzi88066",
+   "description": "拦截飞猪旅游的启动开屏广告、启动弹窗和首页广告弹层，不影响正常预订功能。移植自 com.apelin.fliggynostartupads。（目标应用：com.taobao.travel）",
+   "section": "应用",
+   "app": "com.taobao.travel",
+   "file": "packages/com.mingzi.jinsb.fliggy.json"
+  },
+  {
+   "id": "com.mingzi.jinsb.dada",
+   "name": "JD Delivery No Ads · 秒送去广告",
+   "version": "1.0",
+   "author": "mingzi88066",
+   "description": "去除京东秒送骑士的开屏广告与 iMax 推送弹窗广告。移植自 roothide 版 com.apelin.dadastaffnoads。（目标应用：com.dada.staff）",
+   "section": "应用",
+   "app": "com.dada.staff",
+   "file": "packages/com.mingzi.jinsb.dada.json"
+  },
+  {
+   "id": "com.mingzi.jinsb.drive",
+   "name": "JXEDT No Ads · 驾校一点通去广告",
+   "version": "1.0",
+   "author": "mingzi88066",
+   "description": "去除驾校一点通的开屏广告（含启动期、热启动与回前台）。合并了 DriveADBlock 与 NoSplashAd 中针对该 App 的规则。（目标应用：com.jiaxiao.driveAPP）",
+   "section": "应用",
+   "app": "com.jiaxiao.driveAPP",
+   "file": "packages/com.mingzi.jinsb.drive.json"
+  },
+  {
+   "id": "com.mingzi.jinsb.nosplash.xlife",
+   "name": "Xlife · 开屏去广告",
+   "version": "1.0",
+   "author": "mingzi88066",
+   "description": "Xlife 开屏广告页出现后自动点“跳过”（NoSplashAd 拆分）。（目标应用：com.BlackBee.Xlife）",
+   "section": "应用",
+   "app": "com.BlackBee.Xlife",
+   "file": "packages/com.mingzi.jinsb.nosplash.xlife.json"
+  },
+  {
+   "id": "com.mingzi.jinsb.yiqizuoye",
+   "name": "Yiqi Zuoye No Ads · 一起作业去广告",
+   "version": "1.0",
+   "author": "mingzi88066",
+   "description": "去除一起作业的开屏与首页广告。合并了 yiqizuoye-noads 与 NoSplashAd 中针对该 App 的规则。（目标应用：com.17zuoye.homework）",
+   "section": "应用",
+   "app": "com.17zuoye.homework",
+   "file": "packages/com.mingzi.jinsb.yiqizuoye.json"
+  },
+  {
+   "id": "com.mingzi.jinsb.youdao",
+   "name": "Youdao No Ads · 有道翻译官去广告",
+   "version": "1.0",
+   "author": "mingzi88066",
+   "description": "去除有道翻译官开屏广告（启动期与首屏广告判断）。移植自 com.mingzi88066.youdaonoads。（目标应用：youdao.trans）",
+   "section": "应用",
+   "app": "youdao.trans",
+   "file": "packages/com.mingzi.jinsb.youdao.json"
+  },
+  {
+   "id": "com.xiaom.chinatelecom.adloc",
+   "name": "ChinaTelecom No Ads · 电信去广告",
+   "version": "1.13",
+   "author": "小m",
+   "description": "中国电信去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。（目标应用：CtClient）",
+   "section": "应用",
+   "app": "CtClient",
+   "file": "packages/com.xiaom.chinatelecom.adloc.json"
+  },
+  {
+   "id": "my.source.wechatvoiceforward",
+   "name": "Voice Forward · 语音转发",
+   "version": "2.0",
+   "author": "QQ127",
+   "description": "独立插件：长按语音消息出现“转发”，发给好友/群后对方收到可播放的语音。jinsb 2.4 的驻留脚本模式下会自动退回 jinsb 引擎运行（因此需要 jinsb 保持打开）。",
+   "section": "应用",
+   "app": "com.tencent.xin",
+   "file": "packages/my.source.wechatvoiceforward.json"
+  },
+  {
+   "id": "local.wechat.antirevoke",
+   "name": "Anti-Recall (core) · 防撤回核心",
+   "version": "1.1",
+   "author": "after chunqing-ios anti-revoke hooks (MIT)",
+   "description": "对方撤回后原消息保留。v1.1 排查版：默认只挂主入口 MessageRevokeMgr，备用入口 CMessageMgr 默认关且不安装，主入口无效再开。自己撤回在本地也会被拦，没有自制提示和高亮。微信关闭后需重新 Inject。（同类「微信防撤回」4 选 1，勿同时启用）",
+   "section": "应用",
+   "app": "com.tencent.xin",
+   "file": "packages/local.wechat.antirevoke.json"
+  },
+  {
+   "id": "com.houdini27.settingsx",
+   "name": "SettingsX · 设置列表美化",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 「设置」列表外观：单元格圆角、隐藏分隔线。",
+   "section": "应用",
+   "app": "com.apple.Preferences",
+   "file": "packages/com.houdini27.settingsx.json"
+  },
+  {
+   "id": "com.mingzi.jinsb.dingtalk",
+   "name": "DingTalk: No Ads · 钉钉助手",
+   "version": "1.0",
+   "author": "mingzi88066",
+   "description": "合并 NoSplashAd 的钉钉开屏拦截与 DingTalkPadSpoof 的 iPad 识别伪装。",
+   "section": "应用",
+   "app": "com.laiwang.DingTalk",
+   "file": "packages/com.mingzi.jinsb.dingtalk.json"
+  },
+  {
+   "id": "lite.sunbird.discord",
+   "name": "Sunbird Lite · Discord 精简增强",
+   "version": "1.2-zh1",
+   "author": "Unofficial、Sunbird (EUPL-1.2)、stackrainbow · 007over汉化",
+   "description": "⚠️实验性 · 集成 Sunbird 的链接清理、嵌入修复和去触觉反馈，关闭原生客户端遥测，并带实验性静默输入。",
+   "section": "应用",
+   "app": "com.hammerandchisel.discord",
+   "file": "packages/lite.sunbird.discord.json"
+  },
+  {
+   "id": "com.dyyy.lite",
+   "name": "DYYY Lite ( · 抖音净化",
+   "version": "3.0.2-lite.1",
+   "author": "huami1314、cz2028",
+   "description": "⚠️实验性 · 抖音去广告、屏蔽更新与青少年模式弹窗、自动播放等。",
+   "section": "应用",
+   "app": "com.ss.iphone.ugc.Aweme",
+   "file": "packages/com.dyyy.lite.json"
+  },
+  {
+   "id": "xyz.skitty.ersatz.settings",
+   "name": "Ersatz (Settings)",
+   "version": "1.0",
+   "author": "Skitty, ported for jinsb",
+   "description": "Replace any text inside the Settings app: menu titles, page names, everything. Enter a phrase and its replacement, and the app's labels show the new text. Apps tab -> Settings -> Inject; it lasts until the app is closed.",
+   "section": "应用",
+   "app": "com.apple.Preferences",
+   "file": "packages/xyz.skitty.ersatz.settings.json"
+  },
+  {
+   "id": "com.34306.fbpluslite",
+   "name": "Facebook Plus Lite · 脸书精简",
+   "version": "1.1-zh1",
+   "author": "34306、Facebook Plus by S. SHAJON · 007over汉化",
+   "description": "匿名看快拍且不自动跳下一条，去除动态、Reels、快拍与视频广告，隐藏商店、Messenger 卡片和不用标签页。",
+   "section": "应用",
+   "app": "com.facebook.Facebook",
+   "file": "packages/com.34306.fbpluslite.json"
+  },
+  {
+   "id": "com.xiaom.fankanew.adloc",
+   "name": "Fanka new: No Ads · 翻咔去广告",
+   "version": "1.13",
+   "author": "小m",
+   "description": "翻咔（新版）去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.jiccos.aloha）",
+   "section": "应用",
+   "app": "com.jiccos.aloha",
+   "file": "packages/com.xiaom.fankanew.adloc.json"
+  },
+  {
+   "id": "com.xiaom.fanka.adloc",
+   "name": "Fanka: No Ads · 翻咔去广告",
+   "version": "2.13",
+   "author": "小m",
+   "description": "翻咔去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.wealoha.aloha）",
+   "section": "应用",
+   "app": "com.wealoha.aloha",
+   "file": "packages/com.xiaom.fanka.adloc.json"
+  },
+  {
+   "id": "dev.0ruka.instagramlite",
+   "name": "Instagram Lite · Instagram去广告",
+   "version": "0.1.0-zh1",
+   "author": "Jamie · 007over汉化",
+   "description": "挡掉 Instagram 动态、Reels、限时动态与探索页的广告。",
+   "section": "应用",
+   "app": "com.burbn.instagram",
+   "file": "packages/dev.0ruka.instagramlite.json"
+  },
+  {
+   "id": "io.github.jangcuber.jinsb.hidetalklite",
+   "name": "HideTalk Lite · Kakao 隐藏设置",
+   "version": "0.2.0-zh2",
+   "author": "jangcuber · 007over汉化",
+   "description": "⚠️实验性 · 专用于 KakaoTalk 26.11.2，基于 HideTalk v2 提供 17 项界面与链接设置（未经真机验证）。",
+   "section": "应用",
+   "app": "com.iwilab.KakaoTalk",
+   "file": "packages/io.github.jangcuber.jinsb.hidetalklite.json"
+  },
+  {
+   "id": "com.smash.leytv.infinite",
+   "name": "LeyTV Infinite · 无限试看",
+   "version": "1.0-zh1",
+   "author": "smashz · 007over汉化",
+   "description": "⚠️注意 · 保持 LeyTV 播放试用状态常新，播放永不超时。（目标应用：com.keremdemirkol.LeyTV）",
+   "section": "应用",
+   "app": "com.keremdemirkol.LeyTV",
+   "file": "packages/com.smash.leytv.infinite.json"
+  },
+  {
+   "id": "com.jq.qimaolite",
+   "name": "Qimao Clean · 七猫净化",
+   "version": "1.2-zh1",
+   "author": "JQ · 007over汉化",
+   "description": "⚠️注意 · 七猫去广告（目标应用：阅读）",
+   "section": "应用",
+   "app": "com.yueyou.cyreader",
+   "file": "packages/com.jq.qimaolite.json"
+  },
+  {
+   "id": "com.jq.spotifylite",
+   "name": "Spotify · 净化",
+   "version": "1.1-zh1",
+   "author": "JQ · 007over汉化",
+   "description": "⚠️注意 · 藏推广，广告静音",
+   "section": "应用",
+   "app": "com.spotify.client",
+   "file": "packages/com.jq.spotifylite.json"
+  },
+  {
+   "id": "com.jq.fanqielite",
+   "name": "Tomato Clean · 番茄净化",
+   "version": "1.5-zh1",
+   "author": "JQ · 007over汉化",
+   "description": "⚠️注意 · 番茄去广告（目标应用：番茄小说）",
+   "section": "应用",
+   "app": "com.dragon.read",
+   "file": "packages/com.jq.fanqielite.json"
+  },
+  {
+   "id": "com.jq.youtubelite",
+   "name": "YouTube · 净化",
+   "version": "1.8-zh1",
+   "author": "JQ · 007over汉化",
+   "description": "⚠️注意 · YouTube去广告",
+   "section": "应用",
+   "app": "com.google.ios.youtube",
+   "file": "packages/com.jq.youtubelite.json"
+  },
+  {
+   "id": "com.jq.douyinlite",
+   "name": "Douyin Lite · 抖音净化",
+   "version": "3.3-zh1",
+   "author": "JQ · 007over汉化",
+   "description": "⚠️注意 · 抖音去广告",
+   "section": "应用",
+   "app": "com.ss.iphone.ugc.Aweme",
+   "file": "packages/com.jq.douyinlite.json"
+  },
+  {
+   "id": "com.lebang.douyinclean",
+   "name": "Douyin UI Clean · 抖音界面净化",
+   "version": "2.3.2",
+   "author": "聪明的乐邦",
+   "description": "按 DYYY 的类名复刻的界面净化 + 底部液态玻璃胶囊底栏。",
+   "section": "应用",
+   "app": "com.ss.iphone.ugc.Aweme",
+   "file": "packages/com.lebang.douyinclean.json"
+  },
+  {
+   "id": "com.bytevalley.spotify.lyrics",
+   "name": "Spotify · 歌词增强",
+   "version": "0.0.7-js.3",
+   "author": "ByteValley",
+   "description": "从 QQ 音乐、网易云、酷狗、LRCLIB 匹配同步歌词，显示在锁屏、控制中心的播放信息或通知里。支持多语言翻译、简繁转换，以及粤语（粤拼）、闽南语（台罗）发音。",
+   "section": "应用",
+   "app": "com.spotify.client",
+   "file": "packages/com.bytevalley.spotify.lyrics.json"
+  },
+  {
+   "id": "com.xiaom.meitu.adloc",
+   "name": "Meitu: No Ads · 美图去广告",
+   "version": "1.13",
+   "author": "小m",
+   "description": "美图秀秀去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.meitu.mtxx）",
+   "section": "应用",
+   "app": "com.meitu.mtxx",
+   "file": "packages/com.xiaom.meitu.adloc.json"
+  },
+  {
+   "id": "com.toopa.snapmenu",
+   "name": "Snap Menu · Snapchat 悬浮菜单",
+   "version": "1.0-zh1",
+   "author": "Toopa · 007over汉化",
+   "description": "Snapchat 悬浮菜单，可阻止截屏与录屏通知。（目标应用：com.toyopagroup.picaboo）",
+   "section": "应用",
+   "app": "com.toyopagroup.picaboo",
+   "file": "packages/com.toopa.snapmenu.json"
+  },
+  {
+   "id": "com.toopa.youtubemenu",
+   "name": "YouTube Menu · YouTube 悬浮菜单",
+   "version": "1.0-zh1",
+   "author": "Toopa · 007over汉化",
+   "description": "为 YouTube 添加应用内悬浮菜单，含去广告开关和 Telegram 链接。",
+   "section": "应用",
+   "app": "com.google.ios.youtube",
+   "file": "packages/com.toopa.youtubemenu.json"
+  },
+  {
+   "id": "my.source.wechatantirevoke",
+   "name": "WeChat Recall Notice · 防撤回提示",
+   "version": "1.1.1",
+   "author": "QQ127",
+   "description": "独立插件：对方撤回消息时保留原消息，并在聊天里插入一条居中提示，格式如“张三 在 14:23:05 撤回了：原消息内容”；提示文字颜色可设置。（同类「微信防撤回」5 选 1，勿同时启用）",
+   "section": "06 应用增强 · 微信",
+   "app": "com.tencent.xin",
+   "file": "packages/my.source.wechatantirevoke.json"
+  },
+  {
+   "id": "noads-for-instagram",
+   "name": "NoAds Instagram · 去广告",
+   "version": "0.1-zh1",
+   "author": "NoAds、yedhu-afk · 007over汉化",
+   "description": "⚠️实验性 · 从 Instagram 信息流中移除赞助帖子，保留推荐帖子（测试版、非官方）。",
+   "section": "应用",
+   "app": "com.burbn.instagram",
+   "file": "packages/noads-for-instagram.json"
+  },
+  {
+   "id": "noads-for-reddit",
+   "name": "NoAds for Reddit · Reddit 去广告",
+   "version": "0.3-zh1",
+   "author": "NoAds for Reddit、yedhu-afk · 007over汉化",
+   "description": "⚠️实验性 · 折叠 Reddit 信息流中的广告（实验性、非官方）。",
+   "section": "应用",
+   "app": "com.reddit.Reddit",
+   "file": "packages/noads-for-reddit.json"
+  },
+  {
+   "id": "noads-for-spotify",
+   "name": "NoAds for Spotify · Spotify 去广告",
+   "version": "0.1-zh1",
+   "author": "jinsbTweaks、yedhu-afk · 007over汉化",
+   "description": "⚠️实验性 · 实验性：过滤 Spotify 部分广告域名，可选前台静音已识别广告，部分广告仍会播放。",
+   "section": "应用",
+   "app": "com.spotify.client",
+   "file": "packages/noads-for-spotify.json"
+  },
+  {
+   "id": "com.xiaom.quarkdrive.adloc",
+   "name": "Quark Drive: No Ads · 夸克去广告",
+   "version": "1.13",
+   "author": "小m",
+   "description": "夸克网盘去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.quark.clouddrive）",
+   "section": "应用",
+   "app": "com.quark.clouddrive",
+   "file": "packages/com.xiaom.quarkdrive.adloc.json"
+  },
+  {
+   "id": "com.port.safari120",
+   "name": "Safari 120Hz · Safari 120Hz 高刷",
+   "version": "1.3-zh1",
+   "author": "port · 007over汉化",
+   "description": "⚠️实验性 · 在 Safari 内强制启用 ProMotion 120Hz 刷新率。（同类「120Hz 高刷」7 选 1，勿同时启用）",
+   "section": "应用",
+   "app": "com.apple.mobilesafari",
+   "file": "packages/com.port.safari120.json"
+  },
+  {
+   "id": "com.houdini27.safariplus",
+   "name": "SafariPlus Safari · 工具栏",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · Safari 工具栏控制：隐藏底部工具栏、紧凑控件。",
+   "section": "应用",
+   "app": "com.apple.mobilesafari",
+   "file": "packages/com.houdini27.safariplus.json"
+  },
+  {
+   "id": "my.source.wechatmsgtime",
+   "name": "Message Time · 消息时间",
+   "version": "1.2.2",
+   "author": "QQ127",
+   "description": "在微信聊天中每条消息的头像下方或上方显示发送时间，格式为 HH:MM:SS（时:分:秒）。",
+   "section": "06 应用增强 · 微信",
+   "app": "com.tencent.xin",
+   "file": "packages/my.source.wechatmsgtime.json"
+  },
+  {
+   "id": "com.34306.tiktoklite",
+   "name": "TikTok Lite · 推荐页去广告",
+   "version": "1.0-zh1",
+   "author": "34306 · 007over汉化",
+   "description": "去除 TikTok 推荐信息流中的广告。（目标应用：抖音）",
+   "section": "应用",
+   "app": "com.ss.iphone.ugc.Ame",
+   "file": "packages/com.34306.tiktoklite.json"
+  },
+  {
+   "id": "com.houdini27.aboutcustomizer",
+   "name": "AboutCustomizer · 关于页面美化",
+   "version": "1.2-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 把「设置-通用-关于本机」改成深色圆角卡片配强调色，点按序列号可隐藏，方便截图。",
+   "section": "应用",
+   "app": "com.apple.Preferences",
+   "file": "packages/com.houdini27.aboutcustomizer.json"
+  },
+  {
+   "id": "my.source.wechathelper",
+   "name": "WeChat Helper · 微信助手",
+   "version": "3.0",
+   "author": "QQ127",
+   "description": "微信（com.tencent.xin）的 jinsb 注入插件：液态玻璃、语音自动转文字、快速搜索网络表情、快捷发送图片/表情。滑动返回已拆为独立插件「左滑返回」。",
+   "section": "应用",
+   "app": "com.tencent.xin",
+   "file": "packages/my.source.wechathelper.json"
+  },
+  {
+   "id": "io.github.jangcuber.jinsb.t9dialer",
+   "name": "T9Dialer · T9 拨号搜索",
+   "version": "0.1.0-zh2",
+   "author": "jangcuber · 007over汉化",
+   "description": "电话键盘显示韩文首音并可搜索手动登记的收藏联系人，未经真机验证。",
+   "section": "应用",
+   "app": "com.apple.mobilephone",
+   "file": "packages/io.github.jangcuber.jinsb.t9dialer.json"
+  },
+  {
+   "id": "com.jq.wechatstep",
+   "name": "WeChat Boost · 微信增强",
+   "version": "3.4.36-zh1",
+   "author": "JQ · 007over汉化",
+   "description": "⚠️注意 · 步数、朋友圈转发、语音转发",
+   "section": "应用",
+   "app": "com.tencent.xin",
+   "file": "packages/com.jq.wechatstep.json"
+  },
+  {
+   "id": "my.source.wechatswipeback",
+   "name": "Swipe Back · 左滑返回",
+   "version": "1.3",
+   "author": "QQ127",
+   "description": "独立插件：从屏幕右边缘向左滑、左边缘向右滑都能返回上一页（直接 pop）。朋友圈右边缘带透明窄条，避免被微信自己的手势抢走。",
+   "section": "应用",
+   "app": "com.tencent.xin",
+   "file": "packages/my.source.wechatswipeback.json"
+  },
+  {
+   "id": "com.abox.wechatadblocker",
+   "name": "WeChat Ad Blocker · 微信去广告",
+   "version": "1.1.8",
+   "author": "abox.plus、cz2028",
+   "description": "微信公众号、朋友圈、视频号与开屏广告拦截。",
+   "section": "应用",
+   "app": "com.tencent.xin",
+   "file": "packages/com.abox.wechatadblocker.json"
+  },
+  {
+   "id": "com.jaxson.wx.antirecall",
+   "name": "WeChat Anti-Recall · 微信防撤回",
+   "version": "1.1.0",
+   "author": "Jaxson",
+   "description": "对方撤回消息时保留原消息，并在聊天流中插入灰色系统提示，可在设置中开关提示（同类「微信防撤回」4 选 1，勿同时启用）",
+   "section": "应用",
+   "app": "com.tencent.xin",
+   "file": "packages/com.jaxson.wx.antirecall.json"
+  },
+  {
+   "id": "cn.yy.antirevoke",
+   "name": "WeChat Anti-Recall+ · 防撤回提示",
+   "version": "3.1",
+   "author": "YY",
+   "description": "对方撤回保留并提示「对方撤回了一条消息」，只在本机显示。自己撤回不提示、正常撤回可重新编辑。2.9 修重新编辑需退聊天问题，基于2.7。（同类「微信防撤回」4 选 1，勿同时启用）",
+   "section": "应用",
+   "app": "com.tencent.xin",
+   "file": "packages/cn.yy.antirevoke.json"
+  },
+  {
+   "id": "cn.yy.ipadlogin",
+   "name": "WeChat iPad 120fps · 平板登录",
+   "version": "3.1",
+   "author": "YY",
+   "description": "⚠️注意 · 微信 iPad 模式扫码登录伪装。（同类「120Hz 高刷」7 选 1，勿同时启用）",
+   "section": "应用",
+   "app": "com.tencent.xin",
+   "file": "packages/cn.yy.ipadlogin.json"
+  },
+  {
+   "id": "com.34306.wechat-lite",
+   "name": "WeChat Lite · 微信增强精简版",
+   "version": "1.0-zh1",
+   "author": "WeChat Lite（钩点来自开源 WCDuoStyle / DKWechatHelper） · 007over汉化",
+   "description": "⚠️实验性 · 微信增强精简版（jinsb JS 版）：液态玻璃 Duo 样式、大标题导航栏、Duo 样式搜索；消息防撤回是实验功能，默认关，8.0.81 里有没有这个方法还没确认。未在真机验证。",
+   "section": "应用",
+   "app": "com.tencent.xin",
+   "file": "packages/com.34306.wechat-lite.json"
+  },
+  {
+   "id": "com.boshao.wechatlite",
+   "name": "WeChat Lite (Pro) · 微信增强 Lite",
+   "version": "0.3-zh1",
+   "author": "boshao1996 · 007over汉化",
+   "description": "5 个功能：防撤回（默认关，待核）、广告净化、头像圆角、全局圆角、发送文字红色。类名多为候选，注入后看 jinsb 日志核对哪项生效。",
+   "section": "应用",
+   "app": "com.tencent.xin",
+   "file": "packages/com.boshao.wechatlite.json"
+  },
+  {
+   "id": "com.laoda.wechathelper",
+   "name": "WeChat Toolkit · 微信常用功能",
+   "version": "1.3",
+   "author": "神话",
+   "description": "微信密友隐藏、消息防撤回与发现页净化。",
+   "section": "应用",
+   "app": "com.tencent.xin",
+   "file": "packages/com.laoda.wechathelper.json"
+  },
+  {
+   "id": "com.ephs.wbnoads",
+   "name": "Weibo No Ads+ · 微博去广告增强",
+   "version": "2.0.6",
+   "author": "EPHS",
+   "description": "微博框架层去广告净化（v2.0.0）：UINavigationItem 原生零闪现去超话与右上角红包、开屏窗口 0ms 秒隐、WBS3 全线程信息流去广告、无损视频贴片拦截、去除视频 Tab、默认最新微博。",
+   "section": "应用",
+   "app": "com.sina.weibo",
+   "file": "packages/com.ephs.wbnoads.json"
+  },
+  {
+   "id": "com.port.x120",
+   "name": "X 120Hz · X 强制 120Hz",
+   "version": "1.3-zh1",
+   "author": "port · 007over汉化",
+   "description": "⚠️实验性 · 在 X（Twitter）内强制 ProMotion 120Hz，运行于 App 内而非 SpringBoard。（同类「120Hz 高刷」7 选 1，勿同时启用）",
+   "section": "应用",
+   "app": "com.atebits.Tweetie2",
+   "file": "packages/com.port.x120.json"
+  },
+  {
+   "id": "com.34306.xlite",
+   "name": "X Lite · X 去广告",
+   "version": "1.0-zh1",
+   "author": "34306、NeoFreeBird · 007over汉化",
+   "description": "移除 X 时间线、搜索和回复中的推广帖子。",
+   "section": "应用",
+   "app": "com.atebits.Tweetie2",
+   "file": "packages/com.34306.xlite.json"
+  },
+  {
+   "id": "com.ephs.xhsnoads",
+   "name": "Xiaohongshu No Ads · 小红书去广告",
+   "version": "1.0.2",
+   "author": "EPHS",
+   "description": "屏蔽小红书开屏广告、首页/发现信息流广告、视频流与中插广告、搜索结果广告及评论区广告，各项支持独立开关。",
+   "section": "应用",
+   "app": "com.xingin.discover",
+   "file": "packages/com.ephs.xhsnoads.json"
+  },
+  {
+   "id": "com.port.yt120",
+   "name": "YouTube 120Hz · YouTube 强制120Hz",
+   "version": "1.0-zh1",
+   "author": "port · 007over汉化",
+   "description": "⚠️实验性 · 在 YouTube 应用内强制开启 ProMotion 120Hz。（同类「120Hz 高刷」7 选 1，勿同时启用）",
+   "section": "应用",
+   "app": "com.google.ios.youtube",
+   "file": "packages/com.port.yt120.json"
+  },
+  {
+   "id": "com.34306.youtubelite",
+   "name": "YouTube Lite · YouTube 精简版",
+   "version": "1.0-zh1",
+   "author": "34306、YouTube-X by PoomSmart and YouMod by Tonwalter888 · 007over汉化",
+   "description": "去除视频前与视频内、动态流和搜索中的广告，并支持后台播放。",
+   "section": "应用",
+   "app": "com.google.ios.youtube",
+   "file": "packages/com.34306.youtubelite.json"
+  },
+  {
+   "id": "my.source.momentsoriginal",
+   "name": "Original Moments · 朋友圈原图",
+   "version": "2.2",
+   "author": "QQ127",
+   "description": "独立插件：朋友圈发图菜单“从相册选择（原图）”、相册“原图”勾选框；图片跳过客户端压缩。视频由微信服务器压缩，不支持。",
+   "section": "应用",
+   "app": "com.tencent.xin",
+   "file": "packages/my.source.momentsoriginal.json"
+  },
+  {
+   "id": "com.houdini27.settingsplus",
+   "name": "SettingsPlus · 隐藏设置行",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 隐藏选定的「设置」列表行（Apple 账户/通知/通用/隐私与安全性）。",
+   "section": "应用",
+   "app": "com.apple.Preferences",
+   "file": "packages/com.houdini27.settingsplus.json"
+  },
+  {
+   "id": "freeze-last-seen-for-whatsapp",
+   "name": "Freeze Last Seen · 隐身在线",
+   "version": "0.1-zh1",
+   "author": "jinsbTweaks、yedhu-afk · 007over汉化",
+   "description": "⚠️实验性 · 阻止 WhatsApp 上报在线状态（早期测试版、非官方，使用有账号受限风险）。",
+   "section": "应用",
+   "app": "net.whatsapp.WhatsApp",
+   "file": "packages/freeze-last-seen-for-whatsapp.json"
+  },
+  {
+   "id": "cn.hidesn.jinsb",
+   "name": "Hide Serial · 隐藏序列号",
+   "version": "1.0-zh1",
+   "author": "ichitaso · 007over汉化",
+   "description": "在设置 App 的“通用 → 关于本机”中隐藏序列号，可填自己的代替文字；还可同时隐藏 Wi-Fi 地址、蓝牙地址、IMEI / MEID / ICCID / EID。",
+   "section": "应用",
+   "app": "com.apple.Preferences",
+   "file": "packages/cn.hidesn.jinsb.json"
+  },
+  {
+   "id": "com.ajie.cask3.alipay",
+   "name": "Cask 3 (Alipay) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 支付宝列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "Cask 3",
+   "app": "com.alipay.iphoneclient",
+   "file": "packages/com.ajie.cask3.alipay.json"
+  },
+  {
+   "id": "com.ajie.cask3.amap",
+   "name": "Cask 3 (Amap) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 高德地图列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "Cask 3",
+   "app": "com.autonavi.amap",
+   "file": "packages/com.ajie.cask3.amap.json"
+  },
+  {
+   "id": "com.ajie.cask3.baidu",
+   "name": "Cask 3 (Baidu) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 百度列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "Cask 3",
+   "app": "com.baidu.BaiduMobile",
+   "file": "packages/com.ajie.cask3.baidu.json"
+  },
+  {
+   "id": "com.ajie.cask3.bilibili",
+   "name": "Cask 3 (Bilibili) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 哔哩哔哩列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "Cask 3",
+   "app": "tv.danmaku.bilianime",
+   "file": "packages/com.ajie.cask3.bilibili.json"
+  },
+  {
+   "id": "com.ajie.cask3.douyin",
+   "name": "Cask 3 (Douyin) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 抖音列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+   "section": "Cask 3",
+   "app": "com.ss.iphone.ugc.Aweme",
+   "file": "packages/com.ajie.cask3.douyin.json"
+  },
+  {
+   "id": "com.ajie.cask3.notes",
+   "name": "Cask 3 (Notes) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 备忘录列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+   "section": "Cask 3",
+   "app": "com.apple.mobilenotes",
+   "file": "packages/com.ajie.cask3.notes.json"
+  },
+  {
+   "id": "com.hann.cask.appstore",
+   "name": "Cask · 列表动画（App Store",
+   "version": "1.0-zh1",
+   "author": "Hann · 007over汉化",
+   "description": "为 App Store 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+   "section": "Cask 3",
+   "app": "com.apple.AppStore",
+   "file": "packages/com.hann.cask.appstore.json"
+  },
+  {
+   "id": "com.ajie.cask3.appstore",
+   "name": "Cask 3 (App Store) · 滚动效果",
+   "version": "1.0.6-zh1",
+   "author": "Ryan Nair、kyuuriq197 · 007over汉化",
+   "description": "⚠️实验性 · App Store列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+   "section": "Cask 3",
+   "app": "com.apple.AppStore",
+   "file": "packages/com.ajie.cask3.appstore.json"
+  },
+  {
+   "id": "com.ajie.cask3.qq",
+   "name": "Cask 3 (QQ) · 滚动效果",
+   "version": "1.0.6-zh1",
+   "author": "Ryan Nair、kyuuriq197 · 007over汉化",
+   "description": "⚠️实验性 · QQ列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+   "section": "Cask 3",
+   "app": "com.tencent.mqq",
+   "file": "packages/com.ajie.cask3.qq.json"
+  },
+  {
+   "id": "com.ajie.cask3.safari",
+   "name": "Cask 3 (Safari) · 滚动效果",
+   "version": "1.0.6-zh1",
+   "author": "Ryan Nair、kyuuriq197 · 007over汉化",
+   "description": "⚠️实验性 · Safari列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+   "section": "Cask 3",
+   "app": "com.apple.mobilesafari",
+   "file": "packages/com.ajie.cask3.safari.json"
+  },
+  {
+   "id": "com.mrp0tat00.cask3.wechat",
+   "name": "Cask 3 (WeChat) · 滚动效果",
+   "version": "1.3-zh1",
+   "author": "Mr-P0tat00 · 007over汉化",
+   "description": "为微信添加 120Hz Core Animation 滚动过渡动画，共 9 种样式。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+   "section": "Cask 3",
+   "app": "com.tencent.xin",
+   "file": "packages/com.mrp0tat00.cask3.wechat.json"
+  },
+  {
+   "id": "com.hann.cask.settings",
+   "name": "Cask · 列表动画（Settings 设置",
+   "version": "1.0-zh1",
+   "author": "Hann · 007over汉化",
+   "description": "为 Settings 设置 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "Cask 3",
+   "app": "com.apple.Preferences",
+   "file": "packages/com.hann.cask.settings.json"
+  },
+  {
+   "id": "com.hann.cask.files",
+   "name": "Cask · 列表动画（Files 文件",
+   "version": "1.0-zh1",
+   "author": "Hann · 007over汉化",
+   "description": "为 Files 文件 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "Cask 3",
+   "app": "com.apple.DocumentsApp",
+   "file": "packages/com.hann.cask.files.json"
+  },
+  {
+   "id": "com.hann.cask.mail",
+   "name": "Cask · 列表动画（Mail 邮件",
+   "version": "1.0-zh1",
+   "author": "Hann · 007over汉化",
+   "description": "为 Mail 邮件 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+   "section": "Cask 3",
+   "app": "com.apple.mobilemail",
+   "file": "packages/com.hann.cask.mail.json"
+  },
+  {
+   "id": "com.hann.cask.messages",
+   "name": "Cask · 列表动画（Messages 信息",
+   "version": "1.0-zh1",
+   "author": "Hann · 007over汉化",
+   "description": "为 Messages 信息 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+   "section": "Cask 3",
+   "app": "com.apple.MobileSMS",
+   "file": "packages/com.hann.cask.messages.json"
+  },
+  {
+   "id": "com.hann.cask.music",
+   "name": "Cask · 列表动画（Music 音乐",
+   "version": "1.0-zh1",
+   "author": "Hann · 007over汉化",
+   "description": "为 Music 音乐 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+   "section": "Cask 3",
+   "app": "com.apple.Music",
+   "file": "packages/com.hann.cask.music.json"
+  },
+  {
+   "id": "com.hann.cask.notes",
+   "name": "Cask · 列表动画（Notes 备忘录",
+   "version": "1.0-zh1",
+   "author": "Hann · 007over汉化",
+   "description": "为 Notes 备忘录 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+   "section": "Cask 3",
+   "app": "com.apple.mobilenotes",
+   "file": "packages/com.hann.cask.notes.json"
+  },
+  {
+   "id": "com.hann.cask.photos",
+   "name": "Cask · 列表动画（Photos 照片",
+   "version": "1.0-zh1",
+   "author": "Hann · 007over汉化",
+   "description": "为 Photos 照片 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "Cask 3",
+   "app": "com.apple.mobileslideshow",
+   "file": "packages/com.hann.cask.photos.json"
+  },
+  {
+   "id": "com.hann.cask.qq",
+   "name": "Cask · 列表动画（QQ",
+   "version": "1.0-zh1",
+   "author": "Hann · 007over汉化",
+   "description": "为 QQ 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+   "section": "Cask 3",
+   "app": "com.tencent.mqq",
+   "file": "packages/com.hann.cask.qq.json"
+  },
+  {
+   "id": "com.hann.cask.safari",
+   "name": "Cask · 列表动画（Safari",
+   "version": "1.0-zh1",
+   "author": "Hann · 007over汉化",
+   "description": "为 Safari 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+   "section": "Cask 3",
+   "app": "com.apple.mobilesafari",
+   "file": "packages/com.hann.cask.safari.json"
+  },
+  {
+   "id": "com.hann.cask.wechat",
+   "name": "Cask · 列表动画（WeChat 微信",
+   "version": "1.0-zh1",
+   "author": "Hann · 007over汉化",
+   "description": "为 WeChat 微信 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+   "section": "Cask 3",
+   "app": "com.tencent.xin",
+   "file": "packages/com.hann.cask.wechat.json"
+  },
+  {
+   "id": "com.ajie.cask3.jd",
+   "name": "Cask 3 (JD) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 京东列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "Cask 3",
+   "app": "com.360buy.jdmobile",
+   "file": "packages/com.ajie.cask3.jd.json"
+  },
+  {
+   "id": "com.ajie.cask3.mail",
+   "name": "Cask 3 (Mail) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 邮件列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+   "section": "Cask 3",
+   "app": "com.apple.mobilemail",
+   "file": "packages/com.ajie.cask3.mail.json"
+  },
+  {
+   "id": "com.ajie.cask3.meituan",
+   "name": "Cask 3 (Meituan) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 美团列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "Cask 3",
+   "app": "com.meituan.imeituan",
+   "file": "packages/com.ajie.cask3.meituan.json"
+  },
+  {
+   "id": "com.ajie.cask3.netease",
+   "name": "Cask 3 (NetEase Music) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 网易云音乐列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "Cask 3",
+   "app": "com.netease.cloudmusic",
+   "file": "packages/com.ajie.cask3.netease.json"
+  },
+  {
+   "id": "com.ajie.cask3.music",
+   "name": "Cask 3 (Music) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 音乐列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+   "section": "Cask 3",
+   "app": "com.apple.Music",
+   "file": "packages/com.ajie.cask3.music.json"
+  },
+  {
+   "id": "com.ajie.cask3.qqmusic",
+   "name": "Cask 3 (QQ Music) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · QQ音乐列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "Cask 3",
+   "app": "com.tencent.QQMusic",
+   "file": "packages/com.ajie.cask3.qqmusic.json"
+  },
+  {
+   "id": "com.ajie.cask3.shortcuts",
+   "name": "Cask 3 (Shortcuts) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 快捷指令列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "Cask 3",
+   "app": "com.apple.shortcuts",
+   "file": "packages/com.ajie.cask3.shortcuts.json"
+  },
+  {
+   "id": "com.ajie.cask3.pinduoduo",
+   "name": "Cask 3 (Pinduoduo) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 拼多多列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "Cask 3",
+   "app": "com.xunmeng.pinduoduo",
+   "file": "packages/com.ajie.cask3.pinduoduo.json"
+  },
+  {
+   "id": "com.ajie.cask3.taobao",
+   "name": "Cask 3 (Taobao) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 淘宝列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "Cask 3",
+   "app": "com.taobao.taobao4iphone",
+   "file": "packages/com.ajie.cask3.taobao.json"
+  },
+  {
+   "id": "com.ajie.cask3.messages",
+   "name": "Cask 3 (Messages) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 信息列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+   "section": "Cask 3",
+   "app": "com.apple.MobileSMS",
+   "file": "packages/com.ajie.cask3.messages.json"
+  },
+  {
+   "id": "com.ajie.cask3.wechat",
+   "name": "Cask 3 (WeChat) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 微信列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+   "section": "Cask 3",
+   "app": "com.tencent.xin",
+   "file": "packages/com.ajie.cask3.wechat.json"
+  },
+  {
+   "id": "com.ajie.cask3.weibo",
+   "name": "Cask 3 (Weibo) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 微博列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "Cask 3",
+   "app": "com.sina.weibo",
+   "file": "packages/com.ajie.cask3.weibo.json"
+  },
+  {
+   "id": "com.ajie.cask3.xianyu",
+   "name": "Cask 3 (Xianyu) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 闲鱼列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "Cask 3",
+   "app": "com.taobao.fleamarket",
+   "file": "packages/com.ajie.cask3.xianyu.json"
+  },
+  {
+   "id": "com.ajie.cask3.xiaohongshu",
+   "name": "Cask 3 (Xiaohongshu) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 小红书列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "Cask 3",
+   "app": "com.xingin.discover",
+   "file": "packages/com.ajie.cask3.xiaohongshu.json"
+  },
+  {
+   "id": "com.ajie.cask3.zhihu",
+   "name": "Cask 3 (Zhihu) · 滚动效果",
+   "version": "1.0.6",
+   "author": "Ryan Nair、kyuuriq197",
+   "description": "⚠️实验性 · 知乎列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "Cask 3",
+   "app": "com.zhihu.ios",
+   "file": "packages/com.ajie.cask3.zhihu.json"
+  },
+  {
+   "id": "com.custom.liquidisland",
+   "name": "Dynamic Liquid Glass · 液态玻璃",
+   "version": "1.2",
+   "author": "John Herry",
+   "description": "动态岛液态玻璃：使用稳定的独立玻璃层，带顶部渐变和遮住摄像头的黑色胶囊。启用前请先注销。",
+   "section": "灵动岛",
+   "file": "packages/com.custom.liquidisland.json"
+  },
+  {
+   "id": "com.adnan120hz.dynamicislanddemonslayer",
+   "name": "DI Demon Slayer · 灵动岛 鬼灭之刃",
+   "version": "1.0.0",
+   "author": "Adnan (adnan120hz)",
+   "description": "Demon Slayer photo inside the Dynamic Island, always on. Respring before Inject.",
+   "section": "灵动岛",
+   "file": "packages/com.adnan120hz.dynamicislanddemonslayer.json"
+  },
+  {
+   "id": "com.adnan120hz.dynamicislandpokemon",
+   "name": "DI Pokemon · 灵动岛 宝可梦",
+   "version": "1.0.0",
+   "author": "Adnan (adnan120hz)",
+   "description": "Pokemon photo inside the Dynamic Island, always on. Respring before Inject.",
+   "section": "灵动岛",
+   "file": "packages/com.adnan120hz.dynamicislandpokemon.json"
+  },
+  {
+   "id": "com.adnan120hz.dynamicislanddetectiveconan",
+   "name": "DI Detective Conan · 灵动岛 柯南",
+   "version": "1.0.0",
+   "author": "Adnan (adnan120hz)",
+   "description": "Detective Conan photo inside the Dynamic Island, always on. Respring before Inject.",
+   "section": "灵动岛",
+   "file": "packages/com.adnan120hz.dynamicislanddetectiveconan.json"
+  },
+  {
+   "id": "com.adnan120hz.dynamicislanddragonball",
+   "name": "DI Dragon Ball · 灵动岛 龙珠",
+   "version": "1.0.0",
+   "author": "Adnan (adnan120hz)",
+   "description": "Dragon Ball photo inside the Dynamic Island, always on. Respring before Inject.",
+   "section": "灵动岛",
+   "file": "packages/com.adnan120hz.dynamicislanddragonball.json"
+  },
+  {
+   "id": "com.adnan120hz.dynamicislandjujutsukaisen",
+   "name": "DI Jujutsu Kaisen · 灵动岛 咒术回战",
+   "version": "1.0.0",
+   "author": "Adnan (adnan120hz)",
+   "description": "Jujutsu Kaisen photo inside the Dynamic Island, always on. Respring before Inject.",
+   "section": "灵动岛",
+   "file": "packages/com.adnan120hz.dynamicislandjujutsukaisen.json"
+  },
+  {
+   "id": "com.adnan120hz.dynamicislandshinchan",
+   "name": "DI Shinchan · 灵动岛 蜡笔小新",
+   "version": "1.0.0",
+   "author": "Adnan (adnan120hz)",
+   "description": "Shinchan photo inside the Dynamic Island, always on. Respring before Inject.",
+   "section": "灵动岛",
+   "file": "packages/com.adnan120hz.dynamicislandshinchan.json"
+  },
+  {
+   "id": "com.adnan120hz.dynamicislandupinipin",
+   "name": "DI Upin Ipin · 灵动岛 Upin Ipin",
+   "version": "1.0.0",
+   "author": "Adnan (adnan120hz)",
+   "description": "Upin Ipin photo inside the Dynamic Island, always on. Respring before Inject. Photo credit: https://share.google/Z68IYaPVyNIRoVR9j.",
+   "section": "灵动岛",
+   "file": "packages/com.adnan120hz.dynamicislandupinipin.json"
+  },
+  {
+   "id": "vn.thinh.ngayamduong",
+   "name": "0xLunar",
+   "version": "1.2.3",
+   "author": "Thinh Dao, YV5B0",
+   "description": "状态栏农历，显示在时钟正下方。5 种格式可选，可调时间/日期大小与位置，字体跟随系统，离线计算含闰月。与 2nd、2nd Clock Fix 冲突（启用前先关）。基于 YV5B0 的 Heure et Date FR（GPLv3）。1.2.2 修复应用内 DuoBar 电量/Wi-Fi/信号消失。",
+   "section": "状态栏",
+   "file": "packages/vn.thinh.ngayamduong.json"
+  },
+  {
+   "id": "com.port.batteryface",
+   "name": "BatteryBuddy Inv · 电池反色",
+   "version": "0.3-zh1",
+   "author": "skylo、port · 007over汉化",
+   "description": "BatteryBuddy 反色版：电池明亮、表情灰色，可实时调节灰度与背景亮度，使用时请关闭原版。（同类「电池变色/样式」11 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.port.batteryface.json"
+  },
+  {
+   "id": "com.lsnguyen.ios26battery",
+   "name": "iOS 26 Battery · iOS 26 电池图标",
+   "version": "1.0.1-zh1",
+   "author": "LSNguyen · 007over汉化",
+   "description": "iOS 27 上显示 iOS 26 样式电池图标：带电池帽的描边、填充比例、内部百分比，充电/低电量模式/低电量有不同颜色。经作者许可移植。（同类「电池变色/样式」12 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.lsnguyen.ios26battery.json"
+  },
+  {
+   "id": "com.lhhlzz.duobarring.dualsim",
+   "name": "DuoBar Ring · 双卡版",
+   "version": "1.1.2",
+   "author": "lhhlzz",
+   "description": "安装会自动启用。已撤下的另一款双卡版 1.0.0 曾有注入后重启的反馈。本版尚未真机验证。",
+   "section": "状态栏",
+   "file": "packages/com.lhhlzz.duobarring.dualsim.json"
+  },
+  {
+   "id": "com.houdini27.batterylab",
+   "name": "BatteryLab · 电池百分比开关",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 显示或隐藏状态栏电池百分比。（同类「电池变色/样式」11 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.houdini27.batterylab.json"
+  },
+  {
+   "id": "com.bvn.jinsb.batterydetails",
+   "name": "BVN • Chi tiết pin · 电池详情",
+   "version": "1.0.1-zh2",
+   "author": "BVN · 007over汉化",
+   "description": "三击状态栏右上角查看电池信息，高级参数取决于 iOS 提供的数据。（同类「电池变色/样式」11 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.bvn.jinsb.batterydetails.json"
+  },
+  {
+   "id": "com.charlesqin7.vpnindicator",
+   "name": "VPNIndicator VPN · 绿色指示",
+   "version": "1.1.1-zh1",
+   "author": "charlesqin7 · 007over汉化",
+   "description": "VPN 连接时将 4G/5G 网络类型标识和 Wi-Fi 图标变为绿色，断开后恢复原色。",
+   "section": "状态栏",
+   "file": "packages/com.charlesqin7.vpnindicator.json"
+  },
+  {
+   "id": "com.iosjs.carriertext",
+   "name": "Carrier Text · 运营商文字",
+   "version": "1.2",
+   "author": "iosjs",
+   "description": "把状态栏运营商文字换成你自己写的字，设置里随时改。（同类「运营商文字」3 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.iosjs.carriertext.json"
+  },
+  {
+   "id": "com.houdini27.statuskit",
+   "name": "StatusKit · 状态栏隐藏工具",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 隐藏状态栏常见项目组（运营商/时间/电池）。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.houdini27.statuskit.json"
+  },
+  {
+   "id": "com.lxr.batterymood",
+   "name": "Battery Mood · 电量变色",
+   "version": "1.0-zh1",
+   "author": "lxreeeeeeeeenz · 007over汉化",
+   "description": "电池图标颜色随电量从绿色渐变为红色。（同类「电池变色/样式」11 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.lxr.batterymood.json"
+  },
+  {
+   "id": "com.lxr.rainbowbar",
+   "name": "Rainbow Bar · 彩虹状态栏",
+   "version": "1.0-zh1",
+   "author": "lxreeeeeeeeenz · 007over汉化",
+   "description": "状态栏所有元素以平滑的 HSB 色相循环变色。",
+   "section": "状态栏",
+   "file": "packages/com.lxr.rainbowbar.json"
+  },
+  {
+   "id": "com.custom.sbsize",
+   "name": "SBSize · 状态栏尺寸",
+   "version": "2.2-zh1",
+   "author": "H250604 · 007over汉化",
+   "description": "调整时钟、4G/5G/LTE 字号与全部 iOS 27 状态栏图标（Wi-Fi、信号、电量、专注、定位、VPN 等），支持整体缩放与横向偏移，快速路径 0ms，打开 App 流畅且不影响控制中心。",
+   "section": "状态栏",
+   "file": "packages/com.custom.sbsize.json"
+  },
+  {
+   "id": "com.xiemu.duobar",
+   "name": "DuoBar · 圆弧电量状态栏",
+   "version": "1.1.20-zh1",
+   "author": "F1Z · 007over汉化",
+   "description": "在状态栏中用圆弧显示电量，中央显示 Wi-Fi 信号或蜂窝网络类型。单卡显示一排信号点，双卡显示两排。请一次只启用一种样式。设计灵感来自 34306 的 DuoBar。（同类「DuoBar 状态栏」6 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.xiemu.duobar.json"
+  },
+  {
+   "id": "io.github.elixss.duoleft",
+   "name": "DuoLeft",
+   "version": "1.4",
+   "author": "elixss",
+   "description": "The closed iPhone Duo for your left hand: dock, clock, status icons, Dynamic Island and the controls of apps go to the left side. Double-tap a side edge to switch. Nothing changes while the phone is open.",
+   "section": "iPhone Duo",
+   "file": "packages/io.github.elixss.duoleft.json"
+  },
+  {
+   "id": "aoiw.dynamicisland",
+   "name": "Dynamic Island · 灵动岛",
+   "version": "1.0-zh1",
+   "author": "Aoiw · 007over汉化",
+   "description": "在刘海处显示灵动岛风格状态胶囊：时间、信号、Wi-Fi 与电池。",
+   "section": "状态栏",
+   "file": "packages/aoiw.dynamicisland.json"
+  },
+  {
+   "id": "com.mingzi.jinsb.lime-disable",
+   "name": "Real Dynamic Island · 真灵动岛",
+   "version": "1.0",
+   "author": "mingzi88066",
+   "description": "把系统状态胶囊从灵动岛上隐藏：录屏、定位、热点、蓝牙、面容、麦克风、充电、AirPods。移植自 ZhenLingDongDao 的 LimeDisableEvents（通知上岛部分需要运行时新建类与手势回调，超出 jinsb 能力，未包含）。",
+   "section": "状态栏",
+   "file": "packages/com.mingzi.jinsb.lime-disable.json"
+  },
+  {
+   "id": "local.jinsb.lsseconds",
+   "name": "LSSeconds · 锁屏秒数",
+   "version": "0.1.0-zh2",
+   "author": "jangcuber · 007over汉化",
+   "description": "⚠️实验性 · 在锁屏与状态栏显示秒数，未经真机验证。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/local.jinsb.lsseconds.json"
+  },
+  {
+   "id": "io.github.mattisklein.seconds.bar",
+   "name": "Seconds · 状态栏秒数",
+   "version": "0.2.2-zh1",
+   "author": "mattisklein · 007over汉化",
+   "description": "点按左上角时钟，秒数以原字体滑入旁边，相邻图标按需让位；再点一次恢复原显示。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/io.github.mattisklein.seconds.bar.json"
+  },
+  {
+   "id": "fr.perso.heuredate",
+   "name": "Heure et Date",
+   "version": "1.1.4",
+   "author": "YV5B0",
+   "description": "状态栏中时间下方的日期，在各应用中大小一致。替代 2nd 和 2nd Clock Fix。支持 17 种语言。",
+   "section": "状态栏",
+   "file": "packages/fr.perso.heuredate.json"
+  },
+  {
+   "id": "com.adnan120hz.dynamicislandnaruto",
+   "name": "DI Naruto · 灵动岛 火影忍者",
+   "version": "1.0.1-zh1",
+   "author": "Adnan · 007over汉化",
+   "description": "灵动岛内常显火影忍者图片。注入前先注销主屏幕。（同类「灵动岛常显图片」5 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.adnan120hz.dynamicislandnaruto.json"
+  },
+  {
+   "id": "com.adnan120hz.dynamicislandcustomphoto",
+   "name": "DI Custom Photo · 灵动岛自定义图片",
+   "version": "1.1.1-zh1",
+   "author": "Adnan · 007over汉化",
+   "description": "⚠️注意 · 在设置里填图片 URL 或文件路径，灵动岛内常显该图片；注入前先注销。jinsb 没有选图器，推荐 16:9 宽图。填 URL 时会联网下载该图片。（同类「灵动岛常显图片」5 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.adnan120hz.dynamicislandcustomphoto.json"
+  },
+  {
+   "id": "com.adnan120hz.dynamicislandonepiece",
+   "name": "DI One Piece · 灵动岛 海贼王",
+   "version": "1.0.0-zh1",
+   "author": "Adnan · 007over汉化",
+   "description": "灵动岛内常显海贼王图片。注入前先注销主屏幕。（同类「灵动岛常显图片」5 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.adnan120hz.dynamicislandonepiece.json"
+  },
+  {
+   "id": "com.adnan120hz.dynamicislanddoraemon",
+   "name": "DI Doraemon · 灵动岛 哆啦A梦",
+   "version": "1.0.0-zh1",
+   "author": "Adnan · 007over汉化",
+   "description": "灵动岛内常显哆啦A梦、大雄与静香的图片。注入前先注销主屏幕。（同类「灵动岛常显图片」5 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.adnan120hz.dynamicislanddoraemon.json"
+  },
+  {
+   "id": "com.m3trika.islandoffset",
+   "name": "Island Offset · 灵动岛下移",
+   "version": "0.5.2-zh1",
+   "author": "m3trika · 007over汉化",
+   "description": "⚠️实验性 · 竖屏时将已有的灵动岛移到刘海下方（实验性，需灵动岛处于活动状态）。（同类「灵动岛偏移」3 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.m3trika.islandoffset.json"
+  },
+  {
+   "id": "com.local.thinbar",
+   "name": "ThinBar · 细状态栏图标",
+   "version": "0.2.0-zh1",
+   "author": "Vastrilliant · 007over汉化",
+   "description": "让信号和 Wi-Fi 图标更细。",
+   "section": "状态栏",
+   "file": "packages/com.local.thinbar.json"
+  },
+  {
+   "id": "com.leslie.nethudplus",
+   "name": "NetHUD+ · 样式",
+   "version": "1.1",
+   "author": "Leslie & Muse",
+   "description": "给内置 NetHUD 网速加上下行单独颜色、左右/上下位置、字号、粗细、透明度和背景。需先开启内置 NetHUD。（同类「网速 NetHUD」4 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.leslie.nethudplus.json"
+  },
+  {
+   "id": "com.hann.battery26",
+   "name": "Battery26 iOS 26 · 电池样式",
+   "version": "2.1-zh1",
+   "author": "Hann · 007over汉化",
+   "description": "把状态栏电池换成 iOS 26 样式：描边圆角胶囊、按比例填充、内部无数字；充电绿色、低电量模式黄色、低电红色。（同类「电池变色/样式」11 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.hann.battery26.json"
+  },
+  {
+   "id": "com.hann.glassisland",
+   "name": "GlassIsland · 灵动岛液态玻璃",
+   "version": "1.0-zh1",
+   "author": "Hann · 007over汉化",
+   "description": "在 iOS 27.0–27.2.1 上把灵动岛变成半透明液态玻璃。",
+   "section": "状态栏",
+   "file": "packages/com.hann.glassisland.json"
+  },
+  {
+   "id": "com.lxr.fliptime",
+   "name": "Flip Time · 时钟翻转",
+   "version": "1.0-zh1",
+   "author": "lxreeeeeeeeenz · 007over汉化",
+   "description": "将时钟文字旋转 180 度倒着显示。",
+   "section": "状态栏",
+   "file": "packages/com.lxr.fliptime.json"
+  },
+  {
+   "id": "com.amania.islandoffset",
+   "name": "IslandOffset · 灵动岛偏移",
+   "version": "1.0-zh1",
+   "author": "amania · 007over汉化",
+   "description": "把灵动岛（系统光圈）下移到摄像头开孔下方，也可左右移动。（同类「灵动岛偏移」3 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.amania.islandoffset.json"
+  },
+  {
+   "id": "com.charlesqin7.nethudadaptive",
+   "name": "NetHUD Adaptive · 网速颜色自适应",
+   "version": "1.0.3-zh1",
+   "author": "charlesqin7 · 007over汉化",
+   "description": "让 jinsb 内置 NetHUD 顶部一行的文字颜色跟随当前可见的状态栏（浅色页面自动变深色），也可手动选白色或黑色。内置 NetHUD 需保持开启并使用一条线在顶部的布局。（同类「网速 NetHUD」4 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.charlesqin7.nethudadaptive.json"
+  },
+  {
+   "id": "com.shef.batterytint",
+   "name": "BatteryTint · 电池染色",
+   "version": "1.0-zh1",
+   "author": "Shef · 007over汉化",
+   "description": "给状态栏电池指示器染色（仿 Vivy 2）。（同类「电池变色/样式」11 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.shef.batterytint.json"
+  },
+  {
+   "id": "com.you.statustint",
+   "name": "StatusTint · 状态栏染色",
+   "version": "1.0-zh1",
+   "author": "R71il · 007over汉化",
+   "description": "把 SpringBoard 状态栏染成你选的颜色。",
+   "section": "状态栏",
+   "file": "packages/com.you.statustint.json"
+  },
+  {
+   "id": "com.tian.netfont",
+   "name": "NetFont · 网速字体",
+   "version": "1.1.1",
+   "author": "田",
+   "description": "给内置 NetHUD 网速换字体：大小、粗细可调。需先打开内置 NetHUD。（同类「网速 NetHUD」4 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.tian.netfont.json"
+  },
+  {
+   "id": "com.lxr.pulseclock",
+   "name": "Pulse Clock · 呼吸状态栏",
+   "version": "1.0-zh1",
+   "author": "lxreeeeeeeeenz · 007over汉化",
+   "description": "让状态栏文字透明度呼吸脉动。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.lxr.pulseclock.json"
+  },
+  {
+   "id": "com.yangjiii.island",
+   "name": "Notisland · 灵动岛通知",
+   "version": "1.0-zh2",
+   "author": "YangJiiii · 007over汉化",
+   "description": "★推荐 · 通知显示在灵动岛上，用灵动岛自身元素绘制：左侧图标、右侧应用名，展开时显示标题和内容。点按打开通知。（与 F1Z 版灵动岛通知功能相同，二选一）",
+   "section": "状态栏",
+   "file": "packages/com.yangjiii.island.json"
+  },
+  {
+   "id": "com.xiemu.notisland",
+   "name": "Notisland · 灵动岛通知（F1Z 版）",
+   "version": "1.0.6-zh1",
+   "author": "F1Z · 007over汉化",
+   "description": "在灵动岛中显示通知：左侧应用图标、右侧应用名，展开时显示标题和内容。点击可打开该通知。（与 YangJiiii 版灵动岛通知功能相同，二选一）",
+   "section": "状态栏",
+   "file": "packages/com.xiemu.notisland.json"
+  },
+  {
+   "id": "com.shef.carriertext",
+   "name": "CarrierText · 自定义运营商",
+   "version": "1.2-zh1",
+   "author": "Shef · 007over汉化",
+   "description": "在状态栏用自定义文字替代运营商名称（仿 Zeppelin）。（同类「运营商文字」3 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.shef.carriertext.json"
+  },
+  {
+   "id": "com.iosjs.wifiname",
+   "name": "Wi-Fi · 名字",
+   "version": "3.1",
+   "author": "iosjs",
+   "description": "把状态栏 Wi-Fi 图标换成你自己写的文字或符号，支持纯文字、emoji+文字、纯符号、带括号等格式。",
+   "section": "状态栏",
+   "file": "packages/com.iosjs.wifiname.json"
+  },
+  {
+   "id": "local.nethud.contrast",
+   "name": "NetHUD · 网速对比度",
+   "version": "1.3.2-zh1",
+   "author": "x-dr · 007over汉化",
+   "description": "按网速文字颜色搭配半透明底色，低开销 1s 节拍，支持最低 20% 不透明度、动态深浅色自适应与稳定态低频扫描。只使用内置 NetHUD 的顶部单行布局，无需安装 DuoBar。（同类「网速 NetHUD」4 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/local.nethud.contrast.json"
+  },
+  {
+   "id": "local.duobar.capsule.dualsim",
+   "name": "DuoBar · 双卡胶囊",
+   "version": "1.2.4-zh4",
+   "author": "Lober26 · 007over汉化",
+   "description": "★推荐 · 在状态栏胶囊中显示电量、双卡信号和 Wi-Fi 或蜂窝网络类型。分层图像缓存、自动跳过隐藏状态栏与低开销 1s 刷新，支持紧跟灵动岛 / 右侧居中 / 靠右对齐、副卡蜂窝数据识别与低电量模式黄环。启用前请关闭原版 DuoBar Ring 和 Capsule。（007over 优化版：适配国内 5Gᴬ 显示；与 VPNIndicator 联动，VPN 连接时网络文字/Wi-Fi 图标同步变绿。）（同类「DuoBar 状态栏」6 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/local.duobar.capsule.dualsim.json"
+  },
+  {
+   "id": "com.houdini27.batterypill",
+   "name": "BatteryPill · 悬浮电池胶囊",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 在主屏幕上方悬浮显示电量百分比胶囊，充电时带闪电标记。（同类「电池变色/样式」11 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.houdini27.batterypill.json"
+  },
+  {
+   "id": "com.charlesqin7.secondplus",
+   "name": "2nd Plus · 状态栏日期农历",
+   "version": "1.3.0-zh1",
+   "author": "charlesqin7 · 007over汉化",
+   "description": "在状态栏时钟下方显示日期，支持中文星期和农历；可选把内置 NetHUD 的网速写进同一个状态栏标签，第三行可只显示上传、只显示下载、两者或都不显示，并可显示 GlobalRefresh-PiP 的 120Hz 隐藏状态标记。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.charlesqin7.secondplus.json"
+  },
+  {
+   "id": "com.houdini27.statusplus",
+   "name": "StatusPlus · 状态栏元素控制",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 状态栏元素可见性控制（时间/电池/信号与 Wi-Fi）。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.houdini27.statusplus.json"
+  },
+  {
+   "id": "com.adnan120hz.alwaysshowdynamicisland",
+   "name": "Always Show DI · 灵动岛常显",
+   "version": "1.0.0-zh1",
+   "author": "Adnan · 007over汉化",
+   "description": "灵动岛位置常显一条纯黑色岛体。注入前先注销主屏幕（Respring）。（同类「灵动岛常显图片」5 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.adnan120hz.alwaysshowdynamicisland.json"
+  },
+  {
+   "id": "com.lhhlzz.clockformat",
+   "name": "Clock Format · 自定义时钟格式",
+   "version": "1.0.1",
+   "author": "lhhlzz",
+   "description": "⚠️注意 · 自定义状态栏单行时钟。默认显示时、分、秒，可加入日期、星期或上下午，支持中文和全角标点。请勿与 2nd 等时钟插件同时使用。尚未真机验证。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.lhhlzz.clockformat.json"
+  },
+  {
+   "id": "com.jbjfnb666.batterybuddy",
+   "name": "BatteryBuddy · 电池变色",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "让状态栏电池变色：充电时绿色、低电量时红色、其余白色。（同类「电池变色/样式」11 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.jbjfnb666.batterybuddy.json"
+  },
+  {
+   "id": "com.shef.noclock",
+   "name": "NoClock · 隐藏状态栏时间",
+   "version": "1.0-zh1",
+   "author": "Shef · 007over汉化",
+   "description": "去除状态栏的时间显示。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.shef.noclock.json"
+  },
+  {
+   "id": "com.shef.nobattery",
+   "name": "NoBattery · 隐藏电池图标",
+   "version": "1.0-zh1",
+   "author": "Shef · 007over汉化",
+   "description": "隐藏状态栏电池图标，百分比保留。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.shef.nobattery.json"
+  },
+  {
+   "id": "com.lxr.ghostbar",
+   "name": "Ghost Bar · 状态栏元素隐藏",
+   "version": "1.0-zh1",
+   "author": "lxreeeeeeeeenz · 007over汉化",
+   "description": "选择性隐藏状态栏中的单个元素。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.lxr.ghostbar.json"
+  },
+  {
+   "id": "com.houdini27.statusbarcustomizer",
+   "name": "StatusBarCustomizer · 状态栏隐藏",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 隐藏选定的主屏幕状态栏项目（电池/运营商/Wi-Fi/信号/时间）。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.houdini27.statusbarcustomizer.json"
+  },
+  {
+   "id": "com.shef.nostatusbar",
+   "name": "NoStatusBar · 隐藏状态栏",
+   "version": "1.0-zh1",
+   "author": "Shef · 007over汉化",
+   "description": "在主屏幕和应用中完全隐藏状态栏。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.shef.nostatusbar.json"
+  },
+  {
+   "id": "com.shef.nobolt",
+   "name": "NoBolt · 隐藏充电闪电",
+   "version": "1.0-zh1",
+   "author": "Shef · 007over汉化",
+   "description": "隐藏充电时电池图标内的闪电。",
+   "section": "状态栏",
+   "file": "packages/com.shef.nobolt.json"
+  },
+  {
+   "id": "vn.thinh.huyhieumau",
+   "name": "0xBadge",
+   "version": "1.1.1",
+   "author": "Thinh Dao, YV5B0, Jond_ie",
+   "description": "通知角标按各 App 颜色着色，保留数字只换背景色。内置 300+ App 配色，其余从图标取色，可手动填 hex，文件夹按内部 App 颜色。与 dotto+ 等角标插件冲突（启用前先关）。基于 Badges Couleur FR 与 dotto+（GPLv3）。",
+   "section": "主屏幕",
+   "file": "packages/vn.thinh.huyhieumau.json"
+  },
+  {
+   "id": "com.johndie.appdata",
+   "name": "AppData",
+   "version": "1.1.1",
+   "author": "Jond_ie",
+   "description": "Hold an app icon or swipe up on it to see its version, folders and bundle ID. You can also change the badge, clear caches or jump to its settings. Idea from AppData by Fouad Raheb.",
+   "section": "主屏幕",
+   "file": "packages/com.johndie.appdata.json"
+  },
+  {
+   "id": "com.bs.appdatapanel",
+   "name": "AppData Panel",
+   "version": "1.0.0",
+   "author": "BS, Jond_ie",
+   "description": "在图标上上滑：弹出包含版本、大小、清除缓存、清除数据、关闭应用、设置和文件夹的面板。GPL-3.0。基于 Jond_ie 的 AppData；面板参考 mlgm66 和 Fouad Raheb。",
+   "section": "主屏幕",
+   "file": "packages/com.bs.appdatapanel.json"
+  },
+  {
+   "id": "com.houdini27.iconify",
+   "name": "Iconify · 图标圆角缩放",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 自定义主屏幕图标圆角与缩放，保留原始图标。（同类「图标形状/圆角」7 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.houdini27.iconify.json"
+  },
+  {
+   "id": "com.port.iconround",
+   "name": "IconRound · 图标圆角自定义",
+   "version": "1.2-zh1",
+   "author": "port · 007over汉化",
+   "description": "自定义主屏幕图标圆角半径，0 为直角方形。（同类「图标形状/圆角」7 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.port.iconround.json"
+  },
+  {
+   "id": "com.hann.noglassborder",
+   "name": "NoGlassBorder · 去液态玻璃黑边",
+   "version": "1.0-zh1",
+   "author": "Hann · 007over汉化",
+   "description": "在 iOS 27.0–27.2.1 上去除主屏幕液态玻璃悬浮控件的深色黑边（未聚焦边框）。",
+   "section": "主屏幕",
+   "file": "packages/com.hann.noglassborder.json"
+  },
+  {
+   "id": "com.houdini27.folderflow",
+   "name": "FolderFlow · 文件夹样式调节",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 自定义文件夹面板形状、不透明度与图标网格缩放。（同类「文件夹样式」10 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.houdini27.folderflow.json"
+  },
+  {
+   "id": "fr.yv5b0.badges",
+   "name": "ColorBadge",
+   "version": "1.3.2",
+   "author": "YV5B0",
+   "description": "每个通知角标都会采用其应用的颜色：WhatsApp 为绿色、Facebook 为蓝色……或所有角标使用同一种颜色。",
+   "section": "主屏幕",
+   "file": "packages/fr.yv5b0.badges.json"
+  },
+  {
+   "id": "com.jbjfnb666.foldercontroller14",
+   "name": "FolderController14 · 文件夹定制",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "自定义文件夹圆角半径并可设置透明文件夹背景。（同类「文件夹样式」10 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.jbjfnb666.foldercontroller14.json"
+  },
+  {
+   "id": "com.houdini27.foldercustomizer",
+   "name": "FolderCustomizer · 文件夹外观调节",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 调节主屏幕文件夹不透明度与圆角。（同类「文件夹样式」10 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.houdini27.foldercustomizer.json"
+  },
+  {
+   "id": "io.github.jangcuber.jinsb.animatedsfsymbol",
+   "name": "AnimatedSFSymbol · SF符号动画",
+   "version": "0.1.0-zh2",
+   "author": "jangcuber · 007over汉化",
+   "description": "为主屏幕 SF Symbols 添加弹跳效果，未经真机验证。",
+   "section": "主屏幕",
+   "file": "packages/io.github.jangcuber.jinsb.animatedsfsymbol.json"
+  },
+  {
+   "id": "com.hann.cask.springboard",
+   "name": "Cask · 列表动画（SpringBoard 主屏幕",
+   "version": "1.0-zh1",
+   "author": "Hann · 007over汉化",
+   "description": "为 SpringBoard 主屏幕 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.hann.cask.springboard.json"
+  },
+  {
+   "id": "com.nexium.homebar",
+   "name": "HomeBar",
+   "version": "1.1.1",
+   "author": "nexium",
+   "description": "A permanently visible, custom-coloured home indicator. A transparent high-level SpringBoard window draws a rounded pill at the bottom of the screen over apps, so the bar stays visible instead of fading out.",
+   "section": "主屏幕",
+   "file": "packages/com.nexium.homebar.json"
+  },
+  {
+   "id": "com.34306.snow",
+   "name": "Snow · 飘雪壁纸",
+   "version": "1.0-zh1",
+   "author": "34306 · 007over汉化",
+   "description": "在主屏幕图标后方的壁纸上飘落雪花。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.34306.snow.json"
+  },
+  {
+   "id": "com.houdini27.ghosticons",
+   "name": "GhostIcons · 图标幽灵化",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 隐藏图标标签，调节图标不透明度与阴影。",
+   "section": "主屏幕",
+   "file": "packages/com.houdini27.ghosticons.json"
+  },
+  {
+   "id": "com.example.roundicons",
+   "name": "RoundIcons · 圆形图标",
+   "version": "1.1-zh1",
+   "author": "Tirzuu · 007over汉化",
+   "description": "把主屏幕上的 App 图标变成圆形。（同类「图标形状/圆角」7 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.example.roundicons.json"
+  },
+  {
+   "id": "com.m3trika.roundicons",
+   "name": "Round Icons · 全圆形图标",
+   "version": "1.7.0-zh1",
+   "author": "m3trika · 007over汉化",
+   "description": "让主屏幕、文件夹内和 Dock 中的 App 图标与文件夹变圆。（同类「图标形状/圆角」7 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.m3trika.roundicons.json"
+  },
+  {
+   "id": "com.houdini27.boldersreborn",
+   "name": "Bolders Reborn · 文件夹网格增强",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · Bolders 风格：调节文件夹行列数、图标缩放与标题位置。（同类「文件夹样式」10 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.houdini27.boldersreborn.json"
+  },
+  {
+   "id": "io.github.jangcuber.jinsb.panoramapages",
+   "name": "PanoramaPages · 全景壁纸翻页",
+   "version": "0.1.0-zh2",
+   "author": "jangcuber · 007over汉化",
+   "description": "主屏幕背景随页面切换移动，形成全景效果（未经真机验证）。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/io.github.jangcuber.jinsb.panoramapages.json"
+  },
+  {
+   "id": "com.jbjfnb666.lower",
+   "name": "Lower · 小写标签",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "将主屏幕标签与按钮标题的文字显示为小写。（同类「图标名称显隐」5 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.jbjfnb666.lower.json"
+  },
+  {
+   "id": "com.darksword.motion",
+   "name": "Motion · 图标律动",
+   "version": "1.0.1-zh1",
+   "author": "Johnny Corbett、Joel Einbinder、Ashwin Narayanan（jinsb 移植）· 007over汉化",
+   "description": "让主屏幕图标持续动起来：旋转、缩放、倾斜、翻转、跳跃、透明和纵横波浪。",
+   "section": "主屏幕",
+   "file": "packages/com.darksword.motion.json"
+  },
+  {
+   "id": "com.johndie.noapplibrary",
+   "name": "No App Library",
+   "version": "1.0.0",
+   "author": "Jond_ie",
+   "description": "No more App Library after your last Home Screen page.",
+   "section": "主屏幕",
+   "file": "packages/com.johndie.noapplibrary.json"
+  },
+  {
+   "id": "com.johndie.nodockbackground",
+   "name": "No Dock Background",
+   "version": "1.0.0",
+   "author": "Jond_ie",
+   "description": "Your dock icons without the glass behind them. Works with Floating Dock.",
+   "section": "主屏幕",
+   "file": "packages/com.johndie.nodockbackground.json"
+  },
+  {
+   "id": "com.johndie.nohomebar",
+   "name": "No Home Bar",
+   "version": "1.1.0",
+   "author": "Jond_ie",
+   "description": "Hides the bar at the bottom of the screen, Lock Screen included. You can still swipe up.",
+   "section": "主屏幕",
+   "file": "packages/com.johndie.nohomebar.json"
+  },
+  {
+   "id": "vn.solo.home.cards",
+   "name": "Solo Việt • Duo",
+   "version": "0.3.10",
+   "author": "Solo Việt • Bản cộng đồng",
+   "description": "优先 iOS 动画，切换应用时延迟网格对齐。保留纵向 Dock 与 DuoBar。",
+   "section": "主屏幕",
+   "file": "packages/vn.solo.home.cards.json"
+  },
+  {
+   "id": "fr.yv5b0.testtheme",
+   "name": "test thème",
+   "version": "1.1.3",
+   "author": "YV5B0",
+   "description": "来自 YV5B0 的 Bold 图标包图标，适用于 66 个应用。",
+   "section": "主屏幕",
+   "file": "packages/fr.yv5b0.testtheme.json"
+  },
+  {
+   "id": "com.houdini27.gridmaster",
+   "name": "GridMaster · 主屏幕图标缩放",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 缩放主屏幕图标列表（间距控制因无已验证的 iOS 27 接口已移除）。",
+   "section": "主屏幕",
+   "file": "packages/com.houdini27.gridmaster.json"
+  },
+  {
+   "id": "com.houdini27.classicfolders2",
+   "name": "ClassicFolders 2 · 经典文件夹",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · iOS 6 风格文件夹面板样式与紧凑布局。（同类「文件夹样式」10 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.houdini27.classicfolders2.json"
+  },
+  {
+   "id": "com.jbjfnb666.boldersreborn",
+   "name": "BoldersReborn · 大文件夹重生",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "更大无边框文件夹：隐藏背景、零圆角、更宽展开视图、可调行列槽位和大标题。（同类「文件夹样式」10 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.jbjfnb666.boldersreborn.json"
+  },
+  {
+   "id": "be.kobe.clearfolders",
+   "name": "ClearFolders · 文件夹透明",
+   "version": "0.2.1-zh1",
+   "author": "Kobe · 007over汉化",
+   "description": "分别隐藏文件夹背景，并调整主屏幕上关闭状态文件夹的大小。（同类「文件夹样式」10 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/be.kobe.clearfolders.json"
+  },
+  {
+   "id": "aoiw.snowfall",
+   "name": "Snowfall · 主屏幕飘雪",
+   "version": "1.1-zh1",
+   "author": "Aoiw · 007over汉化",
+   "description": "主屏幕上飘雪。（同类「飘雪」3 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/aoiw.snowfall.json"
+  },
+  {
+   "id": "com.snowtweak.jinsb.snow",
+   "name": "SnowTweak · 桌面飘雪",
+   "version": "0.1.0-alpha.11-zh1",
+   "author": "SnowTweak Reborn · 007over汉化",
+   "description": "⚠️实验性 · 实验性 SpringBoard 飘雪效果，仅主屏幕，Alpha.11 修正了向右漂移的发射角度。（同类「飘雪」3 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.snowtweak.jinsb.snow.json"
+  },
+  {
+   "id": "com.houdini27.applibraryplus",
+   "name": "AppLibraryPlus App · 资源库增强",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 调节 App 资源库背景不透明度，可隐藏搜索框（视系统支持）。（同类「App 资源库」4 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.houdini27.applibraryplus.json"
+  },
+  {
+   "id": "com.jbjfnb666.folderplus",
+   "name": "FolderPlus · 文件夹增强",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "文件夹图标多行显示（4 列），可选择隐藏文件夹标题。（同类「文件夹样式」10 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.jbjfnb666.folderplus.json"
+  },
+  {
+   "id": "com.jzmxl.badgewords",
+   "name": "BadgeWords · 角标文字化",
+   "version": "1.0-zh1",
+   "author": "jzmxl · 007over汉化",
+   "description": "把红色数字角标换成文字：图标下方名称变成「3 封邮件」这类说法，可按 App 自定义量词。",
+   "section": "主屏幕",
+   "file": "packages/com.jzmxl.badgewords.json"
+  },
+  {
+   "id": "com.houdini27.floatingclock",
+   "name": "FloatingClock · 悬浮时钟",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 主屏幕悬浮时钟，可调大小、位置、秒针与 24 小时制。",
+   "section": "主屏幕",
+   "file": "packages/com.houdini27.floatingclock.json"
+  },
+  {
+   "id": "com.jbjfnb666.tingelite",
+   "name": "TingeLite · 角标变色",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "为主屏幕通知角标上色。",
+   "section": "主屏幕",
+   "file": "packages/com.jbjfnb666.tingelite.json"
+  },
+  {
+   "id": "aoiw.labelalpha",
+   "name": "LabelAlpha · 图标标签透明度",
+   "version": "1.1-zh1",
+   "author": "Aoiw · 007over汉化",
+   "description": "滑杆调节应用图标标签透明度。（同类「图标名称显隐」5 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/aoiw.labelalpha.json"
+  },
+  {
+   "id": "com.shef.nobadges",
+   "name": "NoBadges · 隐藏角标",
+   "version": "1.0-zh1",
+   "author": "Shef · 007over汉化",
+   "description": "⚠️实验性 · 隐藏主屏幕图标上的红色数字角标。（同类「隐藏角标」4 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.shef.nobadges.json"
+  },
+  {
+   "id": "com.houdini27.cleanlabels",
+   "name": "CleanLabels · 隐藏图标名称",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 隐藏主屏幕与 Dock 图标下方的应用名称，保留图标与角标。（同类「图标名称显隐」5 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.houdini27.cleanlabels.json"
+  },
+  {
+   "id": "com.yan.hidewidgetlabels",
+   "name": "Hide Widget Labels · 隐藏组件名",
+   "version": "1.0.4-zh1",
+   "author": "Yan · 007over汉化",
+   "description": "⚠️注意 · 只去掉主屏幕小组件底部的名称，不影响控制中心和 App 图标。无设置，启用就生效，关闭即恢复。",
+   "section": "主屏幕",
+   "file": "packages/com.yan.hidewidgetlabels.json"
+  },
+  {
+   "id": "com.houdini27.squarelock",
+   "name": "SquareLock · 锁屏方角",
+   "version": "0.2-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 去除锁屏呈现/消失动画时锁屏面板的圆角。",
+   "section": "锁屏",
+   "file": "packages/com.houdini27.squarelock.json"
+  },
+  {
+   "id": "cn.nodim.jinsb",
+   "name": "No Lock Dim · 取消锁屏压暗",
+   "version": "1.4",
+   "author": "alexis",
+   "description": "去掉或调弱 iOS 26 起锁屏出现通知时壁纸自动压暗变黑的效果，可拖动滑块调整压暗程度。",
+   "section": "锁屏",
+   "file": "packages/cn.nodim.jinsb.json"
+  },
+  {
+   "id": "com.houdini27.lockscreenx",
+   "name": "LockScreenX · 锁屏时钟调节",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 自定义锁屏时钟与日期视图：缩放时钟、隐藏日期/时间。（同类「锁屏时钟」16 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/com.houdini27.lockscreenx.json"
+  },
+  {
+   "id": "local.flexclock",
+   "name": "FlexClock",
+   "version": "0.3",
+   "author": "Lumid, after tr3tol",
+   "description": "Lock screen clock made of pictures: Anime, Pixel, CRT and Sakura digits, animated or still, with size, spacing and tint. For iOS 27. Port of FlexClock (GPL-3.0).",
+   "section": "锁屏",
+   "file": "packages/local.flexclock.json"
+  },
+  {
+   "id": "com.jbjfnb666.exacttime",
+   "name": "ExactTime · 通知精确时间",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "通知标题显示精确到达时间，而非相对时间。",
+   "section": "锁屏",
+   "file": "packages/com.jbjfnb666.exacttime.json"
+  },
+  {
+   "id": "fr.yv5b0.hidebar",
+   "name": "HideBar",
+   "version": "1.0.5",
+   "author": "Alaaaya ; version FR : YV5B0",
+   "description": "隐藏锁定屏幕底部的横条，并可选择在主屏幕和应用中隐藏。滑动手势仍可使用。",
+   "section": "锁屏",
+   "file": "packages/fr.yv5b0.hidebar.json"
+  },
+  {
+   "id": "io.github.justaiden9.bloom",
+   "name": "Bloom · 通知光晕花开",
+   "version": "2.1.1-zh1",
+   "author": "Aiden · 007over汉化",
+   "description": "每条通知到达时，摄像头周围出现半透明气泡、展开花瓣或光晕。",
+   "section": "锁屏",
+   "file": "packages/io.github.justaiden9.bloom.json"
+  },
+  {
+   "id": "fr.perso.horloge",
+   "name": "Horloge",
+   "version": "1.2.4",
+   "author": "YV5B0",
+   "description": "锁屏上的日期、时间和电量。灵感来自 Lunajin (Skylo)。支持 17 种语言。",
+   "section": "锁屏",
+   "file": "packages/fr.perso.horloge.json"
+  },
+  {
+   "id": "com.butterflycrusader.videowallpaper",
+   "name": "Video Wallpaper · 视频壁纸",
+   "version": "1.4-zh1",
+   "author": "butterflycrusader · 007over汉化",
+   "description": "将视频设为壁纸，可显示在主屏幕图标后、锁屏上，或两者同时。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/com.butterflycrusader.videowallpaper.json"
+  },
+  {
+   "id": "io.github.justaiden9.drift",
+   "name": "Drift · 动态壁纸",
+   "version": "1.0.8-zh1",
+   "author": "Aiden · 007over汉化",
+   "description": "⚠️注意 · 为锁屏与主屏幕提供动态壁纸，包括循环视频、交互式 HTML 页面和带陀螺仪倾斜的视差场景。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/io.github.justaiden9.drift.json"
+  },
+  {
+   "id": "com.ginsu.dodo",
+   "name": "Dodo · 锁屏时钟下移",
+   "version": "1.0-zh1",
+   "author": "Ginsu、jbjfnb666 · 007over汉化",
+   "description": "将锁屏时钟与日期移至左下角并自定义格式，隐藏原生锁屏元素，通知上移至时钟上方。（同类「锁屏时钟」16 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/com.ginsu.dodo.json"
+  },
+  {
+   "id": "com.34306.lockhtml",
+   "name": "LockHTML Reborn",
+   "version": "1.3",
+   "author": "jxyytf",
+   "description": "A live web page or animated HTML behind your lock screen. Use the built-in animation, or point it at any URL (your own hosted page, a shader, a CodePen). Renders above the wallpaper, below the clock and notifications.",
+   "section": "锁屏",
+   "file": "packages/com.34306.lockhtml.json"
+  },
+  {
+   "id": "com.cla33ic.lockicon",
+   "name": "LockIcon",
+   "version": "1.3",
+   "author": "cla33ic",
+   "description": "Moves, resizes, recolors, or hides the Face ID lock icon on the lock screen, or restyles it inside the Dynamic Island. Comes with eleven animated designs from the LatchKey tweak.",
+   "section": "锁屏",
+   "file": "packages/com.cla33ic.lockicon.json"
+  },
+  {
+   "id": "com.jbjfnb666.legibilly",
+   "name": "LegiBilly14 · 锁屏日期变色",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "自定义锁屏日期标签的颜色。（同类「锁屏时钟」16 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/com.jbjfnb666.legibilly.json"
+  },
+  {
+   "id": "local.clockline.time",
+   "name": "Clockline · 锁屏时钟字体",
+   "version": "0.3.1-zh1",
+   "author": "skoobertsigma · 007over汉化",
+   "description": "八种原创液态玻璃表盘，包括手写连笔数字的 Autograph；可调整高度，或从十种 iPhone 字体中选择。（同类「锁屏时钟」16 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/local.clockline.time.json"
+  },
+  {
+   "id": "com.jbjfnb666.glow",
+   "name": "Glow · 时钟光晕",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "为锁屏时钟添加柔和的彩色光晕。（同类「锁屏时钟」16 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/com.jbjfnb666.glow.json"
+  },
+  {
+   "id": "com.houdini27.velvet",
+   "name": "Velvet · 液态玻璃通知",
+   "version": "0.1-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 实验性 Velvet 风格通知样式：横幅圆角、图标色背景、描边与辉光。（同类「通知样式」5 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/com.houdini27.velvet.json"
+  },
+  {
+   "id": "com.ginsu.acies",
+   "name": "Acies · 锁屏音乐卡片",
+   "version": "1.0-zh1",
+   "author": "Ginsu、jbjfnb666 · 007over汉化",
+   "description": "全新锁屏媒体播放器，在独立卡片上显示封面、标题、艺人、进度与播放控制。",
+   "section": "锁屏",
+   "file": "packages/com.ginsu.acies.json"
+  },
+  {
+   "id": "com.houdini27.notifyx",
+   "name": "NotifyX · 通知横幅美化",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 调节通知横幅圆角与半透明度。（同类「通知样式」5 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/com.houdini27.notifyx.json"
+  },
+  {
+   "id": "com.belubruh123.velvet3.jinsb",
+   "name": "Velvet 3 · 通知美化",
+   "version": "0.1.1-zh1",
+   "author": "NoisyFlake, belubruh123、Nnnnnnn274 · 007over汉化",
+   "description": "⚠️实验性 · 自定义通知的颜色、圆角、边框、发光与强调条纹，是适配 iOS 27.0.1 的实验性移植。（同类「通知样式」5 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/com.belubruh123.velvet3.jinsb.json"
+  },
+  {
+   "id": "com.houdini27.noticenter",
+   "name": "NotiCenter · 通知卡片美化",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 自定义通知卡片不透明度与圆角。（同类「通知样式」5 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/com.houdini27.noticenter.json"
+  },
+  {
+   "id": "com.jbjfnb666.autounlockx",
+   "name": "AutoUnlockX · 面容自动解锁",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "锁屏时 Face ID 识别成功后自动解锁进入主屏幕。",
+   "section": "锁屏",
+   "file": "packages/com.jbjfnb666.autounlockx.json"
+  },
+  {
+   "id": "io.github.justaiden9.driftclips",
+   "name": "Drift Clips · Drift 锁屏过渡视频",
+   "version": "1.0.1-zh1",
+   "author": "Aiden · 007over汉化",
+   "description": "⚠️注意 · 为 Drift 壁纸添加可选的一次性唤醒与锁屏过渡视频，叠加在实时循环之上播放。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/io.github.justaiden9.driftclips.json"
+  },
+  {
+   "id": "com.34306.videolockscreen",
+   "name": "VideoLockscreen",
+   "version": "1.8",
+   "author": "jxyytf",
+   "description": "Plays a looping video behind the lock screen. Save a clip as lockscreen.mov or lockscreen.mp4 in the jinsb folder in Files.",
+   "section": "锁屏",
+   "file": "packages/com.34306.videolockscreen.json"
+  },
+  {
+   "id": "com.jbjfnb666.events",
+   "name": "Events · 锁屏今日胶囊",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "在锁屏日期下方显示今日信息胶囊。（同类「锁屏时钟」16 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/com.jbjfnb666.events.json"
+  },
+  {
+   "id": "dev.0ruka.edgy",
+   "name": "Edgy · 通知边缘流光",
+   "version": "0.1.0-zh1",
+   "author": "Jamie · 007over汉化",
+   "description": "收到通知横幅或锁屏通知时，沿屏幕圆角边缘跑出该 App 图标主题色的流光特效（致敬 3Edgy5Me）。",
+   "section": "锁屏",
+   "file": "packages/dev.0ruka.edgy.json"
+  },
+  {
+   "id": "com.jbjfnb666.dualclock",
+   "name": "DualClock · 双时区时钟",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "在锁屏时钟下方显示一个小巧的第二时区胶囊。（同类「锁屏时钟」16 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/com.jbjfnb666.dualclock.json"
+  },
+  {
+   "id": "com.anitime.lockscreen",
+   "name": "AniTime · 动漫时钟锁屏",
+   "version": "1.0.10-zh1",
+   "author": "AniTime 1.0.3 (Havoc) · port for jinsb、urzex-cool · 007over汉化",
+   "description": "在 iOS 27.0–27.2.x 锁屏上用 AniTime 动漫少女数字精灵覆盖原系统时间，保留日期。（同类「锁屏时钟」16 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/com.anitime.lockscreen.json"
+  },
+  {
+   "id": "com.ginsu.analog",
+   "name": "Analog · 模拟时钟锁屏",
+   "version": "1.0-zh1",
+   "author": "Ginsu、jbjfnb666 · 007over汉化",
+   "description": "在锁屏上用模拟表盘时钟替代数字时钟。（同类「锁屏时钟」16 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/com.ginsu.analog.json"
+  },
+  {
+   "id": "io.github.mattisklein.dawn.display",
+   "name": "Dawn · 锁屏时钟",
+   "version": "0.2.3-zh1",
+   "author": "mattisklein · 007over汉化",
+   "description": "在「样式」中选用 Dawn 设计，或自行定制时钟、日期与电量，可选通知时间。适用于竖屏 iPhone。（同类「锁屏时钟」16 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/io.github.mattisklein.dawn.display.json"
+  },
+  {
+   "id": "com.tr3tol.flexclock.jinsb",
+   "name": "FlexClock · 图片数字时钟",
+   "version": "0.1.0-zh1",
+   "author": "tr3tol、Nnnnnnn274 · 007over汉化",
+   "description": "⚠️实验性 · 用动态图片数字替换锁屏时钟，支持自定义 PNG 素材包，实验性移植，面向 iOS 27.0.1。（同类「锁屏时钟」16 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/com.tr3tol.flexclock.jinsb.json"
+  },
+  {
+   "id": "com.houdini27.depthx",
+   "name": "DepthX · 锁屏壁纸景深",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 实验性锁屏壁纸视图样式，类可用性随 iOS 27 版本而异。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
+   "section": "锁屏",
+   "file": "packages/com.houdini27.depthx.json"
+  },
+  {
+   "id": "local.aion.native",
+   "name": "Aion (SpringBoard) · 后台卡片圆角",
+   "version": "1.1-zh1",
+   "author": "rmorozovs15 · 007over汉化",
+   "description": "⚠️实验性 · 调整 App 切换器卡片圆角的实验性视觉适配。（同类「多任务卡片」7 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/local.aion.native.json"
+  },
+  {
+   "id": "com.jbjfnb666.appswitchergrid",
+   "name": "AppSwitcherGrid · 多任务网格布局",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "让多任务切换器使用 SpringBoard 的网格/卡组样式。（同类「多任务卡片」7 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/com.jbjfnb666.appswitchergrid.json"
+  },
+  {
+   "id": "com.houdini27.dockcustomizer",
+   "name": "DockCustomizer Dock · 背景调节",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 调节主屏幕 Dock 背景不透明度与圆角。（同类「Dock 背景透明」8 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/com.houdini27.dockcustomizer.json"
+  },
+  {
+   "id": "com.port.atriadock",
+   "name": "Atria Dock · 程序坞设置",
+   "version": "1.2-zh1",
+   "author": "port · 007over汉化",
+   "description": "在此设置 Atria 程序坞的列数、图标大小、间距与边距，替代其易崩溃的编辑器。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/com.port.atriadock.json"
+  },
+  {
+   "id": "com.xiemu.ipaddock",
+   "name": "iPad · 程序坞",
+   "version": "3.1",
+   "author": "F1Z",
+   "description": "在 iPhone 上开启 iPad 风格悬浮程序坞（含资源库、位置和左右图标数量控制）",
+   "section": "Dock",
+   "file": "packages/com.xiemu.ipaddock.json"
+  },
+  {
+   "id": "com.custom.sidedock",
+   "name": "SideDock · 侧边程序坞",
+   "version": "1.0-zh1",
+   "author": "H250604 · 007over汉化",
+   "description": "把程序坞移到左侧或右侧，呈类似 iPhone Duo 的竖向玻璃胶囊，自动推移 App 网格并保留打开/关闭 App 动画。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/com.custom.sidedock.json"
+  },
+  {
+   "id": "gohu.paddock",
+   "name": "PadDock · iPad 风格 Dock",
+   "version": "0.1-zh1",
+   "author": "gohu · 007over汉化",
+   "description": "⚠️实验性 · 实验性：在 iPhone 上使用 iPad 风格的 Dock。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/gohu.paddock.json"
+  },
+  {
+   "id": "com.houdini27.solo",
+   "name": "Solo · 风格 Dock",
+   "version": "0.1-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 保守的 Solo 风格主屏幕 Dock 与状态样式移植，未验证的布局功能已剔除。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/com.houdini27.solo.json"
+  },
+  {
+   "id": "com.houdini27.ios6dock",
+   "name": "iOS 6 Dock · 经典玻璃 Dock",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · iOS 6 风格玻璃面板 Dock。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/com.houdini27.ios6dock.json"
+  },
+  {
+   "id": "dev.0ruka.paddock",
+   "name": "Pad Dock · iPad悬浮Dock",
+   "version": "0.1.6-zh1",
+   "author": "Jamie · 007over汉化",
+   "description": "在 iPhone 上使用 iPad 的悬浮 Dock，主屏幕和 App 内都能用。提前松手也会留住 Dock。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/dev.0ruka.paddock.json"
+  },
+  {
+   "id": "io.github.mattisklein.orbitdock",
+   "name": "OrbitDock · 轮盘程序坞",
+   "version": "0.1.1-zh1",
+   "author": "mattisklein · 007over汉化",
+   "description": "⚠️实验性 · 滑动旋转程序坞，可选轮盘、线性或 Cover Flow。适用于原为四格的横向 iPhone 程序坞的测试版。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/io.github.mattisklein.orbitdock.json"
+  },
+  {
+   "id": "com.jzmxl.endlessdock",
+   "name": "EndlessDock · 无限 Dock",
+   "version": "1.0-zh2",
+   "author": "jzmxl · 007over汉化",
+   "description": "Dock 可放入任意多应用，左右滑动切换。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/com.jzmxl.endlessdock.json"
+  },
+  {
+   "id": "com.yv5b0.dockbounce",
+   "name": "DockBounce",
+   "version": "1.2",
+   "author": "YV5B0",
+   "description": "Dock 应用收到通知时会跳动，直到你打开它。",
+   "section": "Dock",
+   "file": "packages/com.yv5b0.dockbounce.json"
+  },
+  {
+   "id": "com.cla33ic.dockplus",
+   "name": "DockPlus",
+   "version": "1.0.1",
+   "author": "cla33ic",
+   "description": "Hides the dock's background and fits up to eight icons, which shrink to make room. Not for iPad or iPhone Duo.",
+   "section": "Dock",
+   "file": "packages/com.cla33ic.dockplus.json"
+  },
+  {
+   "id": "com.atar13.vaon.jinsb",
+   "name": "Vaon · 后台电量显示",
+   "version": "0.1.1-zh1",
+   "author": "atar13, SingleKeycap、Nnnnnnn274 · 007over汉化",
+   "description": "⚠️实验性 · 在 App 切换器中显示 iPhone 和配件电量，带充电环和上次电量记录，实验性移植，面向 iOS 27.0.1。",
+   "section": "Dock",
+   "file": "packages/com.atar13.vaon.jinsb.json"
+  },
+  {
+   "id": "com.houdini27.dockglass",
+   "name": "DockGlass Dock · 玻璃效果",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 自定义 Dock 透明度、模糊呈现与圆角。（同类「Dock 背景透明」8 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/com.houdini27.dockglass.json"
+  },
+  {
+   "id": "com.houdini27.drift",
+   "name": "Drift · Dock 漂移动效",
+   "version": "0.1-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 受 Drift 启发的 Dock 运动与边缘效果，不增加 Dock 图标容量。",
+   "section": "Dock",
+   "file": "packages/com.houdini27.drift.json"
+  },
+  {
+   "id": "com.yv5b0.ipaddock",
+   "name": "iPad Dock",
+   "version": "1.0",
+   "author": "kolbicz, Banana ; jinsb : YV5B0",
+   "description": "在 iPhone 上使用带最近应用的 iPad Dock。改编自 Cyanide-terminus。",
+   "section": "Dock",
+   "file": "packages/com.yv5b0.ipaddock.json"
+  },
+  {
+   "id": "aoiw.duohome",
+   "name": "Duo Home · 主屏幕",
+   "version": "1.1-zh1",
+   "author": "Aoiw · 007over汉化",
+   "description": "iPhone Duo 风格主屏幕：右侧竖排 Dock、飘雪、左上角大时钟。",
+   "section": "Dock",
+   "file": "packages/aoiw.duohome.json"
+  },
+  {
+   "id": "com.mingzi.dockfade",
+   "name": "DockFade · Dock 背景淡化",
+   "version": "1.0-zh1",
+   "author": "mingzi、mingzi88066 · 007over汉化",
+   "description": "调节 Dock 背景强度，0 为完全透明、100 为保持原样。（同类「Dock 背景透明」8 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/com.mingzi.dockfade.json"
+  },
+  {
+   "id": "com.jbjfnb666.switchshades",
+   "name": "SwitchShades · 多任务卡片染色",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "为多任务切换器卡片添加半透明彩色覆层，色调由卡片哈希决定。（同类「多任务卡片」7 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/com.jbjfnb666.switchshades.json"
+  },
+  {
+   "id": "com.ginsu.docksearch",
+   "name": "DockSearch · Dock 搜索栏",
+   "version": "1.0-zh1",
+   "author": "Ginsu、jbjfnb666 · 007over汉化",
+   "description": "在 Dock 加入搜索栏，点按输入关键词或网址后回车即可搜索或打开，移植自 Ginsu 的 DockSearch。",
+   "section": "Dock",
+   "file": "packages/com.ginsu.docksearch.json"
+  },
+  {
+   "id": "com.houdini27.multitaskx",
+   "name": "MultiTaskX · 多任务卡片美化",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 调节多任务切换器卡片不透明度与圆角。（同类「多任务卡片」7 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/com.houdini27.multitaskx.json"
+  },
+  {
+   "id": "com.houdini27.switcherplus",
+   "name": "SwitcherPlus · 多任务切换器美化",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 自定义多任务切换器卡片圆角与不透明度。（同类「多任务卡片」7 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/com.houdini27.switcherplus.json"
+  },
+  {
+   "id": "com.port.dockcols",
+   "name": "Dock · Dock 定制",
+   "version": "1.2-zh1",
+   "author": "port, glass part based on ClearDock by 34306 · 007over汉化",
+   "description": "全面定制 Dock 图标数量、列数、间距、位置与背景，替代多个 Dock 插件。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/com.port.dockcols.json"
+  },
+  {
+   "id": "com.ginsu.killcontrol",
+   "name": "KillControl · 一键杀后台",
+   "version": "1.0-zh1",
+   "author": "Ginsu、jbjfnb666 · 007over汉化",
+   "description": "在应用切换器中下滑卡片一键杀掉全部应用（可选先确认），也可在锁屏时自动清理应用。（同类「一键关闭全部」4 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/com.ginsu.killcontrol.json"
+  },
+  {
+   "id": "com.jbjfnb666.vaon",
+   "name": "Vaon · 后台电量胶囊",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "在 App 切换器卡片上显示电池百分比胶囊。",
+   "section": "Dock",
+   "file": "packages/com.jbjfnb666.vaon.json"
+  },
+  {
+   "id": "com.jbjfnb666.killbackground13",
+   "name": "KillBackground13 · 清空后台",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "多任务切换器出现时自动移除全部应用卡片。（同类「一键关闭全部」4 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/com.jbjfnb666.killbackground13.json"
+  },
+  {
+   "id": "com.nahtedetihw.closeall",
+   "name": "CloseAll · 一键关闭全部",
+   "version": "1.1.6-zh1",
+   "author": "ETHN (nahtedetihw) · port for jinsb、urzex-cool · 007over汉化",
+   "description": "在多任务切换器右上角添加关闭按钮一键关闭全部应用，下滑卡片锁定可保留不关。（同类「一键关闭全部」4 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/com.nahtedetihw.closeall.json"
+  },
+  {
+   "id": "aoiw.dockalpha",
+   "name": "DockAlpha Dock · 透明度",
+   "version": "1.1-zh1",
+   "author": "Aoiw · 007over汉化",
+   "description": "滑杆调节 Dock 透明度。（同类「Dock 背景透明」8 选 1，勿同时启用）",
+   "section": "Dock",
+   "file": "packages/aoiw.dockalpha.json"
+  },
+  {
+   "id": "com.houdini27.ccsquircle",
+   "name": "CCSquircle · 控制中心方圆角",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 让控制中心模块更方正但保留圆角，接近 iOS 18 观感。（同类「控制中心样式」9 选 1，勿同时启用）",
+   "section": "控制中心",
+   "file": "packages/com.houdini27.ccsquircle.json"
+  },
+  {
+   "id": "com.houdini27.controlx",
+   "name": "ControlX · 控制中心模块调节",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 调节控制中心模块的不透明度与圆角。（同类「控制中心样式」9 选 1，勿同时启用）",
+   "section": "控制中心",
+   "file": "packages/com.houdini27.controlx.json"
+  },
+  {
+   "id": "com.lober26.controlcenter27",
+   "name": "ControlCenter27 · iOS 15 控制中心",
+   "version": "1.0.0-zh1",
+   "author": "Lober26 · port of ControlCenter27 (Ning) for jinsb · 007over汉化",
+   "description": "在 iOS 27 上呈现 iOS 15 圆形瓷砖样式的控制中心，可去除模块标签并选择玻璃或无背景。（同类「控制中心样式」9 选 1，勿同时启用）",
+   "section": "控制中心",
+   "file": "packages/com.lober26.controlcenter27.json"
+  },
+  {
+   "id": "com.urzex.controlcenter18",
+   "name": "ControlCenter18 · iOS 18 控制中心",
+   "version": "2.0.0-zh1",
+   "author": "urzex-cool · iOS 18 Control Center for jinsb · 007over汉化",
+   "description": "在 iOS 27.0–27.2.x 上呈现 iOS 18 风格控制中心，带毛玻璃模糊、扁平磁贴、圆形按钮及亮度音量胶囊，两页可翻页。（同类「控制中心样式」9 选 1，勿同时启用）",
+   "section": "控制中心",
+   "file": "packages/com.urzex.controlcenter18.json"
+  },
+  {
+   "id": "com.lxrenz.legacycc",
+   "name": "LegacyCC · 旧版控制中心",
+   "version": "1.7-zh1",
+   "author": "lxrenz、lxreeeeeeeeenz · 007over汉化",
+   "description": "关闭 Solarium 时呈现 iOS 18 风格的深色半透明控制中心。（同类「控制中心样式」9 选 1，勿同时启用）",
+   "section": "控制中心",
+   "file": "packages/com.lxrenz.legacycc.json"
+  },
+  {
+   "id": "com.nexium.cchud",
+   "name": "ControlCenterHUD",
+   "version": "1.3.0",
+   "author": "nexium",
+   "description": "Adds two movable buttons to Control Center: a sparkle HUD button and a respring button. Sound and image are chosen from a settings panel inside the HUD. The HUD supports audio/video sound, images, blur, rotation, colours and auto-hide.",
+   "section": "控制中心",
+   "file": "packages/com.nexium.cchud.json"
+  },
+  {
+   "id": "com.noisyflake.magmaevo.jinsb",
+   "name": "Magma Evo · 控制中心主题",
+   "version": "0.1.0-zh1",
+   "author": "NoisyFlake、Nnnnnnn274 · 007over汉化",
+   "description": "⚠️实验性 · 为控制中心模块、控件、连接开关和滑杆换主题色，实验性移植，面向 iOS 27.0.1。（同类「控制中心样式」9 选 1，勿同时启用）",
+   "section": "控制中心",
+   "file": "packages/com.noisyflake.magmaevo.jinsb.json"
+  },
+  {
+   "id": "local.lineageqs",
+   "name": "LineageQS",
+   "version": "0.3",
+   "author": "Lumid, after makr (MakrSas)",
+   "description": "Android quick settings in place of Control Center: status bar, brightness, tiles and a tile editor. For iOS 27. Port of LineageQS (Apache License 2.0).",
+   "section": "控制中心",
+   "file": "packages/local.lineageqs.json"
+  },
+  {
+   "id": "com.houdini27.ccenhancer",
+   "name": "CCEnhancer · 控制中心模块美化",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 调节控制中心模块的不透明度与圆角。（同类「控制中心样式」9 选 1，勿同时启用）",
+   "section": "控制中心",
+   "file": "packages/com.houdini27.ccenhancer.json"
+  },
+  {
+   "id": "com.urzex.classiccc16",
+   "name": "ClassicCC16 · iOS 16 风格控制中心",
+   "version": "1.0.2-zh1",
+   "author": "urzex-cool · 007over汉化",
+   "description": "iOS 16 风格控制中心（iOS 27.0–27.2.x）：模块磁贴与按钮变回圆角方形，去掉液态玻璃边框与高光，模块下加深色磨砂模糊。只改现有控制中心视图、不加覆盖窗口，不挡屏幕。（同类「控制中心样式」11 选 1，勿同时启用）",
+   "section": "控制中心",
+   "file": "packages/com.urzex.classiccc16.json"
+  },
+  {
+   "id": "com.houdini27.jadecc",
+   "name": "Jade Control Center · 控制中心",
+   "version": "0.2-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · iOS 27 上 Jade 风格的控制中心界面（原生视图）。（同类「控制中心样式」11 选 1，勿同时启用）",
+   "section": "控制中心",
+   "file": "packages/com.houdini27.jadecc.json"
+  },
+  {
+   "id": "com.martinn000.cameraclick",
+   "name": "CameraClick · 相机按键三击",
+   "version": "1.0.0-zh1",
+   "author": "elixss、martinn000 · 007over汉化",
+   "description": "为相机控制键设置单击、双击、三击三种动作，可选操作按钮、手电筒、静音或相机控制，锁屏与息屏均可用。（同类「相机键动作」5 选 1，勿同时启用）",
+   "section": "手势",
+   "file": "packages/com.martinn000.cameraclick.json"
+  },
+  {
+   "id": "com.yaryk007.dynamicstage",
+   "name": "Dynamic Stage · iPhone 分屏",
+   "version": "1.0-zh1",
+   "author": "Yaryk007 · 007over汉化",
+   "description": "为 iPhone 带来 iPad 台前调度式分屏，拖动底部手柄将当前应用缩至上半屏，下方选择另一应用并排运行。",
+   "section": "手势",
+   "file": "packages/com.yaryk007.dynamicstage.json"
+  },
+  {
+   "id": "com.urzex.splitscreen",
+   "name": "SplitScreen Duo · 上下分屏",
+   "version": "2.0.3-zh1",
+   "author": "JinsbSplitScreen · port for jinsb、urzex-cool · 007over汉化",
+   "description": "上下分屏两个独立窗口（iOS 27.0–27.2.x）：按 bundle id 承载两个 App，各占一个圆角窗格悬浮于主屏幕之上，不依赖 MilkyWay。拖动深色分隔条调大小（吸附 30/50/70），双击回 50/50，长按出菜单（交换、替换上/下窗口、重置、收起上/下窗口）；含已装 App 选择器与收起恢复胶囊，会话跨注销保留。",
+   "section": "手势",
+   "file": "packages/com.urzex.splitscreen.json"
+  },
+  {
+   "id": "com.tian.doubletaplock",
+   "name": "DoubleTapLock · 双击锁屏",
+   "version": "1.0.3",
+   "author": "田",
+   "description": "双击主屏幕空白处或通知中心空白处锁屏；点图标、小组件、Dock、通知或编辑模式下不会触发。（同类「双击/敲击锁屏」6 选 1，勿同时启用）",
+   "section": "手势",
+   "file": "packages/com.tian.doubletaplock.json"
+  },
+  {
+   "id": "io.github.jangcuber.jinsb.onehandios",
+   "name": "OneHandiOS · 单手手势",
+   "version": "0.1.0-zh2",
+   "author": "jangcuber · 007over汉化",
+   "description": "从主屏幕右边缘向左滑动触发震动反馈，未经真机验证。",
+   "section": "手势",
+   "file": "packages/io.github.jangcuber.jinsb.onehandios.json"
+  },
+  {
+   "id": "com.martinn000.freepip",
+   "name": "FreePIP · 自由画中画",
+   "version": "1.1.0-zh1",
+   "author": "Soh Satoh、martinn000 · 007over汉化",
+   "description": "解除画中画窗口吸附限制，可任意拖动、双指缩放并长按锁定或解锁。",
+   "section": "手势",
+   "file": "packages/com.martinn000.freepip.json"
+  },
+  {
+   "id": "com.houdini27.keyflow",
+   "name": "KeyFlow · 键盘外观",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 实验性键盘外观：调节按键不透明度与圆角。",
+   "section": "手势",
+   "file": "packages/com.houdini27.keyflow.json"
+  },
+  {
+   "id": "io.github.jangcuber.jinsb.knockcontrol",
+   "name": "KnockControl · 敲击锁屏",
+   "version": "0.1.0-zh2",
+   "author": "jangcuber · 007over汉化",
+   "description": "双击或三击锁定屏幕（不含点亮/解锁），未经真机验证。（同类「双击/敲击锁屏」6 选 1，勿同时启用）",
+   "section": "手势",
+   "file": "packages/io.github.jangcuber.jinsb.knockcontrol.json"
+  },
+  {
+   "id": "com.martinn000.cameratorch",
+   "name": "CameraTorch · 相机键手电筒",
+   "version": "1.1.0-zh1",
+   "author": "elixss、martinn000 · 007over汉化",
+   "description": "按相机控制键立即开关原生手电筒，锁屏或解锁均可，无延迟无需先激活。（同类「相机键动作」5 选 1，勿同时启用）",
+   "section": "手势",
+   "file": "packages/com.martinn000.cameratorch.json"
+  },
+  {
+   "id": "glasssnap",
+   "name": "GlassSnap · 窗口吸附玻璃标题栏",
+   "version": "0.1.1-zh1",
+   "author": "Cue · 007over汉化",
+   "description": "MilkyWay 窗口吸附与 Liquid Glass 标题栏；等待类加载并验证方法后安装 hooks。",
+   "section": "手势",
+   "file": "packages/glasssnap.json"
+  },
+  {
+   "id": "dk.hlvm.swipelaunch",
+   "name": "SwipeLaunch · 上滑启动第二应用",
+   "version": "0.8.2-zh1",
+   "author": "HLVM · 007over汉化",
+   "description": "在主屏幕图标上上滑打开第二个应用，编辑模式下点按图标进行选择。",
+   "section": "手势",
+   "file": "packages/dk.hlvm.swipelaunch.json"
+  },
+  {
+   "id": "com.ginsu.androbar",
+   "name": "AndroBar · 安卓导航栏",
+   "version": "1.0-zh1",
+   "author": "Ginsu、jbjfnb666 · 007over汉化",
+   "description": "添加安卓风格悬浮导航栏，提供返回、主页和最近应用按钮并隐藏系统小白条。",
+   "section": "手势",
+   "file": "packages/com.ginsu.androbar.json"
+  },
+  {
+   "id": "fr.yv5b0.toutfermer",
+   "name": "CloseMultitâche",
+   "version": "1.2.2",
+   "author": "YV5B0",
+   "description": "App 切换器中的一个 Liquid Glass 按钮，可一键关闭所有应用。支持 17 种语言。",
+   "section": "多任务",
+   "file": "packages/fr.yv5b0.toutfermer.json"
+  },
+  {
+   "id": "com.nexium.suckclose",
+   "name": "SuckClose",
+   "version": "1.0.3",
+   "author": "nexium",
+   "description": "Changes only the App Switcher close animation. When an app card is swiped up and closed, it spins, tilts and gets sucked to the side instead of flying straight up. Opening apps is untouched.",
+   "section": "App 切换器",
+   "file": "packages/com.nexium.suckclose.json"
+  },
+  {
+   "id": "com.nexium.switcherpop",
+   "name": "SwitcherPop",
+   "version": "1.0.2",
+   "author": "nexium",
+   "description": "App Switcher cards pop in with a springy scale and slight rotation whenever the switcher appears or a new card is added.",
+   "section": "App 切换器",
+   "file": "packages/com.nexium.switcherpop.json"
+  },
+  {
+   "id": "cn.glasser.jinsb",
+   "name": "Liquid Glass · 调节（Glasser",
+   "version": "1.0",
+   "author": "Mr-P0tat00",
+   "description": "⚠️实验性 · 调节 iOS 26/27 的 Liquid Glass 材质：Dock、控制中心、文件夹、App 资源库、搜索框的模糊/透明度/调暗，以及隐藏 Dock 背景。移植自 Mr-P0tat00/Glasser 的材质调节部分。",
+   "section": "界面",
+   "file": "packages/cn.glasser.jinsb.json"
+  },
+  {
+   "id": "com.langshiyunyi.fluidity",
+   "name": "Fluidity · 动画调节",
+   "version": "1.3-zh1",
+   "author": "RomashkaTea · 007over汉化",
+   "description": "SpringBoard 动画调节：App 开关、回弹、文件夹、锁屏和多任务效果。（同类「动画速度」5 选 1，勿同时启用）",
+   "section": "界面",
+   "file": "packages/com.langshiyunyi.fluidity.json"
+  },
+  {
+   "id": "com.port.fluidity",
+   "name": "Fluidity · 动画速度调节",
+   "version": "1.4-zh1",
+   "author": "ported from RomashkaTea · 007over汉化",
+   "description": "实时调节 SpringBoard 打开/关闭 App 的动画速度，1.00 为原版。（同类「动画速度」5 选 1，勿同时启用）",
+   "section": "界面",
+   "file": "packages/com.port.fluidity.json"
+  },
+  {
+   "id": "com.artikus.neonboard.jinsb",
+   "name": "NeonBoard · 图标主题",
+   "version": "0.1.1-zh1",
+   "author": "ArtikusHG、Nnnnnnn274 · 007over汉化",
+   "description": "⚠️实验性 · 选择主屏幕图标主题、导入自定义 IconBundles PNG 并调节 Dock 色调，为适配 iOS 27.0.1 的实验性移植。",
+   "section": "界面",
+   "file": "packages/com.artikus.neonboard.jinsb.json"
+  },
+  {
+   "id": "com.houdini27.retroos",
+   "name": "RetroOS · 复古系统风格",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 经典 iOS 风格的面板圆角与图标阴影。",
+   "section": "界面",
+   "file": "packages/com.houdini27.retroos.json"
+  },
+  {
+   "id": "io.github.jangcuber.jinsb.pinanim",
+   "name": "PinAnim · 密码点动画",
+   "version": "0.1.0-zh2",
+   "author": "jangcuber · 007over汉化",
+   "description": "为密码输入圆点添加动画效果（未经真机验证）。",
+   "section": "界面",
+   "file": "packages/io.github.jangcuber.jinsb.pinanim.json"
+  },
+  {
+   "id": "com.myname.duounfold",
+   "name": "Duo Unfold · Duo 展开动画",
+   "version": "1.0.0-zh1",
+   "author": "baban-bomzh · 007over汉化",
+   "description": "解锁时播放类似 iPhone Duo 的展开动画。",
+   "section": "界面",
+   "file": "packages/com.myname.duounfold.json"
+  },
+  {
+   "id": "dev.0ruka.charge",
+   "name": "Charge · 充电动画",
+   "version": "0.1.0-zh1",
+   "author": "Jamie · 007over汉化",
+   "description": "插上充电器时播放全屏电量动画（液体、圆环、脉冲三种风格），结束后自动淡出。",
+   "section": "界面",
+   "file": "packages/dev.0ruka.charge.json"
+  },
+  {
+   "id": "com.vex.popoutbezel",
+   "name": "Bezel Pop-Out · 按键边框动画",
+   "version": "2.4.0-zh1",
+   "author": "vex · 007over汉化",
+   "description": "为实体按键添加 iOS 18 风格的边框弹出动画。",
+   "section": "界面",
+   "file": "packages/com.vex.popoutbezel.json"
+  },
+  {
+   "id": "local.alpine.springboard.prototype",
+   "name": "Alpine Style · Alpine 风格",
+   "version": "0.2.0-zh1",
+   "author": "rmorozovs15 · 007over汉化",
+   "description": "⚠️实验性 · 在 SpringBoard 中请求 Apple TV 的操作样式（非原版 Alpine 插件）。",
+   "section": "界面",
+   "file": "packages/local.alpine.springboard.prototype.json"
+  },
+  {
+   "id": "com.jbjfnb666.speedster",
+   "name": "Speedster · 动画加速",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "缩放 SpringBoard 窗口的 Core Animation 时间倍率，1.0 为原速、2.0 为两倍速。（同类「动画速度」5 选 1，勿同时启用）",
+   "section": "界面",
+   "file": "packages/com.jbjfnb666.speedster.json"
+  },
+  {
+   "id": "cn.animspeed.jinsb",
+   "name": "Animation Speed · 动画速率调整",
+   "version": "1.1",
+   "author": "alexis",
+   "description": "调整 SpringBoard 界面动画（解锁、启动/关闭 App、文件夹开合、控制中心、通知中心等）的播放速度，范围 50%–300%。1.1：改为直接修改 UIKit 的全局动画拖拽系数（UIAnimationDragCoefficient），和 DarkSword 的 override_drag_coefficient 同一原理。（同类「动画速度」5 选 1，勿同时启用）",
+   "section": "界面",
+   "file": "packages/cn.animspeed.jinsb.json"
+  },
+  {
+   "id": "com.houdini27.springmotion",
+   "name": "SpringMotion · 主屏幕动画速度",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 调节主屏幕图标与文件夹动画速度，可减少图标弹跳。（同类「动画速度」5 选 1，勿同时启用）",
+   "section": "界面",
+   "file": "packages/com.houdini27.springmotion.json"
+  },
+  {
+   "id": "dev.0ruka.chroma",
+   "name": "Chroma · 彩色边缘流光",
+   "version": "0.1.0-zh1",
+   "author": "Jamie · 007over汉化",
+   "description": "让屏幕边缘与底部小白条流动彩色渐变，支持自定义配色、宽度、内缩、柔光与独立速度。",
+   "section": "界面",
+   "file": "packages/dev.0ruka.chroma.json"
+  },
+  {
+   "id": "com.ajie.nopaste",
+   "name": "No Paste Popup · 去粘贴弹窗 NoPaste",
+   "version": "1.0.0",
+   "author": "0xkuj（原版 NoPasteAlerts16）/ jinsb 移植",
+   "description": "⚠️实验性 · 去掉 App 粘贴时弹的「允许粘贴」提示，自动允许。跑在 SpringBoard，一份管全部 App，不用逐个注入。测试版，未真机验证；jinsb 须保持后台，划掉失效。",
+   "section": "隐私",
+   "file": "packages/com.ajie.nopaste.json"
+  },
+  {
+   "id": "com.jbjfnb666.blankicons",
+   "name": "BlankIcons · 隐藏图标占位",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "隐藏指定 Bundle ID 的应用图标，但保留其桌面网格位置。",
+   "section": "隐私",
+   "file": "packages/com.jbjfnb666.blankicons.json"
+  },
+  {
+   "id": "com.ug404.ugfloat",
+   "name": "UG Float · UG 漂浮标志",
+   "version": "0.5.0-zh1",
+   "author": "UG 404 · 007over汉化",
+   "description": "⚠️实验性 · 真实 UG 标志在屏幕上左右漂浮移动。",
+   "section": "娱乐",
+   "file": "packages/com.ug404.ugfloat.json"
+  },
+  {
+   "id": "screen-cat",
+   "name": "ScreenCat · 屏幕像素猫",
+   "version": "1.5.0-zh1",
+   "author": "ScreenCat · 007over汉化",
+   "description": "在主屏幕显示五只像素猫，需手动启用其中一只；支持预设、玩耍模式与恶作剧模式。",
+   "section": "娱乐",
+   "file": "packages/screen-cat.json"
+  },
+  {
+   "id": "dev.0ruka.goose",
+   "name": "Goose · 桌面大鹅",
+   "version": "0.1.0-zh1",
+   "author": "Jamie · 007over汉化",
+   "description": "让几只爱闹事的大鹅在主屏幕与 App 上闲逛，会歪头张望、偶尔暴冲、大叫 HONK、留下泥巴脚印，还会叼小纸条出来。完全不挡触控。",
+   "section": "娱乐",
+   "file": "packages/dev.0ruka.goose.json"
+  },
+  {
+   "id": "local.snowrain",
+   "name": "Snow & Rain",
+   "version": "0.2",
+   "author": "Lumid",
+   "description": "Falling snow, rain or both on the lock screen and the home screen, behind the clock and the icons. Amount, speed, size and wind. For iOS 27.",
+   "section": "娱乐",
+   "file": "packages/local.snowrain.json"
+  },
+  {
+   "id": "com.ting.live2dpet",
+   "name": "Live2D · 透明桌宠",
+   "version": "0.4.2-zh1",
+   "author": "ting · 007over汉化",
+   "description": "将 anon.zip、soyo.zip 放在 jinsb/live2d。常驻模式请点主屏幕的选档按钮。预载另一位后，可选官方剧本或 41 篇自订 AI 语音短剧。",
+   "section": "娱乐",
+   "file": "packages/com.ting.live2dpet.json"
+  },
+  {
+   "id": "com.yu.desktoppet",
+   "name": "Home Screen Pet · 桌面小宠物",
+   "version": "1.2",
+   "author": "常熟阿诺",
+   "description": "奶龙在主屏幕散步：会走、坐、跳、睡觉，只在主屏幕显示，切换 App 淡入淡出。",
+   "section": "娱乐",
+   "file": "packages/com.yu.desktoppet.json"
+  },
+  {
+   "id": "dev.0ruka.gravity",
+   "name": "Gravity · 图标重力",
+   "version": "0.1.0-zh1",
+   "author": "Jamie · 007over汉化",
+   "description": "致敬经典 Gravitation：在主屏幕两指点两下，让图标松脱掉落、互相碰撞堆叠，并随手机倾斜滚动，再点两下或到时间限制就会飞回原位。",
+   "section": "娱乐",
+   "file": "packages/dev.0ruka.gravity.json"
+  },
+  {
+   "id": "com.ting.mygotime",
+   "name": "MyGO!!!!! × Ave Mujica · 像素时钟",
+   "version": "1.1-zh1",
+   "author": "ting · 007over汉化",
+   "description": "十位成員舉起像素數字牌。MyGO!!!!! 藍牌，Ave Mujica 紅牌。1 燈、2 爱音、3 樂奈、4 爽世、5 祥子、6 立希、7 睦、8 初華、9 海鈴、0 若麥。jinsb 需留在背景，时間才会更新。",
+   "section": "娱乐",
+   "file": "packages/com.ting.mygotime.json"
+  },
+  {
+   "id": "fr.yv5b0.barrebatterie",
+   "name": "BatteryBar",
+   "version": "1.1.6",
+   "author": "YV5B0",
+   "description": "底部横条在各处始终显示，并随电量填充：主屏幕、应用和锁定屏幕。",
+   "section": "底部横条",
+   "file": "packages/fr.yv5b0.barrebatterie.json"
+  },
+  {
+   "id": "com.yv5b0.minibar",
+   "name": "MiniBar",
+   "version": "1.0.2",
+   "author": "YV5B0",
+   "description": "缩短并收窄屏幕底部的 iOS 横条，按你的喜好调整。手势保持不变。",
+   "section": "底部横条",
+   "file": "packages/com.yv5b0.minibar.json"
+  },
+  {
+   "id": "vn.thinh.0xclip",
+   "name": "0xClip",
+   "version": "1.2",
+   "author": "Thinh Dao",
+   "description": "iOS 27 剪贴板历史：保存文字、链接、图片，按类型筛选，置顶、收藏、逐条或全部删除；长按查看全文、编辑或 PiP 悬浮到其他 App；从键盘上滑打开，点按粘贴，点外部关闭；自动应答「允许粘贴」弹窗。要求 jinsb 2.4.0+。",
+   "section": "系统",
+   "file": "packages/vn.thinh.0xclip.json"
+  },
+  {
+   "id": "com.ajie.global120hz",
+   "name": "Global120Hz · 全局120Hz",
+   "version": "1.0-zh1",
+   "author": "Muse · 007over汉化",
+   "description": "把 SpringBoard 的帧率请求钉到 120Hz（桌面/锁屏/控制中心等系统界面）。改不了其他 App 内部的帧率上限。（同类「120Hz 高刷」7 选 1，勿同时启用）",
+   "section": "系统",
+   "file": "packages/com.ajie.global120hz.json"
+  },
+  {
+   "id": "com.ting.appdata-zh",
+   "name": "AppData · 应用数据管理（中文版）",
+   "version": "1.2.7-zh1",
+   "author": "ZYN、ting · 007over汉化",
+   "description": "⚠️注意 · AppData 中文版（原作 ZYN）：长按应用图标弹出管理面板，可更新角标、清除数据、重置权限、卸载，查看版本、容器与 App 群组。（与 ZYN 版「AppData 应用数据」功能相同，二选一）",
+   "section": "系统",
+   "file": "packages/com.ting.appdata-zh.json"
+  },
+  {
+   "id": "com.bs.activador",
+   "name": "BS Activador",
+   "version": "1.5.3",
+   "author": "BS, Jond_ie",
+   "description": "如同旧版 Activator：将动作分配给按钮、主屏幕手势、状态栏和事件。基于 Jond_ie 的 Triggr Lite。GPL-3.0。",
+   "section": "系统",
+   "file": "packages/com.bs.activador.json"
+  },
+  {
+   "id": "com.bs.ccrapido",
+   "name": "BSQuickCC",
+   "version": "1.0.0",
+   "author": "BS",
+   "description": "在展开菜单中选好 Wi-Fi 网络或蓝牙设备后立即关闭控制中心，在控制中心内长按也会将其关闭。灵感来自 ichitaso 的 QuickCC；全新代码。GPL-3.0。",
+   "section": "系统",
+   "file": "packages/com.bs.ccrapido.json"
+  },
+  {
+   "id": "com.yaryk007.tweakinstaller",
+   "name": "Tweak Installer · 插件管理面板",
+   "version": "1.1-zh1",
+   "author": "Yaryk007 · 007over汉化",
+   "description": "三击状态栏打开越狱风格插件设置面板，在主屏幕直接查看和管理已装插件开关。",
+   "section": "系统",
+   "file": "packages/com.yaryk007.tweakinstaller.json"
+  },
+  {
+   "id": "com.bs.capturasilenciosa",
+   "name": "Captura silenciosa",
+   "version": "1.0.0",
+   "author": "BS",
+   "description": "静音截图声音，即使不在静音模式。截图仍会保存。GPL-3.0。",
+   "section": "系统",
+   "file": "packages/com.bs.capturasilenciosa.json"
+  },
+  {
+   "id": "com.bs.cerrartodo",
+   "name": "Cerrar todo",
+   "version": "1.0.1",
+   "author": "BS",
+   "description": "在多任务中向下拖动一张卡片即可关闭所有应用。它会查看当时打开的应用，因此无需重新应用。灵感来自 Ginsu 的 KillControl。GPL-3.0。",
+   "section": "系统",
+   "file": "packages/com.bs.cerrartodo.json"
+  },
+  {
+   "id": "br.tweak.nobetabanner",
+   "name": "NoBetaBanner · 屏蔽测试版更新弹窗",
+   "version": "1.4-zh1",
+   "author": "gohu · 007over汉化",
+   "description": "⚠️实验性 · 屏蔽 iOS 测试版弹出的“有新 iOS 更新可用”提示。",
+   "section": "系统",
+   "file": "packages/br.tweak.nobetabanner.json"
+  },
+  {
+   "id": "eu.midkin.smartvolumecontrol3.jinsb",
+   "name": "SmartVolumeControl3 · 音量 HUD",
+   "version": "0.1.0-zh1",
+   "author": "midkin、Nnnnnnn274 · 007over汉化",
+   "description": "自定义硬件音量 HUD，提供胶囊、仪表、轨道三种样式，可调玻璃效果、不透明度和消失时间。",
+   "section": "系统",
+   "file": "packages/eu.midkin.smartvolumecontrol3.jinsb.json"
+  },
+  {
+   "id": "local.glassisland",
+   "name": "Glass Island",
+   "version": "0.8",
+   "author": "Lumid",
+   "description": "The Dynamic Island as clear Liquid Glass, small and expanded. After LiquidGlassDynamicIsland by khanhduytran0 (MIT). For iOS 27.",
+   "section": "SpringBoard",
+   "file": "packages/local.glassisland.json"
+  },
+  {
+   "id": "local.gravity",
+   "name": "Gravity",
+   "version": "0.2",
+   "author": "Lumid",
+   "description": "Shake the phone on the home screen and the icons fall, bounce and follow the tilt. Shake again and they fly back. For iOS 27.",
+   "section": "SpringBoard",
+   "file": "packages/local.gravity.json"
+  },
+  {
+   "id": "cn.metalhud.jinsb",
+   "name": "Metal HUD · 显示",
+   "version": "1.0",
+   "author": "alexis",
+   "description": "给所有使用 Metal 渲染的游戏和 App 自动打开系统自带的 Metal 性能 HUD（FPS、帧间隔、GPU 时间），可随时关闭。",
+   "section": "系统",
+   "file": "packages/cn.metalhud.jinsb.json"
+  },
+  {
+   "id": "com.houdini27.volumex",
+   "name": "VolumeX · 音量 HUD 美化",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 紧凑化系统音量 HUD 的缩放与不透明度。",
+   "section": "系统",
+   "file": "packages/com.houdini27.volumex.json"
+  },
+  {
+   "id": "local.iconshapes",
+   "name": "Icon Shapes",
+   "version": "0.3",
+   "author": "Lumid",
+   "description": "App icons as circles, hearts, stars and more, on every page, in the Dock and the App Library, and also while an app opens and closes. For iOS 27.",
+   "section": "SpringBoard",
+   "file": "packages/local.iconshapes.json"
+  },
+  {
+   "id": "local.ipaddock",
+   "name": "iPad Dock",
+   "version": "0.3",
+   "author": "Lumid",
+   "description": "SpringBoard's own floating iPad Dock with recent apps and the App Library. Needs jinsb 2.0 or newer. For iOS 27.",
+   "section": "SpringBoard",
+   "file": "packages/local.ipaddock.json"
+  },
+  {
+   "id": "local.islandglow",
+   "name": "Island Glow",
+   "version": "0.2",
+   "author": "Lumid",
+   "description": "A colored glow around the Dynamic Island while it shows something. For iOS 27.",
+   "section": "SpringBoard",
+   "file": "packages/local.islandglow.json"
+  },
+  {
+   "id": "com.shef.extdisplay",
+   "name": "ExtDisplay · 外接显示",
+   "version": "0.7-zh1",
+   "author": "Shef · 007over汉化",
+   "description": "外接屏幕：在外接显示场景中创建自己的 1920×1080 窗口，覆盖镜像画面。",
+   "section": "系统",
+   "file": "packages/com.shef.extdisplay.json"
+  },
+  {
+   "id": "com.jbjfnb666.hapticalert",
+   "name": "HapticAlert · 弹窗震动提醒",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "SpringBoard 弹出系统警告框时触发一次触感震动。",
+   "section": "系统",
+   "file": "packages/com.jbjfnb666.hapticalert.json"
+  },
+  {
+   "id": "local.appdata.native",
+   "name": "AppData Path · 复制数据路径",
+   "version": "1.1-zh2",
+   "author": "rmorozovs15 · 007over汉化",
+   "description": "⚠️实验性 · 在主屏幕添加快捷方式，用于复制应用数据容器路径（实验性）。（同类「AppData 应用数据」8 选 1，勿同时启用）",
+   "section": "系统",
+   "file": "packages/local.appdata.native.json"
+  },
+  {
+   "id": "com.bs.scrollauto",
+   "name": "Scroll automático",
+   "version": "2.3.0",
+   "author": "BS",
+   "description": "全系统：在任何应用（包括「设置」）上方显示一个小按钮。点一下页面自动向下滚动；再点一下停止。实验性功能。GPL-3.0。",
+   "section": "系统",
+   "file": "packages/com.bs.scrollauto.json"
+  },
+  {
+   "id": "local.statuscolors",
+   "name": "Status Colors",
+   "version": "0.1",
+   "author": "Lumid",
+   "description": "The clock, signal, mobile network, Wi-Fi, battery, Focus and silent mode icons of the status bar in any color, each on its own. For iOS 27.",
+   "section": "SpringBoard",
+   "file": "packages/local.statuscolors.json"
+  },
+  {
+   "id": "com.martinn000.rotationlockfix",
+   "name": "RotationLockFix · 旋转锁定修复",
+   "version": "1.0.0-zh1",
+   "author": "martinn000 · 007over汉化",
+   "description": "修复 iOS 27.1 部分应用竖屏锁定失效，强制应用与主屏幕保持锁定方向。",
+   "section": "系统",
+   "file": "packages/com.martinn000.rotationlockfix.json"
+  },
+  {
+   "id": "com.xiemu.homebar",
+   "name": "HomeBar · 手势条",
+   "version": "1.1.8",
+   "author": "F1Z",
+   "description": "仅在 App 内常驻显示底部手势条，尺寸和位置跟随系统。支持自动切换黑白、自定义颜色、渐变、流光和不透明度。（同类「小白条/手势条」7 选 1，勿同时启用）",
+   "section": "系统",
+   "file": "packages/com.xiemu.homebar.json"
+  },
+  {
+   "id": "com.jbjfnb666.ersatz",
+   "name": "Ersatz · 文字替换",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "按“旧文字=>新文字”规则替换 SpringBoard 标签和按钮标题中的文字。",
+   "section": "系统",
+   "file": "packages/com.jbjfnb666.ersatz.json"
+  },
+  {
+   "id": "com.houdini27.ersatz",
+   "name": "Ersatz · 全局文本替换",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "⚠️实验性 · 受 Skitty 的 Ersatz 启发：按规则替换系统内 UIKit 标签中的文本。",
+   "section": "系统",
+   "file": "packages/com.houdini27.ersatz.json"
+  },
+  {
+   "id": "xyz.skitty.ersatz",
+   "name": "Ersatz · 全系统文字替换",
+   "version": "1.0-zh1",
+   "author": "Skitty, ported for jinsb、ezvxxx · 007over汉化",
+   "description": "全系统替换任意文字，标签、文本以及应用和文件夹名称都会显示为替换后的内容。",
+   "section": "系统",
+   "file": "packages/xyz.skitty.ersatz.json"
+  },
+  {
+   "id": "com.jbjfnb666.yourdismissed",
+   "name": "YourDismissedTY · 弹窗补取消键",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "给没有取消按钮的弹窗（可选包括操作表）补上取消操作。",
+   "section": "系统",
+   "file": "packages/com.jbjfnb666.yourdismissed.json"
+  },
+  {
+   "id": "io.github.mattisklein.appinfo",
+   "name": "App-Infos · 应用信息",
+   "version": "0.2.1-zh1",
+   "author": "mattisklein · 007over汉化",
+   "description": "⚠️注意 · 在 App 图标上上滑，弹出液态玻璃卡片显示 App 详情、存储占用，以及打开、分享、复制等操作。（同类「AppData 应用数据」8 选 1，勿同时启用）",
+   "section": "系统",
+   "file": "packages/io.github.mattisklein.appinfo.json"
+  },
+  {
+   "id": "local.flexing.inspector",
+   "name": "FLEX Inspector · 调试器",
+   "version": "2.1.0-zh1",
+   "author": "rmorozovs15 · 007over汉化",
+   "description": "在 SpringBoard 中调用已加载的原生 FLEX，含只读视图检查，不加载 dylib 也不安装手势。",
+   "section": "系统",
+   "file": "packages/local.flexing.inspector.json"
+  },
+  {
+   "id": "com.yan.hello",
+   "name": "Sample Tweak · 示例插件",
+   "version": "1.0.1-zh1",
+   "author": "Yan · 007over汉化",
+   "description": "示例插件：加载时在日志里记一行。发布自己的插件时可以删掉它，或照着它改。",
+   "section": "系统",
+   "file": "packages/com.yan.hello.json"
+  },
+  {
+   "id": "com.jbjfnb666.autoalerts",
+   "name": "AutoAlerts · 弹窗自动关闭",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "description": "在可调延时后自动关闭 SpringBoard 弹窗。",
+   "section": "系统",
+   "file": "packages/com.jbjfnb666.autoalerts.json"
+  },
+  {
+   "id": "com.blueskycrb.appdata",
+   "name": "AppData · 应用数据查看",
+   "version": "1.1-zh2",
+   "author": "blueskycrb (port of Fouad Raheb's AppData) · 007over汉化",
+   "description": "⚠️注意 · 长按主屏幕图标选择 AppData，即可查看应用的 Bundle ID、版本、角标及容器路径，并可复制 ID 或清理缓存与临时文件。（同类「AppData 应用数据」8 选 1，勿同时启用）",
+   "section": "系统",
+   "file": "packages/com.blueskycrb.appdata.json"
+  },
+  {
+   "id": "com.port.force120",
+   "name": "Force120 · 强制120Hz",
+   "version": "1.0-zh1",
+   "author": "port · 007over汉化",
+   "description": "将被限制的动画帧率请求提升至 ProMotion 120Hz。（同类「120Hz 高刷」7 选 1，勿同时启用）",
+   "section": "系统",
+   "file": "packages/com.port.force120.json"
+  },
+  {
+   "id": "com.bs.atajosensilencio",
+   "name": "Atajos en silencio",
+   "version": "1.0.0",
+   "author": "BS",
+   "description": "iOS 27 上通知的 Atajosensilencio 插件。",
+   "section": "通知",
+   "file": "packages/com.bs.atajosensilencio.json"
+  },
+  {
+   "id": "com.nexium.bannerdrop",
+   "name": "BannerDrop",
+   "version": "1.0.0",
+   "author": "nexium",
+   "description": "Incoming banners drop in from above with a small bounce, tilt and fade, then settle into the normal position.",
+   "section": "通知",
+   "file": "packages/com.nexium.bannerdrop.json"
+  },
+  {
+   "id": "com.nexium.notifypop",
+   "name": "NotifyPop",
+   "version": "1.0.0",
+   "author": "nexium",
+   "description": "Notification list cells spring into view with a quick scale and rotation. Works for notifications in Notification Center and on the Lock Screen.",
+   "section": "通知",
+   "file": "packages/com.nexium.notifypop.json"
+  },
+  {
+   "id": "com.adnan120hz.notificationfrosted",
+   "name": "Notification Blur · 通知毛玻璃",
+   "version": "1.0.2",
+   "author": "Adnan (adnan120hz)",
+   "description": "Frosted blur for lock-screen notifications after Solarium off. Beta tested by xFestival. Respring before Inject.",
+   "section": "通知",
+   "file": "packages/com.adnan120hz.notificationfrosted.json"
+  },
+  {
+   "id": "com.nightvibes33.cranelite",
+   "name": "CraneLite",
+   "version": "1.0.13",
+   "author": "ZYN",
+   "description": "Multiple local data containers per app—long-press any app icon → Containers to create, switch, reset, or delete slots. Works for apps and games with local saves/accounts; apps tied to iOS Keychain, iCloud, or device logins won't isolate accounts.",
+   "section": "工具",
+   "file": "packages/com.nightvibes33.cranelite.json"
+  },
+  {
+   "id": "com.xandergreer.camremap",
+   "name": "Camera Remap",
+   "version": "1.1",
+   "author": "xandergreer",
+   "description": "重新映射相机控制按钮（iPhone 16/17）：按下时执行你选择的操作，而不是打开相机。",
+   "section": "按钮",
+   "file": "packages/com.xandergreer.camremap.json"
+  },
+  {
+   "id": "io.github.elixss.cameraclick",
+   "name": "CameraClick",
+   "version": "1.0",
+   "author": "elixss",
+   "description": "One, two and three clicks of Camera Control do what you choose: the Action Button's action (for example a shortcut), the flashlight, the camera or Silent Mode. Also on the Lock Screen and with the display off.",
+   "section": "按钮",
+   "file": "packages/io.github.elixss.cameraclick.json"
+  },
+  {
+   "id": "com.johnherry.cameracontrol",
+   "name": "Camera Control · 相机键菜单",
+   "version": "1.2",
+   "author": "John Herry",
+   "description": "轻触相机控制键打开菜单，滑动浏览，轻触两次打开所选应用。可自定义列表、位置、灵敏度、自动关闭、方向、循环等。",
+   "section": "相机控制",
+   "file": "packages/com.johnherry.cameracontrol.json"
+  },
+  {
+   "id": "com.yv5b0.bonneannee",
+   "name": "Bonne année 2027 🎆",
+   "version": "1.0",
+   "author": "YV5B0",
+   "description": "新年快乐！安装我可迎来五彩纸屑雨。",
+   "section": " 🎉 2027 新年快乐 🎉",
+   "file": "packages/com.yv5b0.bonneannee.json"
   }
  ]
 }
