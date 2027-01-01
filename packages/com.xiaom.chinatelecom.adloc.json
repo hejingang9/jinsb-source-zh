@@ -1,7 +1,7 @@
 {
  "id": "com.xiaom.chinatelecom.adloc",
  "name": "ChinaTelecom No Ads · 电信去广告",
- "version": "1.13",
+ "version": "1.13-zh1",
  "author": "小m",
  "description": "中国电信去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。（目标应用：CtClient）",
  "section": "应用",

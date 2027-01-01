@@ -1,7 +1,7 @@
 {
  "id": "com.tian.doubletaplock",
  "name": "DoubleTapLock · 双击锁屏",
- "version": "1.0.3",
+ "version": "1.0.3-zh1",
  "author": "田",
  "description": "双击主屏幕空白处或通知中心空白处锁屏；点图标、小组件、Dock、通知或编辑模式下不会触发。（同类「双击/敲击锁屏」6 选 1，勿同时启用）",
  "section": "手势",

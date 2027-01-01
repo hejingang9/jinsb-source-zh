@@ -1,7 +1,7 @@
 {
  "id": "com.nightvibes33.notodayview",
  "name": "NoTodayView 📅",
- "version": "1.0.5",
+ "version": "1.0.5-zh1",
  "author": "ZYN",
  "description": "硬性阻止从第一页左滑进入 Today View（快速连滑也挡），不影响键盘与上滑回主屏。",
  "section": "主屏幕",

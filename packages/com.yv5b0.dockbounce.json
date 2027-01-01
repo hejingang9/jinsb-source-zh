@@ -1,7 +1,7 @@
 {
  "id": "com.yv5b0.dockbounce",
  "name": "DockBounce",
- "version": "1.2",
+ "version": "1.2-zh1",
  "author": "YV5B0",
  "description": "Dock 应用收到通知时会跳动，直到你打开它。",
  "section": "Dock",

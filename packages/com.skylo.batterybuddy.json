@@ -1,7 +1,7 @@
 {
  "id": "com.skylo.batterybuddy",
  "name": "BatteryBuddy",
- "version": "0.2",
+ "version": "0.2-zh1",
  "author": "Alexandra (Traurige), Neil Sardesai; port: Skylo",
  "description": "可爱的电池指示：电池中的表情（开心、普通、伤心）和充电时的插头。",
  "section": "状态栏",

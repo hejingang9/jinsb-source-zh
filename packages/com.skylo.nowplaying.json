@@ -1,7 +1,7 @@
 {
  "id": "com.skylo.nowplaying",
  "name": "Now Playing",
- "version": "0.3",
+ "version": "0.3-zh1",
  "author": "Skylo",
  "description": "主屏幕第一页底部显示正在播放的歌曲：封面、歌名、歌手、时间和控制按钮。",
  "section": "主屏幕",

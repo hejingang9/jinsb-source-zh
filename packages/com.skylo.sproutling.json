@@ -1,7 +1,7 @@
 {
  "id": "com.skylo.sproutling",
  "name": "Sproutling",
- "version": "0.2",
+ "version": "0.2-zh1",
  "author": "Skylo",
  "description": "主屏幕上住着一块长着嫩芽的小石头：会走、会爬、会小睡，还能被抓起并扔出去。灵感来自 pixelomer 的 Shijima；可加载自己的 Shimeji 包。",
  "section": "主屏幕",

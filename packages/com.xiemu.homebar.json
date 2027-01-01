@@ -1,7 +1,7 @@
 {
  "id": "com.xiemu.homebar",
  "name": "HomeBar · 手势条",
- "version": "1.1.8",
+ "version": "1.1.8-zh1",
  "author": "F1Z",
  "description": "仅在 App 内常驻显示底部手势条，尺寸和位置跟随系统。支持自动切换黑白、自定义颜色、渐变、流光和不透明度。（同类「小白条/手势条」7 选 1，勿同时启用）",
  "section": "系统",

@@ -1,7 +1,7 @@
 {
  "id": "com.skylo.atrialite",
  "name": "Atria Lite",
- "version": "0.4",
+ "version": "0.4-zh1",
  "author": "Skylo",
  "description": "无延迟的主屏幕布局：列、行、图标大小、边距、Dock、标签和带天气的问候语。灵感来自 Atria。",
  "section": "主屏幕",

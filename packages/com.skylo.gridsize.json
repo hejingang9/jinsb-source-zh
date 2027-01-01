@@ -1,7 +1,7 @@
 {
  "id": "com.skylo.gridsize",
  "name": "GridSize",
- "version": "0.3",
+ "version": "0.3-zh1",
  "author": "Skylo",
  "description": "选择主屏幕的列数和行数以及图标大小。",
  "section": "主屏幕",

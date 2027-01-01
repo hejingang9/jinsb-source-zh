@@ -1,7 +1,7 @@
 {
  "id": "com.tian.netfont",
  "name": "NetFont · 网速字体",
- "version": "1.1.1",
+ "version": "1.1.1-zh1",
  "author": "田",
  "description": "给内置 NetHUD 网速换字体：大小、粗细可调。需先打开内置 NetHUD。（同类「网速 NetHUD」4 选 1，勿同时启用）",
  "section": "状态栏",
