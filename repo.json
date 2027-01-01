@@ -558,6 +558,368 @@
    "section": "灵动岛",
    "description": "灵动岛流动等高线动画，纯视觉效果。",
    "file": "packages/com.local.islandbreath.json"
+  },
+  {
+   "id": "com.34306.cleardock",
+   "name": "ClearDock",
+   "version": "1.2",
+   "author": "34306",
+   "description": "移除 Dock 后面的玻璃，让图标直接位于壁纸上。",
+   "section": "Dock",
+   "file": "packages/com.34306.cleardock.json"
+  },
+  {
+   "id": "com.adnan120hz.applibraryfrosted",
+   "name": "App Library Frosted Blur",
+   "version": "1.0.5",
+   "author": "Adnan (adnan120hz)",
+   "description": "关闭 Solarium 后，App Library 搜索栏和分类卡片变为深色半透明毛玻璃，而不是纯白。不影响图标。",
+   "section": "App 资源库",
+   "file": "packages/com.adnan120hz.applibraryfrosted.json"
+  },
+  {
+   "id": "com.adnan120hz.ccblurrestore",
+   "name": "CC Blur Restore",
+   "version": "1.3.2",
+   "author": "Adnan (adnan120hz)",
+   "description": "关闭 Solarium 后，Control Center 模块变为深色半透明：淡化圆钮、模块容器和滑块中的全幅背景，露出真正的模糊背景。不影响字形。",
+   "section": "控制中心",
+   "file": "packages/com.adnan120hz.ccblurrestore.json"
+  },
+  {
+   "id": "com.adnan120hz.dockfrosted",
+   "name": "Dock Frosted Blur",
+   "version": "1.0.8",
+   "author": "Adnan (adnan120hz)",
+   "description": "关闭 Solarium 后，Dock 和搜索按钮变为深色半透明毛玻璃，而不是纯白。不影响图标。",
+   "section": "Dock",
+   "file": "packages/com.adnan120hz.dockfrosted.json"
+  },
+  {
+   "id": "com.cyanide.appswitchergrid",
+   "name": "App Switcher Grid",
+   "version": "1.0.0",
+   "author": "Cyanide (ported to jinsb)",
+   "description": "将 App Switcher 切换为 iPad 风格的网格布局。下次打开 App Switcher 时生效。",
+   "section": "App 切换器",
+   "file": "packages/com.cyanide.appswitchergrid.json"
+  },
+  {
+   "id": "com.cyanide.carrieralias",
+   "name": "Carrier Alias",
+   "version": "1.0.0",
+   "author": "Cyanide (ported to jinsb)",
+   "description": "使用 SpringBoard 自己的 StatusBarImages 表更改状态栏运营商名称。支持双 SIM / eSIM。",
+   "section": "状态栏",
+   "file": "packages/com.cyanide.carrieralias.json"
+  },
+  {
+   "id": "com.cyanide.disableapplibrary",
+   "name": "Disable App Library",
+   "version": "1.0.0",
+   "author": "Cyanide (ported to jinsb)",
+   "description": "从主屏幕移除末尾的 App Library 页面及其圆点。",
+   "section": "主屏幕",
+   "file": "packages/com.cyanide.disableapplibrary.json"
+  },
+  {
+   "id": "com.cyanide.disableiconflyin",
+   "name": "Disable Icon Fly-In",
+   "version": "1.0.0",
+   "author": "Cyanide (ported to jinsb)",
+   "description": "从锁定屏幕解锁后跳过主屏幕图标飞入弹跳动画。",
+   "section": "SpringBoard",
+   "file": "packages/com.cyanide.disableiconflyin.json"
+  },
+  {
+   "id": "com.cyanide.dockiconcount",
+   "name": "Dock Icon Count",
+   "version": "1.0.0",
+   "author": "Cyanide (ported to jinsb)",
+   "description": "设置 Dock 中的最大图标数（竖屏和横屏）。",
+   "section": "Dock",
+   "file": "packages/com.cyanide.dockiconcount.json"
+  },
+  {
+   "id": "com.cyanide.fastwake",
+   "name": "Zero Wake & Backlight Fade",
+   "version": "1.0.0",
+   "author": "Cyanide (ported to jinsb)",
+   "description": "移除背光渐隐，并在开启/关闭屏幕时加快唤醒动画。",
+   "section": "SpringBoard",
+   "file": "packages/com.cyanide.fastwake.json"
+  },
+  {
+   "id": "com.cyanide.hidedockbg",
+   "name": "Hide Dock Background",
+   "version": "1.0.0",
+   "author": "Cyanide (ported to jinsb)",
+   "description": "移除 Dock 后面的模糊/玻璃背景而不隐藏图标。支持普通和浮动 Dock。",
+   "section": "Dock",
+   "file": "packages/com.cyanide.hidedockbg.json"
+  },
+  {
+   "id": "com.cyanide.hidehomebar",
+   "name": "Hide Home Bar",
+   "version": "1.0.0",
+   "author": "Cyanide (ported to jinsb)",
+   "description": "隐藏锁定屏幕和应用内的 home bar。",
+   "section": "SpringBoard",
+   "file": "packages/com.cyanide.hidehomebar.json"
+  },
+  {
+   "id": "com.cyanide.hidenewappdots",
+   "name": "Hide New App Dots",
+   "version": "1.0.0",
+   "author": "Cyanide (ported to jinsb)",
+   "description": "隐藏新安装或最近更新应用旁的蓝点。",
+   "section": "主屏幕",
+   "file": "packages/com.cyanide.hidenewappdots.json"
+  },
+  {
+   "id": "com.cyanide.hidepagedots",
+   "name": "Hide Page Dots",
+   "version": "1.0.0",
+   "author": "Cyanide (ported to jinsb)",
+   "description": "屏蔽主屏幕页面圆点，同时保留搜索按钮和页面栏快速滑动。",
+   "section": "主屏幕",
+   "file": "packages/com.cyanide.hidepagedots.json"
+  },
+  {
+   "id": "com.cyanide.homelabels",
+   "name": "Home Labels",
+   "version": "1.0.0",
+   "author": "Cyanide (ported to jinsb)",
+   "description": "在主屏幕、文件夹和 Dock 上分别显示或隐藏应用标签。",
+   "section": "主屏幕",
+   "file": "packages/com.cyanide.homelabels.json"
+  },
+  {
+   "id": "com.cyanide.homelayout",
+   "name": "Home Layout Extras",
+   "version": "1.0.0",
+   "author": "Cyanide (ported to jinsb)",
+   "description": "使用 SpringBoard 布局配置缩放主屏幕和 Dock 图标，并增加额外的垂直边距。",
+   "section": "主屏幕",
+   "file": "packages/com.cyanide.homelayout.json"
+  },
+  {
+   "id": "com.cyanide.locktimeout",
+   "name": "Lock Screen Timeout",
+   "version": "1.0.0",
+   "author": "Cyanide (ported to jinsb)",
+   "description": "延长锁定屏幕在变暗或关闭前的最短空闲时间。需 respring 生效。",
+   "section": "锁屏",
+   "file": "packages/com.cyanide.locktimeout.json"
+  },
+  {
+   "id": "com.johndie.bounceit",
+   "name": "Bounce It!",
+   "version": "1.0.1",
+   "author": "Jake James, Jond_ie",
+   "description": "打开和关闭应用时图标弹跳。可调弹跳幅度。原作 Jake James。",
+   "section": "主屏幕",
+   "file": "packages/com.johndie.bounceit.json"
+  },
+  {
+   "id": "com.johndie.cleanlock",
+   "name": "CleanLock",
+   "version": "1.1.1",
+   "author": "Jond_ie",
+   "description": "在锁定屏幕上隐藏手电筒和相机按钮、时间、日期或状态栏。每项都有独立开关。",
+   "section": "锁屏",
+   "file": "packages/com.johndie.cleanlock.json"
+  },
+  {
+   "id": "com.johndie.dotbadges",
+   "name": "dotto+",
+   "version": "1.2.0",
+   "author": "Jond_ie",
+   "description": "用圆点代替角标数字，颜色匹配每个应用。原作 ConorTheDev 和 Mirac。",
+   "section": "主屏幕",
+   "file": "packages/com.johndie.dotbadges.json"
+  },
+  {
+   "id": "com.johndie.edgelauncher",
+   "name": "Edge Launcher",
+   "version": "1.1.1",
+   "author": "Jond_ie",
+   "description": "从屏幕边缘的把手打开应用（主屏幕或其他应用内）。拉出，滑到应用后松手。",
+   "section": "工具",
+   "file": "packages/com.johndie.edgelauncher.json"
+  },
+  {
+   "id": "com.johndie.faceskip",
+   "name": "FaceSkip",
+   "version": "1.0.0",
+   "author": "Jond_ie",
+   "description": "Face ID 解锁后无需向上滑动。也可加快解锁动画。",
+   "section": "锁屏",
+   "file": "packages/com.johndie.faceskip.json"
+  },
+  {
+   "id": "com.johndie.floatingdock",
+   "name": "Floating Dock",
+   "version": "1.1.0",
+   "author": "Jond_ie",
+   "description": "Dock 中最多六个应用，旁边有最近应用和 App Library，类似 iPad。仅主屏幕。",
+   "section": "主屏幕",
+   "file": "packages/com.johndie.floatingdock.json"
+  },
+  {
+   "id": "com.johndie.iconshapes",
+   "name": "Icon Shapes",
+   "version": "1.0.3",
+   "author": "Jond_ie",
+   "description": "将应用图标裁成圆形、水滴、饼干或 6 种 Android 形状。文件夹和小组件保持不变。",
+   "section": "主屏幕",
+   "file": "packages/com.johndie.iconshapes.json"
+  },
+  {
+   "id": "com.johndie.nocameraswipe",
+   "name": "No Camera Swipe",
+   "version": "1.0.0",
+   "author": "Jond_ie",
+   "description": "阻止锁定屏幕滑动打开相机。相机按钮仍然有效。",
+   "section": "锁屏",
+   "file": "packages/com.johndie.nocameraswipe.json"
+  },
+  {
+   "id": "com.johndie.pulloverpro",
+   "name": "PullOver Pro",
+   "version": "1.1.2",
+   "author": "c1d3r, Jond_ie",
+   "description": "将第二个应用浮在正在使用的应用上方。按住把手从最近应用或收藏中选择。原作 c1d3r。",
+   "section": "系统",
+   "only": "bar",
+   "file": "packages/com.johndie.pulloverpro.json"
+  },
+  {
+   "id": "com.johndie.taptolock",
+   "name": "Tap to Lock",
+   "version": "1.0.0",
+   "author": "Jond_ie",
+   "description": "双击主屏幕空白处锁定手机。",
+   "section": "主屏幕",
+   "file": "packages/com.johndie.taptolock.json"
+  },
+  {
+   "id": "com.johndie.triggrlite",
+   "name": "Triggr Lite",
+   "version": "1.0.6",
+   "author": "Jond_ie",
+   "description": "为 Action 按钮、电源键和音量键选择功能。支持单按、双按和长按。",
+   "section": "系统",
+   "file": "packages/com.johndie.triggrlite.json"
+  },
+  {
+   "id": "com.johnherry.cameraclick",
+   "name": "CameraClick",
+   "version": "1.3",
+   "author": "John Herry",
+   "description": "按下 Camera Control 按钮 1、2、3 次分别执行动作：Action Button、手电筒、静音模式、Camera Control 或按 bundle 打开应用。",
+   "section": "相机控制键",
+   "file": "packages/com.johnherry.cameraclick.json"
+  },
+  {
+   "id": "com.johnherry.dynamicislandliquidglass",
+   "name": "Dynamic Island Liquid Glass",
+   "version": "1.4",
+   "author": "John Herry",
+   "description": "清除 Dynamic Island 的所有黑色背景、玻璃、阴影和覆盖层（包括录屏时）；可选完全隐藏动态岛。",
+   "section": "灵动岛",
+   "file": "packages/com.johnherry.dynamicislandliquidglass.json"
+  },
+  {
+   "id": "com.johnherry.snowboard",
+   "name": "SnowBoard",
+   "version": "1.0",
+   "author": "Spark & Dennis D. Bednarz (bản port cho jinsb)",
+   "description": "SnowBoard 图标主题引擎：读取 SnowBoard/Anemone/WinterBoard 主题（IconBundles/<bundle id>.png），在 SpringBoard 中把图标覆盖到应用上。",
+   "section": "主屏幕",
+   "file": "packages/com.johnherry.snowboard.json"
+  },
+  {
+   "id": "com.johnherry.vivostyle",
+   "name": "VivoStyle",
+   "version": "1.2",
+   "author": "John Herry",
+   "description": "vivo OriginOS 风格锁屏壁纸：倾斜手机切换照片（Flip Card）带过渡效果，或循环播放背景视频。",
+   "section": "锁屏",
+   "file": "packages/com.johnherry.vivostyle.json"
+  },
+  {
+   "id": "com.mrp0tat00.latchkey",
+   "name": "LatchKey",
+   "version": "1.0",
+   "author": "Mr-P0tat00 (after MDausch)",
+   "description": "自定义锁定屏幕 Face ID 锁头图标：X/Y 位置、缩放、颜色、隐藏锁头或隐藏运营商名称。",
+   "section": "锁屏",
+   "file": "packages/com.mrp0tat00.latchkey.json"
+  },
+  {
+   "id": "com.skylo.atrialite",
+   "name": "Atria Lite",
+   "version": "0.4",
+   "author": "Skylo",
+   "description": "无延迟的主屏幕布局：列、行、图标大小、边距、Dock、标签和带天气的问候语。灵感来自 Atria。",
+   "section": "主屏幕",
+   "file": "packages/com.skylo.atrialite.json"
+  },
+  {
+   "id": "com.skylo.batterybuddy",
+   "name": "BatteryBuddy",
+   "version": "0.2",
+   "author": "Alexandra (Traurige), Neil Sardesai; port: Skylo",
+   "description": "可爱的电池指示：电池中的表情（开心、普通、伤心）和充电时的插头。",
+   "section": "状态栏",
+   "file": "packages/com.skylo.batterybuddy.json"
+  },
+  {
+   "id": "com.skylo.gridsize",
+   "name": "GridSize",
+   "version": "0.3",
+   "author": "Skylo",
+   "description": "选择主屏幕的列数和行数以及图标大小。",
+   "section": "主屏幕",
+   "file": "packages/com.skylo.gridsize.json"
+  },
+  {
+   "id": "com.skylo.lunajin",
+   "name": "Lunajin",
+   "version": "0.2",
+   "author": "Skylo",
+   "description": "紧凑的锁定屏幕时钟：日期、时间和电池三行显示。",
+   "section": "锁屏",
+   "file": "packages/com.skylo.lunajin.json"
+  },
+  {
+   "id": "com.skylo.nowplaying",
+   "name": "Now Playing",
+   "version": "0.3",
+   "author": "Skylo",
+   "description": "主屏幕第一页底部显示正在播放的歌曲：封面、歌名、歌手、时间和控制按钮。",
+   "section": "主屏幕",
+   "file": "packages/com.skylo.nowplaying.json"
+  },
+  {
+   "id": "com.skylo.sproutling",
+   "name": "Sproutling",
+   "version": "0.2",
+   "author": "Skylo",
+   "description": "主屏幕上住着一块长着嫩芽的小石头：会走、会爬、会小睡，还能被抓起并扔出去。灵感来自 pixelomer 的 Shijima；可加载自己的 Shimeji 包。",
+   "section": "主屏幕",
+   "file": "packages/com.skylo.sproutling.json"
+  },
+  {
+   "id": "pink.rin.batterygif",
+   "name": "BatteryGIF",
+   "version": "1.0.0",
+   "author": "SimplyRin",
+   "description": "电池图标上的动态 GIF，随电池在 Dynamic Island 旁移动。可从列表、网址或自己的文件选择。AGPL-3.0。",
+   "section": "状态栏",
+   "only": "bar",
+   "file": "packages/pink.rin.batterygif.json"
   }
  ]
 }
