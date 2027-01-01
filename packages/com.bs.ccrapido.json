@@ -1,7 +1,7 @@
 {
  "id": "com.bs.ccrapido",
  "name": "BSQuickCC",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "BS",
  "description": "在展开菜单中选好 Wi-Fi 网络或蓝牙设备后立即关闭控制中心，在控制中心内长按也会将其关闭。灵感来自 ichitaso 的 QuickCC；全新代码。GPL-3.0。",
  "section": "系统",

@@ -1,7 +1,7 @@
 {
  "id": "com.bs.appdatapanel",
  "name": "AppData Panel",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "BS, Jond_ie",
  "description": "在图标上上滑：弹出包含版本、大小、清除缓存、清除数据、关闭应用、设置和文件夹的面板。GPL-3.0。基于 Jond_ie 的 AppData；面板参考 mlgm66 和 Fouad Raheb。",
  "section": "主屏幕",

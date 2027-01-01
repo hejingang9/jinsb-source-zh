@@ -1,7 +1,7 @@
 {
  "id": "com.bs.scrollauto",
- "name": "Scroll automático",
- "version": "2.3.0",
+ "name": "Scroll automático · 自动滚动",
+ "version": "2.3.0-zh1",
  "author": "BS",
  "description": "全系统：在任何应用（包括「设置」）上方显示一个小按钮。点一下页面自动向下滚动；再点一下停止。实验性功能。GPL-3.0。",
  "section": "系统",

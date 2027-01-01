@@ -1,7 +1,7 @@
 {
  "id": "com.alaaya.hidebar",
  "name": "HideBar",
- "version": "1.0",
+ "version": "1.0-zh1",
  "author": "Alaaaya",
  "description": "隐藏锁屏底部 Home 指示条，上滑手势仍可用；主屏幕与应用内可选。",
  "section": "锁屏",

@@ -1,7 +1,7 @@
 {
  "id": "com.ajie.nopaste",
  "name": "No Paste Popup · 去粘贴弹窗 NoPaste",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "0xkuj（原版 NoPasteAlerts16）/ jinsb 移植",
  "description": "⚠️实验性 · 去掉 App 粘贴时弹的「允许粘贴」提示，自动允许。跑在 SpringBoard，一份管全部 App，不用逐个注入。测试版，未真机验证；jinsb 须保持后台，划掉失效。",
  "section": "隐私",

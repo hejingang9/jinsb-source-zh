@@ -1,7 +1,7 @@
 {
  "id": "com.bs.cerrartodo",
  "name": "Cerrar todo",
- "version": "1.0.1",
+ "version": "1.0.1-zh1",
  "author": "BS",
  "description": "在多任务中向下拖动一张卡片即可关闭所有应用。它会查看当时打开的应用，因此无需重新应用。灵感来自 Ginsu 的 KillControl。GPL-3.0。",
  "section": "系统",

@@ -1,7 +1,7 @@
 {
  "id": "com.bs.capturasilenciosa",
  "name": "Captura silenciosa",
- "version": "1.0.0",
+ "version": "1.0.0-zh1",
  "author": "BS",
  "description": "静音截图声音，即使不在静音模式。截图仍会保存。GPL-3.0。",
  "section": "系统",

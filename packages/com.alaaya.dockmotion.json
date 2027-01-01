@@ -1,7 +1,7 @@
 {
  "id": "com.alaaya.dockmotion",
  "name": "DockMotion",
- "version": "1.0",
+ "version": "1.0-zh1",
  "author": "Alaaaya",
  "description": "Dock 轻柔动效：上下浮动、脉冲或摇晃。不保存设置，Respring 后清除。",
  "section": "Dock",

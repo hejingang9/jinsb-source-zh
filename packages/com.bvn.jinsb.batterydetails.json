@@ -1,6 +1,6 @@
 {
  "id": "com.bvn.jinsb.batterydetails",
- "name": "BVN • Chi tiết pin · 电池详情",
+ "name": "BVN • 电池详情",
  "version": "1.0.1-zh2",
  "author": "BVN · 007over汉化",
  "description": "三击状态栏右上角查看电池信息，高级参数取决于 iOS 提供的数据。（同类「电池变色/样式」11 选 1，勿同时启用）",

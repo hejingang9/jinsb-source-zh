@@ -1,7 +1,7 @@
 {
  "id": "com.bs.activador",
  "name": "BS Activador",
- "version": "1.5.3",
+ "version": "1.5.3-zh1",
  "author": "BS, Jond_ie",
  "description": "如同旧版 Activator：将动作分配给按钮、主屏幕手势、状态栏和事件。基于 Jond_ie 的 Triggr Lite。GPL-3.0。",
  "section": "系统",
