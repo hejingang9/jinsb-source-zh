@@ -3,7 +3,7 @@
  "name": "DuoLeft",
  "version": "1.4",
  "author": "elixss",
- "description": "The closed iPhone Duo for your left hand: dock, clock, status icons, Dynamic Island and the controls of apps go to the left side. Double-tap a side edge to switch. Nothing changes while the phone is open.",
+ "description": "为左手优化的闭合版 iPhone Duo：Dock、时钟、状态图标、灵动岛和应用控件都移到左侧。双击侧边切换。手机打开时无变化。",
  "section": "iPhone Duo",
  "only": "duo",
  "prefs": [

@@ -3,7 +3,7 @@
  "name": "CameraClick",
  "version": "1.0",
  "author": "elixss",
- "description": "One, two and three clicks of Camera Control do what you choose: the Action Button's action (for example a shortcut), the flashlight, the camera or Silent Mode. Also on the Lock Screen and with the display off.",
+ "description": "相机控制键单击、双击、三击执行你选的动作：操作按钮的动作（如快捷指令）、手电筒、相机或静音模式。锁屏和息屏时也可用。",
  "section": "按钮",
  "prefs": [
   {
