@@ -1,0 +1,48 @@
+{
+ "id": "com.xandergreer.camremap",
+ "name": "Camera Remap",
+ "version": "1.1",
+ "author": "xandergreer",
+ "description": "重新映射相机控制按钮（iPhone 16/17）：按下时执行你选择的操作，而不是打开相机。",
+ "section": "按钮",
+ "prefs": [
+  {
+   "key": "note1",
+   "kind": "note",
+   "title": "更改按下相机控制按钮的作用。Respring 后，打开一次 jinsb 以注入。"
+  },
+  {
+   "key": "action",
+   "title": "按下相机按钮时",
+   "kind": "choice",
+   "options": [
+    "Open Camera (default)",
+    "Launch an app",
+    "Run a Shortcut",
+    "Flashlight",
+    "Screenshot",
+    "Lock",
+    "Mute ring",
+    "Nothing"
+   ],
+   "default": "Open Camera (default)"
+  },
+  {
+   "kind": "note",
+   "title": "选项对照：Open Camera (default) = 打开相机（默认）；Launch an app = 启动应用；Run a Shortcut = 运行快捷指令；Flashlight = 手电筒；Screenshot = 截图；Lock = 锁定；Mute ring = 静音环；Nothing = 没有"
+  },
+  {
+   "key": "appid",
+   "title": "要启动的 App（bundle id，用于“启动 App”）",
+   "kind": "text",
+   "default": "com.apple.mobilenotes"
+  },
+  {
+   "key": "shortcut",
+   "title": "快捷指令名称（用于「运行快捷指令」）",
+   "kind": "text",
+   "default": ""
+  }
+ ],
+ "script": "// Camera Remap — a press of the Camera Control button (iPhone 16 / 17) does what you choose\n// instead of opening the Camera.\n//\n// On iPhone 16/17 the Camera Control button is -[SBCaptureHardwareButton]. Its gesture recognizer\n// calls _captureButtonGestureRecognizerAction: with a state: 1 = pressed down, 3 = released (a\n// click), 4 = cancelled. SpringBoard launches the Camera on release. We hook that method: when the\n// button is mapped to something else we swallow the down and, on release, run the chosen action and\n// skip the original, so the Camera never opens.\n//\n// Older camera-button devices use -[SBCameraHardwareButton _launchCameraIfReady]; we hook that too\n// as a fallback. Both hooks are skipped cleanly (no crash) if the class/method is absent.\n\nvar CAPTURE = \"SBCaptureHardwareButton\";   // iPhone 16 / 17 Camera Control\nvar CAMERA  = \"SBCameraHardwareButton\";    // older camera-button path (fallback)\nvar on = true;\n\nfunction action() { return String(pref(\"action\") || \"Open Camera (default)\"); }\nfunction active() { return on && action() !== \"Open Camera (default)\"; }\n\n// Perform the chosen action. All plain SpringBoard message sends (same set as RealActionButton),\n// wrapped so a bad app id / shortcut name can never take SpringBoard down.\nfunction fire() {\n  var app = cls(\"UIApplication\").sharedApplication();\n  var a = action();\n  try {\n    if (a === \"Launch an app\") {\n      var id = String(pref(\"appid\") || \"\").trim();\n      if (id.length) app.launchApplicationWithIdentifier_suspended_(id, false);\n    } else if (a === \"Run a Shortcut\") {\n      var name = String(pref(\"shortcut\") || \"\").trim();\n      if (name.length) {\n        var url = cls(\"NSURL\").URLWithString_(\"shortcuts://run-shortcut?name=\" + encodeURIComponent(name));\n        if (url) app.openURL_options_completionHandler_(url, {}, null);\n      }\n    } else if (a === \"Flashlight\") {\n      var fc = cls(\"SBUIFlashlightController\").sharedInstance();\n      if (fc) fc.setLevel_(fc.level() ? 0 : 4);\n    } else if (a === \"Screenshot\") {\n      app.takeScreenshot();\n    } else if (a === \"Lock\") {\n      app._simulateLockButtonPress();\n    } else if (a === \"Mute ring\") {\n      var r = app.ringerControl();\n      if (r) r.setRingerMuted_withFeedback_reason_clientType_(!r._accessibilityIsRingerMuted(), true, \"CameraRemap\", 0);\n    }\n    // \"Nothing\" -> swallow the press.  \"Open Camera (default)\" never reaches fire().\n  } catch (e) { log(\"[CameraRemap] action error:\", String(e)); }\n}\n\n// Primary: the Camera Control button on iPhone 16/17.\nhook(CAPTURE, \"_captureButtonGestureRecognizerAction:\", function (self, orig, recognizer) {\n  if (!active()) return orig(recognizer);\n  var st;\n  try { st = recognizer.state(); } catch (e) { return orig(recognizer); }\n  if (st === 1) return;            // swallow button-down (no viewfinder / prepare)\n  if (st === 3) { fire(); return; } // released: our action, and the Camera never launches\n  return orig(recognizer);         // cancelled (4) etc.: let SpringBoard clean up\n});\n\n// Fallback: older devices whose camera button funnels through _launchCameraIfReady.\nhook(CAMERA, \"_launchCameraIfReady\", function (self, orig) {\n  if (!active()) return orig();\n  fire();\n  // no orig() -> the Camera does not open\n});\n\nonSwitch(function (state) { on = state; });\n\n// One-time diagnostic, so we can see which button class is present on this device.\n(function () {\n  log(\"[CameraRemap] loaded — capture:\" + (cls(CAPTURE) ? \"yes\" : \"no\") +\n      \" camera:\" + (cls(CAMERA) ? \"yes\" : \"no\") +\n      \" | action=\" + action() + \" | \" + device.model + \" \" + device.system);\n})();\n"
+}
