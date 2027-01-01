@@ -3,7 +3,7 @@
  "name": "LineageQS",
  "version": "0.3",
  "author": "Lumid, after makr (MakrSas)",
- "description": "Android quick settings in place of Control Center: status bar, brightness, tiles and a tile editor. For iOS 27. Port of LineageQS (Apache License 2.0).",
+ "description": "用安卓快速设置替代控制中心：状态栏、亮度、磁贴和磁贴编辑器。适用于 iOS 27。移植自 LineageQS（Apache License 2.0）。",
  "section": "控制中心",
  "prefs": [
   {

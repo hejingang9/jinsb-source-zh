@@ -3,8 +3,8 @@
  "name": "Glass Island",
  "version": "0.8",
  "author": "Lumid",
- "description": "The Dynamic Island as clear Liquid Glass, small and expanded. After LiquidGlassDynamicIsland by khanhduytran0 (MIT). For iOS 27.",
- "section": "SpringBoard",
+ "description": "灵动岛变成清透的液态玻璃，小尺寸和展开状态都是。源自 khanhduytran0 的 LiquidGlassDynamicIsland（MIT）。适用于 iOS 27。",
+ "section": "主屏幕",
  "prefs": [
   {
    "key": "enabled",

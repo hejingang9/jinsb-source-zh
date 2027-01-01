@@ -3,8 +3,8 @@
  "name": "Island Glow",
  "version": "0.2",
  "author": "Lumid",
- "description": "A colored glow around the Dynamic Island while it shows something. For iOS 27.",
- "section": "SpringBoard",
+ "description": "灵动岛显示内容时周围有一圈彩色光晕。适用于 iOS 27。",
+ "section": "主屏幕",
  "prefs": [
   {
    "key": "enabled",

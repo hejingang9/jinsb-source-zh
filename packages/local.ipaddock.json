@@ -3,8 +3,8 @@
  "name": "iPad Dock",
  "version": "0.3",
  "author": "Lumid",
- "description": "SpringBoard's own floating iPad Dock with recent apps and the App Library. Needs jinsb 2.0 or newer. For iOS 27.",
- "section": "SpringBoard",
+ "description": "SpringBoard 自带的悬浮 iPad Dock，带最近应用和 App 资源库。需要 jinsb 2.0 或更新。适用于 iOS 27。",
+ "section": "主屏幕",
  "prefs": [
   {
    "key": "enabled",

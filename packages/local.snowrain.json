@@ -3,7 +3,7 @@
  "name": "Snow & Rain",
  "version": "0.2",
  "author": "Lumid",
- "description": "Falling snow, rain or both on the lock screen and the home screen, behind the clock and the icons. Amount, speed, size and wind. For iOS 27.",
+ "description": "锁屏和主屏幕飘落雪、雨或两者，在时钟和图标背后。数量、速度、大小、风力可调。适用于 iOS 27。",
  "section": "娱乐",
  "prefs": [
   {

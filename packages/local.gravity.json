@@ -3,8 +3,8 @@
  "name": "Gravity",
  "version": "0.2",
  "author": "Lumid",
- "description": "Shake the phone on the home screen and the icons fall, bounce and follow the tilt. Shake again and they fly back. For iOS 27.",
- "section": "SpringBoard",
+ "description": "在主屏幕摇一摇手机，图标掉落、弹跳并跟随倾斜。再摇一次飞回原位。适用于 iOS 27。",
+ "section": "主屏幕",
  "prefs": [
   {
    "key": "enabled",

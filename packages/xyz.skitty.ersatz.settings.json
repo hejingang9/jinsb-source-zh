@@ -3,7 +3,7 @@
  "name": "Ersatz (Settings)",
  "version": "1.0",
  "author": "Skitty, ported for jinsb",
- "description": "Replace any text inside the Settings app: menu titles, page names, everything. Enter a phrase and its replacement, and the app's labels show the new text. Apps tab -> Settings -> Inject; it lasts until the app is closed.",
+ "description": "替换「设置」应用内的任意文字：菜单标题、页面名称，全部可换。输入原词和替换词，应用标签即显示新文字。路径：应用页 → 设置 → 注入；关闭应用后失效。",
  "section": "应用",
  "app": "com.apple.Preferences",
  "prefs": [
