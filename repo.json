@@ -13,16 +13,6 @@
    "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.tweakhay.chatheads.png"
   },
   {
-   "id": "com.hejingang9.wechatlite",
-   "name": "微信助手 · 微信净化（测试）",
-   "version": "0.10.0",
-   "author": "MilkyWay Plus",
-   "description": "微信广告过滤测试版，保留朋友圈、小程序、搜索推荐、公众号文章及视频号相关选项，默认全部关闭。已移除公众号信息流、卡包改名和发现页选项。",
-   "section": "Apps",
-   "app": "com.tencent.xin",
-   "file": "packages/com.hejingang9.wechatlite.json"
-  },
-  {
    "id": "com.mrp0tat00.cask3.discord",
    "name": "Cask 3 (Discord)",
    "version": "1.3-zh1",
