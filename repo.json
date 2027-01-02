@@ -15,9 +15,9 @@
   {
    "id": "com.hejingang9.wechatlite",
    "name": "微信助手 · 微信净化（测试）",
-   "version": "0.9",
+   "version": "0.10.0",
    "author": "MilkyWay Plus",
-   "description": "微信广告过滤与界面精简：朋友圈、视频号硬广告、小程序、公众号、搜索推荐及发现页入口。所有开关默认关闭。",
+   "description": "微信广告过滤测试版，保留朋友圈、小程序、搜索推荐、公众号文章及视频号相关选项，默认全部关闭。已移除公众号信息流、卡包改名和发现页选项。",
    "section": "Apps",
    "app": "com.tencent.xin",
    "file": "packages/com.hejingang9.wechatlite.json"
